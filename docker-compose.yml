@@ -1,0 +1,67 @@
+# Nerine Mission Control on Beachhead.
+#
+# One API + one Postgres shared by every admin module. The staff admin (this
+# phase: subscriptions + holiday planner) is the public service. The storefront
+# and designer tooling come later as additional services on their own
+# subdomains (Beachhead "Additional Endpoints"), talking to the same backend.
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: nerine
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    expose:
+      - "5432"
+    networks: [internal]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    environment:
+      NODE_ENV: production
+      PORT: 3001
+      DB_HOST: postgres
+      DB_PORT: 5432
+      DB_NAME: nerine
+      DB_USER: postgres
+      DB_PASSWORD: ${DB_PASSWORD}
+      SESSION_SECRET: ${SESSION_SECRET}
+      SETUP_TOKEN: ${SETUP_TOKEN:-}
+      SHOP_TZ: America/Chicago
+    expose:
+      - "3001"
+    networks: [internal]
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  admin:
+    build:
+      context: ./admin
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    expose:
+      - "80"
+    networks: [internal]
+    depends_on:
+      - backend
+
+volumes:
+  postgres_data:
+    name: nerine-postgres
+
+networks:
+  internal:
