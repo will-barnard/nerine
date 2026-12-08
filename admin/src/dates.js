@@ -2,9 +2,11 @@
 // time zone never shifts a date. Mirrors backend/src/services/dates.js.
 
 const DAY_MS = 86400000;
-export const WEEKDAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
-export const WD_SHORT = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
-const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+// Lowercase to match the shop's house style, including inside customer-data
+// regions that otherwise keep their case.
+export const WEEKDAYS = ['sunday', 'monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday'];
+export const WD_SHORT = ['sun', 'mon', 'tue', 'wed', 'thu', 'fri', 'sat'];
+const MONTHS = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'];
 
 const toUtc = (iso) => Date.UTC(+iso.slice(0, 4), +iso.slice(5, 7) - 1, +iso.slice(8, 10));
 const fromUtc = (ms) => new Date(ms).toISOString().slice(0, 10);
@@ -18,17 +20,17 @@ export function todayLocal() {
   return new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Chicago' }).format(new Date());
 }
 
-// "Thu Dec 24"
+// "thu dec 24"
 export function fmtDay(iso) {
   if (!iso) return '—';
   return `${WD_SHORT[weekday(iso)]} ${MONTHS[+iso.slice(5, 7) - 1]} ${+iso.slice(8, 10)}`;
 }
-// "Dec 24"
+// "dec 24"
 export function fmtShort(iso) {
   if (!iso) return '—';
   return `${MONTHS[+iso.slice(5, 7) - 1]} ${+iso.slice(8, 10)}`;
 }
-// "Dec 24, 2026"
+// "dec 24, 2026"
 export function fmtLong(iso) {
   if (!iso) return '—';
   return `${fmtShort(iso)}, ${iso.slice(0, 4)}`;
@@ -36,4 +38,4 @@ export function fmtLong(iso) {
 
 export const money = (n) => (n === null || n === undefined ? '—' : `$${Math.round(n).toLocaleString()}`);
 
-export const cadenceLabel = { weekly: 'Weekly', biweekly: 'Every 2 weeks', monthly: 'Monthly' };
+export const cadenceLabel = { weekly: 'weekly', biweekly: 'every 2 weeks', monthly: 'monthly' };

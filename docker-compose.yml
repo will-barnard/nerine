@@ -1,4 +1,4 @@
-# Nerine Mission Control on Beachhead.
+# petal hq (Nerine back office) on Beachhead.
 #
 # One API + one Postgres shared by every admin module. The staff admin (this
 # phase: subscriptions + holiday planner) is the public service. The storefront

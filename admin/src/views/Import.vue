@@ -95,7 +95,7 @@ const when = (ts) => (ts ? new Date(ts).toLocaleString('en-US', { dateStyle: 'me
 </template>
 
 <style scoped>
-.drop { display: grid; place-items: center; height: 170px; border: 2px dashed var(--line-2); cursor: pointer; color: var(--ink-2); box-shadow: none; }
-.drop.dragging { border-color: var(--sage); background: var(--sage-soft); }
+.drop { display: grid; place-items: center; height: 170px; border: 1px dashed var(--line-2); cursor: pointer; color: var(--ink-2); box-shadow: none; }
+.drop.dragging { border-color: var(--ink); background: var(--fill); }
 .drop.busy { opacity: 0.6; pointer-events: none; }
 </style>

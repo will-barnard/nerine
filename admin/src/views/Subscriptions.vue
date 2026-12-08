@@ -137,7 +137,7 @@ const staleDays = computed(() => (data.value ? diffDays(data.value.asOf, data.va
             <button :class="{ on: statusFilter === 'all' }" @click="statusFilter = 'all'">All</button>
           </div>
           <select v-model="cadenceFilter">
-            <option value="">Any cadence</option>
+            <option value="">any cadence</option>
             <option v-for="(l, k) in cadenceLabel" :key="k" :value="k">{{ l }}</option>
           </select>
           <input v-model="q" placeholder="Search name, email, address…" style="width: 260px" />
@@ -200,7 +200,7 @@ const staleDays = computed(() => (data.value ? diffDays(data.value.asOf, data.va
               <span class="muted small">{{ g.subs.length }} active</span>
             </div>
             <button v-for="s in g.subs" :key="s.email" class="sub-pill" @click="openEmail = s.email">
-              <span class="nm">{{ s.name }}</span>
+              <span class="nm keep">{{ s.name }}</span>
               <span class="meta">
                 <span v-if="s.plan.style" class="chip" :class="s.plan.style">{{ s.plan.style }}</span>
                 {{ money(s.plan.price) }} · {{ WD_SHORT[g.wd] }} {{ s.cadence.kind === 'weekly' ? 'every week' : s.cadence.kind === 'biweekly' ? 'every 2 wks' : 'monthly' }}

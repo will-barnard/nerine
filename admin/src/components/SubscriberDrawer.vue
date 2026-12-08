@@ -76,8 +76,8 @@ watch(() => props.email, load);
       <button class="ghost close" @click="emit('close')" aria-label="Close">✕</button>
       <p v-if="error" class="banner alert">{{ error }}</p>
       <template v-if="sub">
-        <h2>{{ sub.name }}</h2>
-        <div class="contact">
+        <h2 class="keep">{{ sub.name }}</h2>
+        <div class="contact keep">
           <a :href="`mailto:${sub.email}`">{{ sub.email }}</a>
           <a v-if="sub.phone" :href="`tel:${sub.phone}`">{{ sub.phone }}</a>
           <span class="muted">
@@ -107,7 +107,7 @@ watch(() => props.email, load);
           </div>
           <div>
             <div class="k">Status</div>
-            <div class="v cap">{{ sub.status.value }}</div>
+            <div class="v">{{ sub.status.value }}</div>
             <div class="s">{{ sub.status.source === 'manual' ? `set by staff (history says ${sub.status.inferred})` : 'from order history' }}</div>
           </div>
           <div>
@@ -131,24 +131,24 @@ watch(() => props.email, load);
             <label class="field">
               Cadence
               <select v-model="form.cadence">
-                <option value="">From history</option>
+                <option value="">from history</option>
                 <option v-for="(l, k) in cadenceLabel" :key="k" :value="k">{{ l }}</option>
               </select>
             </label>
             <label class="field">
               Delivery day
               <select v-model="form.delivery_weekday">
-                <option value="">From history</option>
+                <option value="">from history</option>
                 <option v-for="(d, i) in WEEKDAYS" :key="i" :value="String(i)">{{ d }}</option>
               </select>
             </label>
             <label class="field">
               Status
               <select v-model="form.status">
-                <option value="">From history</option>
-                <option value="active">Active</option>
-                <option value="paused">Paused</option>
-                <option value="cancelled">Cancelled</option>
+                <option value="">from history</option>
+                <option value="active">active</option>
+                <option value="paused">paused</option>
+                <option value="cancelled">cancelled</option>
               </select>
             </label>
           </div>
@@ -202,14 +202,13 @@ watch(() => props.email, load);
 </template>
 
 <style scoped>
-.scrim { position: fixed; inset: 0; background: rgba(31, 29, 26, 0.25); z-index: 20; display: flex; justify-content: flex-end; }
-.drawer { width: min(640px, 100%); height: 100%; overflow-y: auto; border-radius: 0; padding: 28px 28px 40px; position: relative; display: grid; gap: 20px; align-content: start; }
+.scrim { position: fixed; inset: 0; background: rgba(0, 0, 0, 0.2); z-index: 20; display: flex; justify-content: flex-end; }
+.drawer { width: min(640px, 100%); height: 100%; overflow-y: auto; background: var(--paper); border: 0; border-left: 1px solid var(--line-2); padding: 28px 28px 40px; position: relative; display: grid; gap: 20px; align-content: start; }
 .close { position: absolute; top: 14px; right: 14px; }
 .contact { display: grid; gap: 2px; margin-top: -12px; font-size: 13px; }
-.facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; padding: 16px; background: var(--paper); border-radius: 8px; }
-.k { font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ink-3); font-weight: 600; }
+.facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; padding: 16px 0; border-top: 1px solid var(--line-2); border-bottom: 1px solid var(--line); }
+.k { font-size: 12px; color: var(--ink-3); }
 .v { font-weight: 500; margin-top: 2px; }
-.cap { text-transform: capitalize; }
 .s { font-size: 11.5px; color: var(--ink-3); }
 .s.warnt { color: var(--warn); }
 section { display: grid; gap: 6px; }

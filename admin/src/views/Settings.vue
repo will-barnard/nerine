@@ -132,8 +132,8 @@ async function changePassword() {
         <input v-model="newUser.email" placeholder="Email" type="email" />
         <input v-model="newUser.password" placeholder="Initial password (10+ chars)" type="text" autocomplete="off" />
         <select v-model="newUser.role">
-          <option value="staff">Staff</option>
-          <option value="admin">Admin</option>
+          <option value="staff">staff</option>
+          <option value="admin">admin</option>
         </select>
         <button @click="addUser">Add</button>
       </div>
@@ -154,5 +154,5 @@ async function changePassword() {
 .block { display: grid; gap: 14px; margin-bottom: 18px; }
 .field-row { display: grid; gap: 6px; }
 .label { font-size: 12px; font-weight: 500; color: var(--ink-2); }
-button.dayon { background: var(--sage); color: #fff; border-color: var(--sage); }
+button.dayon { background: var(--ink); color: #fff; border-color: var(--ink); }
 </style>

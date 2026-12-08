@@ -94,11 +94,11 @@ const movedIn = (e) => e.change?.action === 'move';
               </div>
               <div v-if="day.closed" class="closed-label">{{ day.closed.label || 'Closed' }}</div>
               <div class="names">
-                <div v-for="e in day.entries.slice(0, 6)" :key="e.key" class="nm" :class="[e.plan.style, { conflict: e.conflict }]">
+                <div v-for="e in day.entries.slice(0, 6)" :key="e.key" class="nm keep" :class="[e.plan.style, { conflict: e.conflict }]">
                   <span v-if="movedIn(e)">↪ </span>{{ e.name.split(' ')[0] }}
                 </div>
                 <div v-if="day.entries.length > 6" class="muted small">+{{ day.entries.length - 6 }} more</div>
-                <div v-for="e in day.skipped" :key="'s' + e.key" class="nm skipped">{{ e.name.split(' ')[0] }}</div>
+                <div v-for="e in day.skipped" :key="'s' + e.key" class="nm keep skipped">{{ e.name.split(' ')[0] }}</div>
               </div>
             </button>
           </template>
@@ -124,21 +124,21 @@ const movedIn = (e) => e.change?.action === 'move';
         </div>
         <div v-for="e in selectedDay.entries" :key="e.key" class="entry">
           <div class="row">
-            <strong>{{ e.name }}</strong>
+            <strong class="keep">{{ e.name }}</strong>
             <span v-if="e.plan.style" class="chip" :class="e.plan.style">{{ e.plan.style }}</span>
             <span>{{ money(e.plan.price) }}</span>
             <span class="spacer" />
             <span v-if="e.source === 'order'" class="chip ok" title="Already charged in Squarespace">order #{{ e.orderId }}</span>
             <span v-else class="chip grey" title="Projected from their billing cycle">projected</span>
           </div>
-          <div class="small muted">
+          <div class="small muted keep">
             {{ e.address.line1 }}<template v-if="e.address.line2">, {{ e.address.line2 }}</template>, {{ e.address.city }} · {{ e.phone }}
           </div>
           <div v-if="movedIn(e)" class="small">↪ moved from {{ fmtDay(e.originalDate) }}</div>
-          <div v-if="e.notes" class="small note">{{ e.notes }}</div>
+          <div v-if="e.notes" class="small note keep">{{ e.notes }}</div>
         </div>
         <div v-for="e in selectedDay.skipped" :key="'s' + e.key" class="entry skipped">
-          <strong>{{ e.name }}</strong> <span class="chip grey">skipped</span>
+          <strong class="keep">{{ e.name }}</strong> <span class="chip grey">skipped</span>
         </div>
         <p v-if="!selectedDay.entries.length && !selectedDay.skipped.length" class="muted">No subscription deliveries.</p>
       </aside>
@@ -148,44 +148,45 @@ const movedIn = (e) => e.change?.action === 'move';
 
 <style scoped>
 .legend { gap: 16px; margin-bottom: 10px; }
-.sw { display: inline-block; width: 12px; height: 12px; border-radius: 3px; vertical-align: -2px; border: 1px solid var(--line-2); }
+.sw { display: inline-block; width: 12px; height: 12px; vertical-align: -2px; border: 1px solid var(--line-2); }
 .sw.closed { background: repeating-linear-gradient(135deg, var(--alert-soft) 0 4px, #fff 4px 8px); }
-.sw.off { background: #f0ece5; }
+.sw.off { background: var(--fill); }
 .sw.over { background: var(--warn-soft); border-color: var(--warn); }
 
 .cal { overflow: hidden; }
 .cal-head, .cal-row { display: grid; grid-template-columns: repeat(7, 1fr) 54px; }
-.cal-head > div { padding: 8px 10px; font: 600 11px var(--sans); letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-3); border-bottom: 1px solid var(--line); }
+.cal-head > div { padding: 8px 10px; font: 12px var(--sans); color: var(--ink-3); border-bottom: 1px solid var(--line-2); }
 .cal-head .wk { text-align: center; }
 .cell {
   all: unset; box-sizing: border-box; min-height: 118px; padding: 8px; border-right: 1px solid var(--line);
   border-bottom: 1px solid var(--line); cursor: pointer; display: flex; flex-direction: column; gap: 4px; background: var(--card);
 }
-.cell:hover { background: #faf7f2; }
-.cell.pad { background: #f4f1ec; cursor: default; }
-.cell.off { background: #f4f1eb; }
-.cell.closed { background: repeating-linear-gradient(135deg, var(--alert-soft) 0 6px, #fffaf8 6px 14px); }
+.cell:hover { background: var(--fill); }
+.cell.pad { background: var(--paper); cursor: default; }
+.cell.off { background: var(--paper); }
+.cell.closed { background: repeating-linear-gradient(135deg, var(--alert-soft) 0 6px, var(--card) 6px 14px); }
 .cell.over { box-shadow: inset 0 0 0 2px var(--warn); }
 .cell.past { opacity: 0.55; }
-.cell.today .dn { background: var(--sage); color: #fff; border-radius: 99px; padding: 0 7px; }
-.cell.sel { box-shadow: inset 0 0 0 2px var(--sage); }
+.cell.today .dn::before { content: '● '; font-size: 9px; vertical-align: 2px; }
+.cell.sel { box-shadow: inset 0 0 0 2px var(--ink); }
 .cell-top { display: flex; justify-content: space-between; align-items: center; }
-.dn { font-weight: 600; font-size: 13px; }
+.dn { font-weight: 500; font-size: 13px; }
 .mo { font-weight: 500; color: var(--ink-3); margin-left: 4px; }
-.cnt { font: 600 18px/1 var(--serif); color: var(--sage); }
-.closed-label { font-size: 11px; font-weight: 600; color: var(--alert); }
+.cnt { font: 300 20px/1 var(--display); color: var(--ink); }
+.closed-label { font-size: 11px; font-weight: 500; color: var(--alert); }
 .names { display: grid; gap: 2px; }
-.nm { font-size: 11.5px; padding: 1px 6px; border-radius: 4px; background: var(--sage-soft); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.nm.vase { background: #e7eef3; }
-.nm.wrapped { background: var(--blush); }
-.nm.conflict { background: var(--alert); color: #fff; }
-.nm.skipped { background: none; color: var(--ink-3); text-decoration: line-through; }
-.wk-total { display: grid; place-items: center; font: 600 18px var(--serif); color: var(--ink-2); border-bottom: 1px solid var(--line); background: #f8f5f0; }
+.nm { font-size: 11.5px; padding: 0 6px; border: 1px solid var(--line-2); background: transparent; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.nm.vase { background: transparent; }
+.nm.wrapped { border-color: transparent; }
+.nm.wrapped { background: var(--fill-2); }
+.nm.conflict { background: var(--alert); border-color: var(--alert); color: #fff; }
+.nm.skipped { background: none; border-color: transparent; color: var(--ink-3); text-decoration: line-through; }
+.wk-total { display: grid; place-items: center; font: 300 18px var(--display); color: var(--ink-2); border-bottom: 1px solid var(--line); background: var(--paper); }
 
-.scrim { position: fixed; inset: 0; background: rgba(31, 29, 26, 0.25); z-index: 20; display: flex; justify-content: flex-end; }
-.drawer { width: min(520px, 100%); height: 100%; overflow-y: auto; border-radius: 0; padding: 28px; display: grid; gap: 14px; align-content: start; position: relative; }
+.scrim { position: fixed; inset: 0; background: rgba(0, 0, 0, 0.2); z-index: 20; display: flex; justify-content: flex-end; }
+.drawer { width: min(520px, 100%); height: 100%; overflow-y: auto; background: var(--paper); border: 0; border-left: 1px solid var(--line-2); padding: 28px; display: grid; gap: 14px; align-content: start; position: relative; }
 .close { position: absolute; top: 14px; right: 14px; }
 .entry { padding: 12px 0; border-top: 1px solid var(--line); display: grid; gap: 4px; }
 .entry.skipped { color: var(--ink-3); }
-.note { background: var(--warn-soft); padding: 4px 8px; border-radius: 6px; }
+.note { background: var(--fill-2); padding: 4px 8px; }
 </style>

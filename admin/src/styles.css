@@ -1,106 +1,120 @@
+/*
+ * petal hq — styled after nerinefloral.com: flat #f0f0f0 page, black type, a
+ * light grotesk, hairline rules, everything lowercase, ● for "you are here".
+ *
+ * The site's typeface is Ambiant (a licensed font uploaded to Squarespace). It
+ * is first in the stack so it takes over if the shop's webfont files are added
+ * to admin/public/fonts and declared below; until then Inter Tight stands in.
+ *
+ * Colour is reserved for state the staff must act on (closed days, conflicts,
+ * guesses). Everything else stays black on grey like the storefront.
+ */
+
 :root {
-  --paper: #f7f4ef;
-  --card: #fffdf9;
-  --ink: #1f1d1a;
-  --ink-2: #5d5750;
-  --ink-3: #958d84;
-  --line: #e6e0d6;
-  --line-2: #d6cec2;
-  --sage: #384a3b;
-  --sage-2: #5d7561;
-  --sage-soft: #e8ede6;
-  --blush: #f3e3dc;
-  --clay: #b5694a;
-  --alert: #a8402c;
-  --alert-soft: #f8e4de;
-  --warn: #9a6a12;
-  --warn-soft: #f7eed8;
-  --ok: #3d6b47;
-  --ok-soft: #e2eee3;
-  --serif: 'Cormorant Garamond', Georgia, serif;
-  --sans: 'Inter', system-ui, -apple-system, sans-serif;
-  --radius: 10px;
-  --shadow: 0 1px 2px rgba(31, 29, 26, 0.04), 0 4px 16px rgba(31, 29, 26, 0.05);
+  --paper: #f0f0f0;
+  --card: #f7f7f7;
+  --ink: #000;
+  --ink-2: rgba(0, 0, 0, 0.62);
+  --ink-3: rgba(0, 0, 0, 0.42);
+  --line: rgba(0, 0, 0, 0.12);
+  --line-2: rgba(0, 0, 0, 0.28);
+  --fill: rgba(0, 0, 0, 0.06);
+  --fill-2: rgba(0, 0, 0, 0.1);
+  --alert: #b0301c;
+  --alert-soft: #f3dcd7;
+  --warn: #7d5a00;
+  --warn-soft: #ece3cb;
+  --display: 'Ambiant Light', 'Ambiant', 'Inter Tight', 'Helvetica Neue', Arial, sans-serif;
+  --sans: 'Ambiant Regular', 'Ambiant', 'Inter Tight', 'Helvetica Neue', Arial, sans-serif;
+  --wordmark: 'Newsreader', Georgia, serif;
 }
 
 * { box-sizing: border-box; }
-html, body { margin: 0; background: var(--paper); color: var(--ink); font: 14px/1.45 var(--sans); }
-body { -webkit-font-smoothing: antialiased; }
-a { color: var(--sage); }
-h1, h2, h3 { font-family: var(--serif); font-weight: 600; letter-spacing: 0.01em; margin: 0; }
-h1 { font-size: 34px; line-height: 1.1; }
-h2 { font-size: 24px; }
-h3 { font-size: 19px; }
+html, body { margin: 0; background: var(--paper); color: var(--ink); font: 13px/1.45 var(--sans); letter-spacing: 0.01em; }
+body { -webkit-font-smoothing: antialiased; text-transform: lowercase; }
 
-.page { padding: 28px 36px 60px; max-width: 1400px; }
-.page-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; margin-bottom: 22px; flex-wrap: wrap; }
-.page-head p { margin: 6px 0 0; color: var(--ink-2); max-width: 640px; }
+/* Customer data keeps its real case: names, emails, addresses, notes, and
+ * anything staff type. Lowercasing "McNear" or an apartment number is a
+ * delivery mistake waiting to happen. */
+.keep, input, select, textarea, table.data td { text-transform: none; }
+
+a { color: inherit; text-underline-offset: 3px; }
+h1, h2, h3 { font-family: var(--display); font-weight: 300; margin: 0; letter-spacing: -0.02em; }
+h1 { font-size: 35px; line-height: 1.1; }
+h2 { font-size: 22px; }
+h3 { font-size: 17px; }
+
+.page { padding: 32px 40px 64px; max-width: 1400px; }
+.page-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; margin-bottom: 26px; flex-wrap: wrap; }
+.page-head p { margin: 8px 0 0; color: var(--ink-2); max-width: 620px; }
 .row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
 .spacer { flex: 1; }
 .muted { color: var(--ink-3); }
 .small { font-size: 12px; }
 
-.card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); }
+.card { background: var(--card); border: 1px solid var(--line); }
 .card-pad { padding: 18px 20px; }
 
 button, .btn {
-  font: 500 13px var(--sans); border: 1px solid var(--line-2); background: var(--card); color: var(--ink);
-  padding: 7px 12px; border-radius: 8px; cursor: pointer; text-decoration: none; display: inline-flex;
-  align-items: center; gap: 6px; white-space: nowrap; transition: background 0.12s, border-color 0.12s;
+  font: 13px var(--sans); text-transform: lowercase; border: 1px solid var(--line-2); background: transparent;
+  color: var(--ink); padding: 6px 12px; border-radius: 0; cursor: pointer; text-decoration: none;
+  display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; transition: background 0.12s;
 }
-button:hover, .btn:hover { border-color: var(--ink-3); }
-button:disabled { opacity: 0.5; cursor: default; }
-button.primary, .btn.primary { background: var(--sage); border-color: var(--sage); color: #fff; }
-button.primary:hover, .btn.primary:hover { background: #2d3c30; }
-button.ghost { border-color: transparent; background: transparent; color: var(--ink-2); }
-button.ghost:hover { background: var(--sage-soft); }
+button:hover, .btn:hover { background: var(--fill); }
+button:disabled { opacity: 0.4; cursor: default; }
+button.primary, .btn.primary { background: var(--ink); border-color: var(--ink); color: #fff; }
+button.primary:hover, .btn.primary:hover { background: #333; }
+button.ghost { border-color: transparent; color: var(--ink-2); }
+button.ghost:hover { background: var(--fill); color: var(--ink); }
 button.danger { color: var(--alert); }
-button.sm { padding: 4px 9px; font-size: 12px; }
+button.sm { padding: 3px 9px; font-size: 12px; }
 
 input, select, textarea {
-  font: 14px var(--sans); color: var(--ink); background: #fff; border: 1px solid var(--line-2);
-  border-radius: 8px; padding: 7px 10px; outline: none;
+  font: 13px var(--sans); color: var(--ink); background: #fff; border: 1px solid var(--line-2);
+  border-radius: 0; padding: 6px 9px; outline: none;
 }
-input:focus, select:focus, textarea:focus { border-color: var(--sage-2); box-shadow: 0 0 0 3px var(--sage-soft); }
-label.field { display: grid; gap: 5px; font-size: 12px; font-weight: 500; color: var(--ink-2); }
+input:focus, select:focus, textarea:focus { border-color: var(--ink); }
+input::placeholder, textarea::placeholder { text-transform: lowercase; color: var(--ink-3); }
+label.field { display: grid; gap: 5px; font-size: 12px; color: var(--ink-2); }
 
+/* chips: outline vs filled stands in for colour. vase = outline, wrapped = filled. */
 .chip {
-  display: inline-flex; align-items: center; gap: 4px; padding: 2px 8px; border-radius: 99px; font-size: 11.5px;
-  font-weight: 500; background: var(--sage-soft); color: var(--sage); white-space: nowrap;
+  display: inline-flex; align-items: center; gap: 4px; padding: 1px 7px; font-size: 11.5px;
+  border: 1px solid var(--line-2); color: var(--ink); white-space: nowrap; text-transform: lowercase;
 }
-.chip.vase { background: #e7eef3; color: #34556b; }
-.chip.wrapped { background: var(--blush); color: #8a4a33; }
-.chip.alert { background: var(--alert-soft); color: var(--alert); }
-.chip.warn { background: var(--warn-soft); color: var(--warn); }
-.chip.ok { background: var(--ok-soft); color: var(--ok); }
-.chip.grey { background: #eeebe6; color: var(--ink-2); }
+.chip.vase { background: transparent; }
+.chip.wrapped { background: var(--fill-2); border-color: transparent; }
+.chip.ok { background: var(--ink); color: #fff; border-color: var(--ink); }
+.chip.grey { color: var(--ink-3); border-color: var(--line); }
+.chip.alert { background: var(--alert-soft); color: var(--alert); border-color: transparent; }
+.chip.warn { background: var(--warn-soft); color: var(--warn); border-color: transparent; }
 
 table.data { width: 100%; border-collapse: collapse; }
 table.data th {
-  text-align: left; font: 600 11px var(--sans); letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-3);
-  padding: 10px 12px; border-bottom: 1px solid var(--line); position: sticky; top: 0; background: var(--card);
+  text-align: left; font: 12px var(--sans); color: var(--ink-3); text-transform: lowercase;
+  padding: 10px 12px; border-bottom: 1px solid var(--line-2); position: sticky; top: 0; background: var(--card);
 }
 table.data td { padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: middle; }
 table.data tr:last-child td { border-bottom: 0; }
 table.data tr.clickable { cursor: pointer; }
-table.data tr.clickable:hover td { background: #faf7f2; }
+table.data tr.clickable:hover td { background: var(--fill); }
 
-.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-bottom: 20px; }
-.stat { padding: 14px 16px; }
-.stat .label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ink-3); font-weight: 600; }
-.stat .value { font: 600 30px/1.1 var(--serif); margin-top: 4px; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0; margin-bottom: 26px; border-top: 1px solid var(--line-2); }
+.stat { padding: 14px 16px 14px 0; background: transparent; border: 0; }
+.stat .label { font-size: 12px; color: var(--ink-3); }
+.stat .value { font: 300 34px/1.1 var(--display); letter-spacing: -0.02em; margin-top: 6px; }
 .stat .sub { font-size: 12px; color: var(--ink-2); }
 
-.banner { padding: 10px 14px; border-radius: 8px; font-size: 13px; display: flex; gap: 10px; align-items: center; margin-bottom: 16px; }
-.banner.warn { background: var(--warn-soft); color: #6d4c10; }
+.banner { padding: 10px 14px; font-size: 13px; display: flex; gap: 10px; align-items: center; margin-bottom: 16px; flex-wrap: wrap; }
+.banner.warn { background: var(--warn-soft); color: var(--warn); }
 .banner.alert { background: var(--alert-soft); color: var(--alert); }
-.banner.ok { background: var(--ok-soft); color: var(--ok); }
+.banner.ok { background: var(--fill-2); color: var(--ink); }
 .error { color: var(--alert); font-size: 13px; }
 
-.seg { display: inline-flex; border: 1px solid var(--line-2); border-radius: 8px; overflow: hidden; }
-.seg button { border: 0; border-radius: 0; border-right: 1px solid var(--line-2); }
+.seg { display: inline-flex; border: 1px solid var(--line-2); }
+.seg button { border: 0; border-right: 1px solid var(--line-2); }
 .seg button:last-child { border-right: 0; }
-.seg button.on { background: var(--sage); color: #fff; }
+.seg button.on { background: var(--ink); color: #fff; }
 
 .empty { padding: 40px; text-align: center; color: var(--ink-3); }
 

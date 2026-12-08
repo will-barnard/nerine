@@ -1,4 +1,4 @@
-# nerine — Mission Control
+# petal hq — nerine back office
 
 Back office for [Nerine](https://www.nerinefloral.com), a Chicago floral studio. Phase 1 is a subscription
 viewer and holiday reschedule planner fed by Squarespace order exports. Later phases add the Stripe storefront,
@@ -11,7 +11,7 @@ backend/     Express API + Postgres (shared by every module)
   migrations/  numbered .sql, applied on boot, tracked in schema_migrations
   src/routes/  thin HTTP handlers
   src/services/ importer, subscription inference, schedule projection, auth
-admin/       Vue 3 staff app (Mission Control) — the public service for now
+admin/       Vue 3 staff app (petal hq) — the public service for now
 docker-compose.yml, beachhead.json   Beachhead deploy
 ```
 

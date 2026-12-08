@@ -1,4 +1,4 @@
--- Initial schema for Nerine Mission Control.
+-- Initial schema for petal hq (Nerine back office).
 --
 -- Orders come from Squarespace CSV exports for now. order_id is Squarespace's
 -- order number, so re-importing a newer export upserts in place (fulfillment

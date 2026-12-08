@@ -2,7 +2,7 @@
   "name": "nerine-admin",
   "version": "0.1.0",
   "private": true,
-  "description": "Nerine Mission Control — staff admin (subscriptions, schedule, holiday rescheduling)",
+  "description": "petal hq — Nerine staff admin (subscriptions, schedule, holiday rescheduling)",
   "type": "module",
   "scripts": {
     "dev": "vite",

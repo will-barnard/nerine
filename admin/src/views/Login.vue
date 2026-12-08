@@ -2,6 +2,7 @@
 import { ref, onMounted } from 'vue';
 import { useRoute, useRouter } from 'vue-router';
 import { useSession } from '../stores/session';
+import Wordmark from '../components/Wordmark.vue';
 
 const session = useSession();
 const route = useRoute();
@@ -45,29 +46,29 @@ async function submit() {
 <template>
   <div class="wrap">
     <form class="card box" @submit.prevent="submit">
-      <div class="wordmark">nerine</div>
+      <div class="wordmark"><Wordmark :size="48" /></div>
       <p class="muted lead">
-        {{ session.needsSetup ? 'Create the first account. It becomes the admin and can add staff afterwards.' : 'Mission control' }}
+        {{ session.needsSetup ? 'create the first account. it becomes the admin and can add staff afterwards.' : 'petal hq' }}
       </p>
-      <label v-if="session.needsSetup" class="field">Your name <input v-model="name" autocomplete="name" /></label>
-      <label class="field">Email <input v-model="email" type="email" autocomplete="username" required /></label>
+      <label v-if="session.needsSetup" class="field">your name <input v-model="name" autocomplete="name" /></label>
+      <label class="field">email <input v-model="email" type="email" autocomplete="username" required /></label>
       <label class="field">
-        Password
+        password
         <input v-model="password" type="password" :autocomplete="session.needsSetup ? 'new-password' : 'current-password'" required />
       </label>
       <label v-if="session.setupTokenRequired" class="field">
-        Setup token <input v-model="setupToken" autocomplete="off" required />
+        setup token <input v-model="setupToken" autocomplete="off" required />
       </label>
       <p v-if="error" class="error">{{ error }}</p>
-      <button class="primary" :disabled="busy">{{ session.needsSetup ? 'Create admin account' : 'Sign in' }}</button>
+      <button class="primary" :disabled="busy">{{ session.needsSetup ? 'create admin account' : 'sign in' }}</button>
     </form>
   </div>
 </template>
 
 <style scoped>
-.wrap { min-height: 100vh; display: grid; place-items: center; padding: 20px; background: radial-gradient(circle at 30% 20%, #f3e3dc 0, transparent 45%), var(--paper); }
-.box { width: 360px; padding: 34px 30px; display: grid; gap: 14px; }
-.wordmark { font: 600 46px/1 var(--serif); color: var(--sage); text-align: center; }
-.lead { text-align: center; margin: -4px 0 8px; }
-button { justify-content: center; padding: 10px; }
+.wrap { min-height: 100vh; display: grid; place-items: center; padding: 20px; }
+.box { width: 340px; padding: 36px 30px; display: grid; gap: 14px; }
+.wordmark { display: flex; justify-content: center; }
+.lead { text-align: center; margin: -4px 0 10px; }
+button { justify-content: center; padding: 9px; }
 </style>

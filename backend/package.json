@@ -2,7 +2,7 @@
   "name": "nerine-backend",
   "version": "0.1.0",
   "private": true,
-  "description": "Nerine Mission Control API — orders import, subscriptions, delivery schedule",
+  "description": "petal hq API (Nerine) — orders import, subscriptions, delivery schedule",
   "main": "src/index.js",
   "scripts": {
     "start": "node src/index.js",
