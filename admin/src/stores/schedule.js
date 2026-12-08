@@ -2,7 +2,7 @@ import { defineStore } from 'pinia';
 import { api } from '../api';
 import { addDays, todayLocal, weekStart } from '../dates';
 
-// One store for the schedule window, closures and reschedule changes. The
+// One store for the schedule window, open/closed days and reschedule changes. The
 // Schedule and Holidays views share it so a change made on one is reflected on
 // the other without a refetch dance.
 export const useSchedule = defineStore('schedule', {
@@ -45,12 +45,17 @@ export const useSchedule = defineStore('schedule', {
       await this.load();
       return r.updated;
     },
-    async addClosures(closures) {
-      await api.post('/closures', { closures });
+    // overrides: [{ date, status: 'closed' | 'open', label }]
+    async setOverrides(overrides) {
+      await api.post('/day-overrides', { overrides });
       await this.load();
     },
-    async removeClosure(date) {
-      await api.del(`/closures/${date}`);
+    async removeOverride(date) {
+      await api.del(`/day-overrides/${date}`);
+      await this.load();
+    },
+    async setClosedWeekdays(days) {
+      await api.put('/settings', { closed_weekdays: [...days].sort() });
       await this.load();
     },
   },

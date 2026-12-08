@@ -2,12 +2,12 @@
 import { computed, onMounted, ref } from 'vue';
 import { useSchedule } from '../stores/schedule';
 import { downloadUrl } from '../api';
-import { WD_SHORT, addDays, diffDays, fmtDay, money, todayLocal, weekStart, cadenceLabel } from '../dates';
+import { WD_SHORT, WEEKDAYS, addDays, diffDays, fmtDay, money, todayLocal, weekStart, weekday, cadenceLabel } from '../dates';
 
 const store = useSchedule();
 const error = ref('');
 const flash = ref('');
-const newClosure = ref({ date: '', label: '' });
+const newOverride = ref({ date: '', label: '', status: 'closed' });
 const pickDate = ref({}); // entry.key -> date typed in the "other date" input
 const bulkTarget = ref({}); // closed date -> target date for "move all"
 
@@ -31,12 +31,12 @@ function presets() {
   ].filter((p) => p.date >= today);
 }
 
-// Planner window: this week through two weeks past the last upcoming closure,
-// so knock-on load in the following week is visible.
-function windowFor(closures) {
+// Planner window: this week through two weeks past the last upcoming holiday
+// closure, so knock-on load in the following week is visible.
+function windowFor(overrides) {
   const today = todayLocal();
   const from = weekStart(today);
-  const upcoming = closures.map((c) => c.date).filter((d) => d >= today).sort();
+  const upcoming = overrides.filter((o) => o.status === 'closed').map((c) => c.date).filter((d) => d >= today).sort();
   const last = upcoming.at(-1);
   let to = last ? addDays(weekStart(last), 20) : addDays(from, 41);
   if (diffDays(from, to) > 118) to = addDays(from, 118);
@@ -45,7 +45,7 @@ function windowFor(closures) {
 
 async function reload() {
   await store.load();
-  const w = windowFor(store.data?.closures || []);
+  const w = windowFor(store.data?.overrides || []);
   if (w.from !== store.from || w.to !== store.to) await store.load(w);
 }
 onMounted(reload);
@@ -63,26 +63,44 @@ async function run(fn, msg) {
   }
 }
 
-const closureSet = computed(() => new Set((store.data?.closures || []).map((c) => c.date)));
-const availablePresets = computed(() => presets().filter((p) => !closureSet.value.has(p.date)));
-const upcomingClosures = computed(() => (store.data?.closures || []).filter((c) => c.date >= (store.data?.today || '')));
+const upcomingOverrides = computed(() => (store.data?.overrides || []).filter((o) => o.date >= (store.data?.today || '')));
+const upcomingClosures = computed(() => upcomingOverrides.value.filter((o) => o.status === 'closed'));
+const upcomingOpenings = computed(() => upcomingOverrides.value.filter((o) => o.status === 'open'));
+const overrideSet = computed(() => new Set(upcomingOverrides.value.map((o) => o.date)));
+// Hide presets already set, and ones that fall on a regular closed day anyway.
+const availablePresets = computed(() =>
+  presets().filter(
+    (p) => !overrideSet.value.has(p.date) && !(store.data?.settings.closedWeekdays || []).includes(weekday(p.date))
+  )
+);
+const weeklyClosedText = computed(() =>
+  (store.data?.settings.closedWeekdays || [])
+    .slice()
+    .sort((a, b) => ((a + 6) % 7) - ((b + 6) % 7))
+    .map((d) => WEEKDAYS[d] + 's')
+    .join(' + ')
+);
 
 async function addPreset(p) {
-  await run(() => store.addClosures([p]), `Closed ${fmtDay(p.date)}`);
+  await run(() => store.setOverrides([{ ...p, status: 'closed' }]), `Closed ${fmtDay(p.date)}`);
   await reload();
 }
 async function addAllPresets() {
-  await run(() => store.addClosures(availablePresets.value), 'Holiday closures added');
+  await run(
+    () => store.setOverrides(availablePresets.value.map((p) => ({ ...p, status: 'closed' }))),
+    'Holiday closures added'
+  );
   await reload();
 }
 async function addCustom() {
-  if (!newClosure.value.date) return;
-  await run(() => store.addClosures([{ ...newClosure.value }]), `Closed ${fmtDay(newClosure.value.date)}`);
-  newClosure.value = { date: '', label: '' };
+  const o = newOverride.value;
+  if (!o.date) return;
+  await run(() => store.setOverrides([{ ...o }]), `${o.status === 'open' ? 'Opened' : 'Closed'} ${fmtDay(o.date)}`);
+  newOverride.value = { date: '', label: '', status: 'closed' };
   await reload();
 }
-async function removeClosure(date) {
-  await run(() => store.removeClosure(date));
+async function removeOverride(date) {
+  await run(() => store.removeOverride(date));
 }
 
 // Worklist grouped by the date each delivery was originally going to land on.
@@ -93,12 +111,13 @@ const groups = computed(() => {
     if (!map.has(e.originalDate)) map.set(e.originalDate, []);
     map.get(e.originalDate).push(e);
   }
-  const closedLabel = new Map(store.data.closures.map((c) => [c.date, c.label]));
   return [...map.entries()]
     .sort(([a], [b]) => (a < b ? -1 : 1))
     .map(([date, entries]) => ({
       date,
-      label: closedLabel.get(date),
+      label: entries[0].originalDay?.closed
+        ? entries[0].originalDay.label || (entries[0].originalDay.source === 'weekly' ? 'shop closed' : 'closed')
+        : '',
       entries,
       open: entries.filter((e) => e.conflict).length,
       suggestion: entries.find((e) => e.conflict)?.suggestions,
@@ -186,16 +205,24 @@ async function bulkSkip(g) {
       <!-- 1. Closures -->
       <section class="card card-pad block">
         <div class="row">
-          <h2>1 · Closed days</h2>
+          <h2>1 · open + closed days</h2>
           <span class="spacer" />
           <button v-if="availablePresets.length > 1" class="primary" @click="addAllPresets">Close all holidays below</button>
         </div>
         <div class="row">
+          <span class="weekly">closed every week: <strong>{{ weeklyClosedText || 'none' }}</strong>
+            <RouterLink to="/settings" class="small muted">change</RouterLink></span>
+        </div>
+        <div class="row">
           <span v-for="c in upcomingClosures" :key="c.date" class="closure">
             <strong>{{ fmtDay(c.date) }}</strong> {{ c.label }}
-            <button class="ghost sm" title="Re-open" @click="removeClosure(c.date)">✕</button>
+            <button class="ghost sm" title="Re-open" @click="removeOverride(c.date)">✕</button>
           </span>
-          <span v-if="!upcomingClosures.length" class="muted">No closures set yet.</span>
+          <span v-for="c in upcomingOpenings" :key="c.date" class="closure opening">
+            <strong>open {{ fmtDay(c.date) }}</strong> {{ c.label }}
+            <button class="ghost sm" title="Back to closed" @click="removeOverride(c.date)">✕</button>
+          </span>
+          <span v-if="!upcomingOverrides.length" class="muted">No holiday closures or extra open days set yet.</span>
         </div>
         <div class="row">
           <span v-if="availablePresets.length" class="muted small">Quick add:</span>
@@ -203,9 +230,13 @@ async function bulkSkip(g) {
             + {{ p.label }} <span class="muted">({{ fmtDay(p.date) }})</span>
           </button>
           <span class="spacer" />
-          <input v-model="newClosure.date" type="date" />
-          <input v-model="newClosure.label" placeholder="Label (e.g. Staff vacation)" style="width: 200px" />
-          <button class="sm" :disabled="!newClosure.date" @click="addCustom">Add closure</button>
+          <select v-model="newOverride.status">
+            <option value="closed">close</option>
+            <option value="open">open (extra day)</option>
+          </select>
+          <input v-model="newOverride.date" type="date" />
+          <input v-model="newOverride.label" placeholder="Label (e.g. Staff vacation)" style="width: 200px" />
+          <button class="sm" :disabled="!newOverride.date" @click="addCustom">Add</button>
         </div>
       </section>
 
@@ -340,13 +371,13 @@ async function bulkSkip(g) {
                 <div class="bar-n">{{ d.count || '' }}</div>
                 <div
                   class="bar"
-                  :class="{ closed: d.closed, over: d.overCapacity, off: !d.isDeliveryDay }"
+                  :class="{ closed: d.closed?.source === 'exception', over: d.overCapacity, off: !d.isDeliveryDay }"
                   :style="{ height: `${(d.count / maxLoad) * 85}%` }"
                 />
               </div>
             </div>
             <div class="labels">
-              <div v-for="d in w.days" :key="d.date" class="bar-l" :class="{ closedt: d.closed }">
+              <div v-for="d in w.days" :key="d.date" class="bar-l" :class="{ closedt: d.closed?.source === 'exception', weeklyt: d.closed?.source === 'weekly', opent: d.openException }">
                 {{ WD_SHORT[d.weekday] }} {{ +d.date.slice(8) }}
               </div>
             </div>
@@ -404,4 +435,9 @@ tr.resolved td { background: transparent; }
 .bar-n { font-size: 12px; font-weight: 500; color: var(--ink-2); }
 .bar-l { font-size: 11px; color: var(--ink-3); white-space: nowrap; text-align: center; }
 .bar-l.closedt { color: var(--alert); font-weight: 500; }
+.bar-l.weeklyt { text-decoration: line-through; }
+.bar-l.opent { color: var(--ink); font-weight: 500; }
+.closure.opening { background: var(--ink); color: #fff; }
+.closure.opening button { color: rgba(255, 255, 255, 0.7); }
+.weekly { font-size: 13px; color: var(--ink-2); display: inline-flex; gap: 8px; align-items: baseline; }
 </style>

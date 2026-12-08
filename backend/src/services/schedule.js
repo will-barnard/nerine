@@ -40,24 +40,48 @@ function projectDeliveries(sub, from, to, today) {
 }
 
 async function loadPlanState() {
-  const [closures, changes, deliveryWeekdays, capacity] = await Promise.all([
-    pool.query('SELECT date, label FROM closures ORDER BY date'),
+  const [overrides, changes, deliveryWeekdays, closedWeekdays, capacity] = await Promise.all([
+    pool.query('SELECT date, label, status FROM day_overrides ORDER BY date'),
     pool.query('SELECT * FROM schedule_changes ORDER BY original_date'),
     getSetting('delivery_weekdays', [4, 5, 6, 0]),
+    getSetting('closed_weekdays', [1, 2]),
     getSetting('daily_capacity', 12),
   ]);
   return {
-    closures: closures.rows,
+    overrides: overrides.rows,
     changes: changes.rows,
     deliveryWeekdays,
+    closedWeekdays,
     capacity: Number(capacity) || 0,
   };
+}
+
+// The one place that decides whether the shop is open on a date:
+// a per-date override wins, otherwise the weekly closed days apply.
+function makeCalendar(state) {
+  const overrideBy = new Map(state.overrides.map((o) => [o.date, o]));
+  function dayStatus(date) {
+    const o = overrideBy.get(date);
+    const weeklyClosed = state.closedWeekdays.includes(D.weekday(date));
+    if (o?.status === 'closed') return { closed: true, source: 'exception', label: o.label, weeklyClosed };
+    if (o?.status === 'open') return { closed: false, source: 'exception', label: o.label, weeklyClosed };
+    return { closed: weeklyClosed, source: weeklyClosed ? 'weekly' : null, label: '', weeklyClosed };
+  }
+  const isClosed = (date) => dayStatus(date).closed;
+  // A normally-closed day opened as an exception is opened to get work out,
+  // so it counts as a delivery day too.
+  const isDeliveryDay = (date) => {
+    const st = dayStatus(date);
+    if (st.closed) return false;
+    return state.deliveryWeekdays.includes(D.weekday(date)) || (st.source === 'exception' && st.weeklyClosed);
+  };
+  return { dayStatus, isClosed, isDeliveryDay };
 }
 
 async function buildSchedule({ from, to }) {
   const today = D.todayInShopTz();
   const [{ asOf, subscribers }, state] = await Promise.all([listSubscribers(), loadPlanState()]);
-  const closedBy = new Map(state.closures.map((c) => [c.date, c.label]));
+  const cal = makeCalendar(state);
   const changeBy = new Map(state.changes.map((c) => [`${c.email}|${c.original_date}`, c]));
   const usedChanges = new Set();
 
@@ -99,8 +123,8 @@ async function buildSchedule({ from, to }) {
     // Only problems still needing a decision count as conflicts. A delivery
     // deliberately moved to an off day (say Wed 12/23) is a plan, not a problem.
     e.conflict = null;
-    if (e.date && closedBy.has(e.date)) e.conflict = 'closed';
-    else if (e.date && !e.change && !state.deliveryWeekdays.includes(D.weekday(e.date))) e.conflict = 'off-day';
+    if (e.date && cal.isClosed(e.date)) e.conflict = 'closed';
+    else if (e.date && !e.change && !cal.isDeliveryDay(e.date)) e.conflict = 'off-day';
   }
 
   const days = [];
@@ -108,11 +132,14 @@ async function buildSchedule({ from, to }) {
     const dayEntries = entries.filter((e) => e.date === date);
     const skipped = entries.filter((e) => e.change?.action === 'skip' && e.originalDate === date);
     const count = dayEntries.length;
+    const st = cal.dayStatus(date);
     days.push({
       date,
       weekday: D.weekday(date),
-      isDeliveryDay: state.deliveryWeekdays.includes(D.weekday(date)),
-      closed: closedBy.has(date) ? { label: closedBy.get(date) } : null,
+      isDeliveryDay: cal.isDeliveryDay(date),
+      // source 'weekly' = a regular closed day; 'exception' = set for this date.
+      closed: st.closed ? { label: st.label, source: st.source } : null,
+      openException: !st.closed && st.source === 'exception' ? { label: st.label } : null,
       count,
       revenue: dayEntries.reduce((s, e) => s + (e.plan.price || 0), 0),
       overCapacity: state.capacity > 0 && count > state.capacity,
@@ -138,8 +165,8 @@ async function buildSchedule({ from, to }) {
     today,
     asOf,
     staleDays: D.diffDays(asOf, today),
-    settings: { deliveryWeekdays: state.deliveryWeekdays, capacity: state.capacity },
-    closures: state.closures,
+    settings: { deliveryWeekdays: state.deliveryWeekdays, closedWeekdays: state.closedWeekdays, capacity: state.capacity },
+    overrides: state.overrides,
     days,
     worklist,
     orphanedChanges,
@@ -150,22 +177,24 @@ async function buildSchedule({ from, to }) {
       unnotified: worklist.filter((e) => e.change && !e.change.notified).length,
     },
   };
-  for (const e of worklist) e.suggestions = suggestionsFor(e.originalDate, result, today);
+  for (const e of worklist) e.suggestions = suggestionsFor(e.originalDate, result, today, cal);
+  for (const e of worklist) {
+    const st = cal.dayStatus(e.originalDate);
+    e.originalDay = { closed: st.closed, source: st.source, label: st.label };
+  }
   return result;
 }
 
-// Earliest open day before and the next delivery day after a date, for the
-// "move to…" suggestions. Earlier looks at any open day (the shop may well
-// deliver on Wed 12/23 to get ahead of Christmas Eve); later sticks to normal
-// delivery days.
-function suggestionsFor(date, schedule, today) {
-  const closed = new Set(schedule.closures.map((c) => c.date));
+// Nearest open day before and the next delivery day after a date, for the
+// "move to…" suggestions. Earlier looks at any day the shop is open (with
+// Mon/Tue closed, Thu 12/24 suggests Wed 12/23); later sticks to delivery days.
+function suggestionsFor(date, schedule, today, cal) {
   const load = new Map(schedule.days.map((d) => [d.date, d.count]));
   let earlier = null;
   for (let i = 1; i <= 7; i++) {
     const d = D.addDays(date, -i);
     if (d < today) break;
-    if (!closed.has(d)) {
+    if (!cal.isClosed(d)) {
       earlier = d;
       break;
     }
@@ -173,7 +202,7 @@ function suggestionsFor(date, schedule, today) {
   let later = null;
   for (let i = 1; i <= 14; i++) {
     const d = D.addDays(date, i);
-    if (!closed.has(d) && schedule.settings.deliveryWeekdays.includes(D.weekday(d))) {
+    if (cal.isDeliveryDay(d)) {
       later = d;
       break;
     }

@@ -8,6 +8,7 @@ const session = useSession();
 const error = ref('');
 const flash = ref('');
 const deliveryDays = ref([]);
+const closedDays = ref([]);
 const capacity = ref(12);
 const productNames = ref('');
 const users = ref([]);
@@ -22,6 +23,7 @@ function ok(msg) {
 async function load() {
   const { settings } = await api.get('/settings');
   deliveryDays.value = settings.delivery_weekdays || [];
+  closedDays.value = settings.closed_weekdays || [];
   capacity.value = settings.daily_capacity ?? 12;
   productNames.value = (settings.subscription_product_names || []).join('\n');
   if (session.isAdmin) users.value = (await api.get('/users')).users;
@@ -33,6 +35,7 @@ async function saveSettings() {
   try {
     await api.put('/settings', {
       delivery_weekdays: [...deliveryDays.value].sort(),
+      closed_weekdays: [...closedDays.value].sort(),
       daily_capacity: Number(capacity.value),
       subscription_product_names: productNames.value.split('\n').map((s) => s.trim()).filter(Boolean),
     });
@@ -43,6 +46,9 @@ async function saveSettings() {
 }
 function toggleDay(i) {
   deliveryDays.value = deliveryDays.value.includes(i) ? deliveryDays.value.filter((d) => d !== i) : [...deliveryDays.value, i];
+}
+function toggleClosed(i) {
+  closedDays.value = closedDays.value.includes(i) ? closedDays.value.filter((d) => d !== i) : [...closedDays.value, i];
 }
 
 async function addUser() {
@@ -87,6 +93,23 @@ async function changePassword() {
 
     <section class="card card-pad block">
       <h2>Deliveries</h2>
+      <div class="field-row">
+        <div class="label">shop closed every</div>
+        <div class="row">
+          <button
+            v-for="i in [1, 2, 3, 4, 5, 6, 0]"
+            :key="i"
+            class="sm"
+            :class="{ dayon: closedDays.includes(i) }"
+            @click="toggleClosed(i)"
+          >
+            {{ WEEKDAYS[i].slice(0, 3) }}
+          </button>
+        </div>
+        <div class="muted small">
+          nothing is scheduled on these days. any single date can be opened or closed as an exception from the schedule.
+        </div>
+      </div>
       <div class="field-row">
         <div class="label">Usual delivery days</div>
         <div class="row">

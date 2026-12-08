@@ -170,39 +170,48 @@ router.post('/schedule/bulk', json, async (req, res, next) => {
   }
 });
 
-// --- Closures ---
+// --- Day overrides ---
+// Per-date exceptions to the weekly closed days: close an open day (holiday)
+// or open a closed one (an extra Tuesday before Christmas).
 
-router.get('/closures', async (_req, res, next) => {
+const listOverrides = async () =>
+  (await pool.query('SELECT date, label, status FROM day_overrides ORDER BY date')).rows;
+
+router.get('/day-overrides', async (_req, res, next) => {
   try {
-    const { rows } = await pool.query('SELECT date, label FROM closures ORDER BY date');
-    res.json({ closures: rows });
+    res.json({ overrides: await listOverrides() });
   } catch (err) {
     next(err);
   }
 });
 
-router.post('/closures', json, async (req, res, next) => {
+// Accepts one override or { overrides: [...] }. Upserts by date.
+router.post('/day-overrides', json, async (req, res, next) => {
   try {
-    const list = Array.isArray(req.body?.closures) ? req.body.closures : [req.body || {}];
-    for (const c of list) {
-      if (!D.isIsoDate(c.date)) return res.status(400).json({ error: `Invalid date: ${c.date}` });
+    const list = Array.isArray(req.body?.overrides) ? req.body.overrides : [req.body || {}];
+    for (const o of list) {
+      if (!D.isIsoDate(o.date)) return res.status(400).json({ error: `Invalid date: ${o.date}` });
+      if (o.status !== undefined && !['open', 'closed'].includes(o.status)) {
+        return res.status(400).json({ error: 'status must be open or closed' });
+      }
     }
-    for (const c of list) {
+    for (const o of list) {
       await pool.query(
-        `INSERT INTO closures (date, label) VALUES ($1, $2) ON CONFLICT (date) DO UPDATE SET label = $2`,
-        [c.date, String(c.label || '').slice(0, 100)]
+        `INSERT INTO day_overrides (date, label, status) VALUES ($1, $2, $3)
+         ON CONFLICT (date) DO UPDATE SET label = $2, status = $3`,
+        [o.date, String(o.label || '').slice(0, 100), o.status || 'closed']
       );
     }
-    const { rows } = await pool.query('SELECT date, label FROM closures ORDER BY date');
-    res.status(201).json({ closures: rows });
+    res.status(201).json({ overrides: await listOverrides() });
   } catch (err) {
     next(err);
   }
 });
 
-router.delete('/closures/:date', async (req, res, next) => {
+// Removing an override puts the date back on the weekly rule.
+router.delete('/day-overrides/:date', async (req, res, next) => {
   try {
-    await pool.query('DELETE FROM closures WHERE date = $1', [req.params.date]);
+    await pool.query('DELETE FROM day_overrides WHERE date = $1', [req.params.date]);
     res.json({ ok: true });
   } catch (err) {
     next(err);
@@ -222,6 +231,7 @@ router.get('/settings', async (_req, res, next) => {
 
 const SETTING_VALIDATORS = {
   delivery_weekdays: (v) => Array.isArray(v) && v.every((d) => Number.isInteger(d) && d >= 0 && d <= 6),
+  closed_weekdays: (v) => Array.isArray(v) && v.length < 7 && v.every((d) => Number.isInteger(d) && d >= 0 && d <= 6),
   daily_capacity: (v) => Number.isInteger(v) && v >= 0 && v <= 1000,
   subscription_product_names: (v) => Array.isArray(v) && v.length > 0 && v.every((s) => typeof s === 'string' && s.trim()),
 };
