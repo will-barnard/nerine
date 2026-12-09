@@ -1,0 +1,5783 @@
+{
+ "extractedAt": "2026-12-09T23:15:39.223Z",
+ "source": "https://www.nerinefloral.com",
+ "imageBase": "https://images.squarespace-cdn.com/content/v1/677724d7bab645666bd2d462/",
+ "media": "cdn",
+ "site": {
+  "title": "nerine",
+  "description": "",
+  "logo": "ea074a50-bfaf-4fb2-8c6d-be482f4dd8dd/Nerine_Logotype_DRAFT.png",
+  "social": [
+   "https://www.instagram.com/nerinefloral"
+  ],
+  "location": {
+   "mapLat": 41.9030451,
+   "mapLng": -87.7082349,
+   "addressTitle": "nerine",
+   "addressLine1": "3236 West Division Street",
+   "addressLine2": "Chicago, IL, 60651",
+   "addressCountry": "United States"
+  },
+  "timeZone": "America/Chicago"
+ },
+ "nav": [
+  {
+   "label": "shop",
+   "href": "/shop"
+  },
+  {
+   "label": "about",
+   "href": "/about"
+  },
+  {
+   "label": "contact",
+   "href": "/contact"
+  }
+ ],
+ "categories": [
+  {
+   "slug": "seasonal-offerings",
+   "name": "seasonal offerings"
+  },
+  {
+   "slug": "flowers",
+   "name": "flowers"
+  },
+  {
+   "slug": "potted-orchids",
+   "name": "potted orchids"
+  },
+  {
+   "slug": "merch",
+   "name": "merch"
+  },
+  {
+   "slug": "vessels",
+   "name": "vessels"
+  }
+ ],
+ "hiddenCategories": [
+  "valentines-day-offerings"
+ ],
+ "categoryOrder": {
+  "seasonal-offerings": [
+   "0jp1e8lg2kb77tyhq3rjy9his1kima-5bnct-s9w8l-e6g2f-wpkab-8yaps-yczj5-7pzdf",
+   "0jp1e8lg2kb77tyhq3rjy9his1kima-5bnct-s9w8l-e6g2f-wpkab-8yaps-rd2p5-Zpu4n-76bnd",
+   "0jp1e8lg2kb77tyhq3rjy9his1kima-5bnct-s9w8l-e6g2f-wpkab-8yaps",
+   "0jp1e8lg2kb77tyhq3rjy9his1kima-5bnct-s9w8l-e6g2f-wpkab-8yaps-yczj5",
+   "0jp1e8lg2kb77tyhq3rjy9his1kima-5bnct-s9w8l-awrt2-p7pdk",
+   "gift-card"
+  ],
+  "flowers": [
+   "0jp1e8lg2kb77tyhq3rjy9his1kima-5bnct-s9w8l",
+   "0jp1e8lg2kb77tyhq3rjy9his1kima-5bnct-s9w8l-awrt2",
+   "0jp1e8lg2kb77tyhq3rjy9his1kima-5bnct-s9w8l-awrt2-p7pdk",
+   "0jp1e8lg2kb77tyhq3rjy9his1kima-5bnct-s9w8l-awrt2-wdlh5",
+   "0jp1e8lg2kb77tyhq3rjy9his1kima-5bnct-s9w8l-e6g2f",
+   "0jp1e8lg2kb77tyhq3rjy9his1kima-5bnct-s9w8l-e6g2f-wpkab",
+   "0jp1e8lg2kb77tyhq3rjy9his1kima-5bnct-s9w8l-6xxjh",
+   "0jp1e8lg2kb77tyhq3rjy9his1kima-5bnct-s9w8l-79cbr",
+   "0jp1e8lg2kb77tyhq3rjy9his1kima-5bnct-s9w8l-79cbr-a2wcg"
+  ],
+  "potted-orchids": [
+   "0jp1e8lg2kb77tyhq3rjy9his1kima-5bnct-s9w8l-2hxz7-95ttn",
+   "0jp1e8lg2kb77tyhq3rjy9his1kima-5bnct-s9w8l-2hxz7-6236m-ngjg7",
+   "0jp1e8lg2kb77tyhq3rjy9his1kima-5bnct-s9w8l-2hxz7",
+   "0jp1e8lg2kb77tyhq3rjy9his1kima-5bnct-s9w8l-2hxz7-6236m"
+  ],
+  "merch": [
+   "0jp1e8lg2kb77tyhq3rjy9his1kima-5bnct-s9w8l-kr39y-enty8",
+   "0jp1e8lg2kb77tyhq3rjy9his1kima-5bnct-s9w8l-kr39y",
+   "0jp1e8lg2kb77tyhq3rjy9his1kima-5bnct-s9w8l-kr39y-5mdp8"
+  ],
+  "vessels": [
+   "0jp1e8lg2kb77tyhq3rjy9his1kima-5bnct-s9w8l-kr39y-enty8-necm5"
+  ],
+  "valentines-day-offerings": []
+ },
+ "forms": {
+  "local": {
+   "name": "delivery/pickup x gifting information",
+   "fields": [
+    {
+     "type": "text",
+     "title": "delivery/pickup",
+     "description": "please select when you would like your flowers",
+     "placeholder": "delivery / pickup",
+     "required": true
+    },
+    {
+     "type": "textarea",
+     "title": "gift note",
+     "description": "if you'd like to include a handwritten gift note, please write it below",
+     "placeholder": "...something sweet...",
+     "required": false
+    },
+    {
+     "type": "textarea",
+     "title": "order notes",
+     "description": "if you have any floral requests for your order or delivery date, feel free to note them here",
+     "placeholder": "cat-safe? hate roses? we'll do our best to accommodate your preferences...",
+     "required": false
+    },
+    {
+     "type": "checkbox",
+     "title": "checkbox",
+     "required": true,
+     "options": [
+      "if this order is for local delivery, you must select \"shipping\" at checkout in order for our system to calculate the delivery rate. this will then add the required delivery fee to your cart."
+     ]
+    }
+   ]
+  },
+  "shipping": {
+   "name": "gift message for shipping",
+   "fields": [
+    {
+     "type": "textarea",
+     "title": "note",
+     "description": "if you'd like to include a special note, please write it below",
+     "placeholder": "...something sweet...",
+     "required": false
+    }
+   ]
+  }
+ },
+ "pages": {
+  "/home": {
+   "url": "/home",
+   "title": "nerine | Chicago Floral Design Studio",
+   "desc": "Nerine is a Chicago floral design studio specializing in artful flowers, weddings, corporate events, and large-scale installations. Shop distinctive arrangements, explore our floral services, and bring your vision to life. ",
+   "headerVisible": false,
+   "sections": [
+    {
+     "id": "67982eebb747302cfc98459c",
+     "theme": "white",
+     "kind": "grid",
+     "height": "section-height--custom",
+     "contentWidth": "content-width--wide",
+     "verticalAlign": "vertical-alignment--middle",
+     "bg": {
+      "color": "rgb(240, 240, 240)",
+      "image": "e7de6289-d2a2-44f2-9629-44e29c478864/sitebackgroundupdated.jpg",
+      "video": null,
+      "overlay": 0
+     },
+     "grid": {
+      "mobileRows": 32,
+      "desktopRows": 38,
+      "scale": 0.0215,
+      "gap": 11
+     },
+     "blocks": [
+      {
+       "id": "yui_3_17_2_1_1738429791553_3225",
+       "area": {
+        "desktop": "1/2/4/5",
+        "mobile": "1/2/3/6",
+        "z": 4,
+        "zMobile": 8
+       },
+       "valign": "middle",
+       "type": "image",
+       "src": "61442f2f-59bb-4ff5-9772-1d7526708a9f/Nerine_Logotype_DRAFT.png",
+       "alt": "\"nerine\" written in serif font",
+       "fit": "contain",
+       "position": "30.7377% 66.2654%",
+       "href": "/home"
+      },
+      {
+       "id": "3fee29b876447449e410",
+       "area": {
+        "desktop": "6/5/7/9",
+        "mobile": "4/3/6/9",
+        "z": 3,
+        "zMobile": 7
+       },
+       "type": "text",
+       "code": true,
+       "html": "<p><a href=\"shop/flowers\">order flowers</a></p>"
+      },
+      {
+       "id": "6a37af16857dc64473a3",
+       "area": {
+        "desktop": "10/8/12/12",
+        "mobile": "5/8/7/11",
+        "z": 2,
+        "zMobile": 6
+       },
+       "type": "text",
+       "code": true,
+       "html": "<p><a href=\"/shop\">shop</a></p>"
+      },
+      {
+       "id": "yui_3_17_2_1_1738024631431_23936",
+       "area": {
+        "desktop": "4/18/6/22",
+        "mobile": "7/5/9/10",
+        "z": 1,
+        "zMobile": 5
+       },
+       "type": "text",
+       "code": true,
+       "html": "<p><a href=\"/about\">about</a></p>"
+      },
+      {
+       "id": "1f706d790b7449961ecc",
+       "area": {
+        "desktop": "8/14/10/17",
+        "mobile": "10/3/12/6",
+        "z": 3,
+        "zMobile": 7
+       },
+       "type": "text",
+       "code": true,
+       "html": "<p><a href=\"/contact\">contact</a></p>"
+      }
+     ]
+    }
+   ]
+  },
+  "/about": {
+   "url": "/about",
+   "title": "about — nerine",
+   "desc": "",
+   "headerVisible": true,
+   "sections": [
+    {
+     "id": "679af4e2c11f19074b3566a7",
+     "theme": "white",
+     "kind": "grid",
+     "height": "section-height--small",
+     "contentWidth": "content-width--wide",
+     "verticalAlign": "vertical-alignment--middle",
+     "bg": {
+      "color": "rgb(240, 240, 240)",
+      "image": null,
+      "video": null,
+      "overlay": 0.15
+     },
+     "grid": {
+      "mobileRows": 17,
+      "desktopRows": 9,
+      "scale": 0.0215,
+      "gap": 11
+     },
+     "blocks": [
+      {
+       "id": "4c04da961b5418affa79",
+       "area": {
+        "desktop": "1/4/10/8",
+        "mobile": "1/6/7/10",
+        "z": 2,
+        "zMobile": 1
+       },
+       "valign": "middle",
+       "type": "image",
+       "src": "25809a5b-9f06-42eb-a724-91a03fb6ecd1/SL_2025-3nonip.jpg",
+       "alt": "A person in a black long-sleeve shirt with a shadow silhouette of a flower and face projected on the shirt. The arms are crossed on the lap, and the lighting creates a contrast for the shadow.",
+       "fit": "contain",
+       "position": "50% 50%"
+      },
+      {
+       "id": "yui_3_17_2_1_1738208377395_4824",
+       "area": {
+        "desktop": "2/8/3/11",
+        "mobile": "1/2/3/10",
+        "z": 5,
+        "zMobile": 6
+       },
+       "type": "text",
+       "html": "<h4><strong>• </strong>nerine</h4>"
+      },
+      {
+       "id": "yui_3_17_2_1_1738208377395_8078",
+       "area": {
+        "desktop": "3/8/8/12",
+        "mobile": "1/2/5/6",
+        "z": 6,
+        "zMobile": 7
+       },
+       "valign": "bottom",
+       "type": "text",
+       "html": "<p>nerine is a type of lily named after nereids— sea nymphs from Greek mythology. it symbolizes elegance, tenderness, femininity, security, affection, and connection to nature.</p>"
+      },
+      {
+       "id": "yui_3_17_2_3_1792457840655_2085",
+       "area": {
+        "desktop": "3/14/7/23",
+        "mobile": "8/2/15/10",
+        "z": 8,
+        "zMobile": 9
+       },
+       "type": "text",
+       "html": "<p>Chicago-based floral studio, nerine, was founded in 2025 by Liz Topp + Sinéad Cleary. </p><p>nerine specializes in floral design for installations, events, weddings, brand activations, private residences, corporate offices, and editorial styling. </p><p>Influenced by their respective backgrounds in horticulture and designed objects, their practice is rooted in the cycles of nature and the artistry of sculptural design. nerine’s approach to creating floral works utilizes the flowers and foliage unique to each season’s offerings, letting the materials guide the composition. Their floral design ethos is rooted in an intentional relationship to the natural world.</p>"
+      },
+      {
+       "id": "1cf35087c81210ac8e5d",
+       "area": {
+        "desktop": "8/14/10/19",
+        "mobile": "16/2/18/6",
+        "z": 3,
+        "zMobile": 4
+       },
+       "type": "text",
+       "html": "<p>for event inquiries, <a href=\"/contact\">click here</a>. </p><p></p>"
+      }
+     ]
+    },
+    {
+     "id": "6ad6be80a12de7652cc52bc5",
+     "theme": "white",
+     "kind": "grid",
+     "height": "section-height--small",
+     "contentWidth": "content-width--wide",
+     "verticalAlign": "vertical-alignment--middle",
+     "bg": {
+      "color": "rgb(240, 240, 240)",
+      "image": null,
+      "video": null,
+      "overlay": 0.3
+     },
+     "grid": {
+      "mobileRows": 25,
+      "desktopRows": 13,
+      "scale": 0.0215,
+      "gap": 11
+     },
+     "blocks": [
+      {
+       "id": "fbac81527f9565cf7a6f",
+       "area": {
+        "desktop": "1/4/5/10",
+        "mobile": "1/2/3/10",
+        "z": 2,
+        "zMobile": 1
+       },
+       "type": "text",
+       "html": "<h4>nerine locations</h4>"
+      },
+      {
+       "id": "03650befc6bedb23b469",
+       "area": {
+        "desktop": "1/10/4/14",
+        "mobile": "3/3/5/9",
+        "z": 3,
+        "zMobile": 3
+       },
+       "type": "text",
+       "html": "<p class=\"lg\">nerine humboldt</p><p>3236 W Division St, chicago, il 60651</p><p>312.210.0251</p><p>hello@nerinefloral.com</p>"
+      },
+      {
+       "id": "7ba1054ea0b48dd6a4b8",
+       "area": {
+        "desktop": "8/10/14/14",
+        "mobile": "7/3/14/9",
+        "z": 5,
+        "zMobile": 5
+       },
+       "type": "text",
+       "html": "<p>shop hours</p><p style=\"text-align:center\">mon                                closed</p><p style=\"text-align:center\">tues                                 closed</p><p style=\"text-align:center\">weds                               closed</p><p style=\"text-align:center\">thurs                                     11-6</p><p style=\"text-align:center\">fri                                           11-6</p><p style=\"text-align:center\">sat                                         11-6</p><p style=\"text-align:center\">sun                                        11-6</p>"
+      },
+      {
+       "id": "b0d7c4033b0a89273c2d",
+       "area": {
+        "desktop": "5/10/7/14",
+        "mobile": "5/3/8/9",
+        "z": 4,
+        "zMobile": 4
+       },
+       "type": "text",
+       "html": "<p class=\"sm\">our full service flagship storefront location accommodating walk in florals, pre-orders for pick-up + delivery, as well as weddings, events, and corporate/residential styling.</p>"
+      },
+      {
+       "id": "0c53bd37b98f668cbdb5",
+       "area": {
+        "desktop": "1/16/5/20",
+        "mobile": "15/3/17/9",
+        "z": 5,
+        "zMobile": 6
+       },
+       "type": "text",
+       "html": "<p class=\"lg\">nerine wilmette</p><p>The Arcade at Plaza del Lago, 1515 Sheridan Rd, Wilmette, IL 60091</p><p>312.219.4905</p><p>pdl@nerinefloral.com</p>"
+      },
+      {
+       "id": "e5154d0a63f4d912779c",
+       "area": {
+        "desktop": "5/16/7/20",
+        "mobile": "17/3/19/9",
+        "z": 6,
+        "zMobile": 7
+       },
+       "type": "text",
+       "html": "<p class=\"sm\">our walk-up counter service neighborhood flower stand offering flowers by the stem, custom bouquets, and vase arrangements.</p>"
+      },
+      {
+       "id": "d8b048e2bec676db3187",
+       "area": {
+        "desktop": "8/16/14/20",
+        "mobile": "19/3/26/9",
+        "z": 6,
+        "zMobile": 6
+       },
+       "type": "text",
+       "html": "<p>mall hours</p><p style=\"text-align:center\">mon                                      10-6</p><p style=\"text-align:center\">tues                                      10-6</p><p style=\"text-align:center\">weds                                    10-6</p><p style=\"text-align:center\">thurs                                     10-6</p><p style=\"text-align:center\">fri                                           10-6</p><p style=\"text-align:center\">sat                                         10-6</p><p style=\"text-align:center\">sun                                        11-5</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "/contact": {
+   "url": "/contact",
+   "title": "contact — nerine",
+   "desc": "",
+   "headerVisible": true,
+   "sections": [
+    {
+     "id": "67998b760dfa7e33f954ae8c",
+     "theme": "",
+     "kind": "grid",
+     "height": "section-height--medium",
+     "contentWidth": "content-width--wide",
+     "verticalAlign": "vertical-alignment--middle",
+     "bg": {
+      "color": "rgb(240, 240, 240)",
+      "image": null,
+      "video": null,
+      "overlay": 0.15
+     },
+     "grid": {
+      "mobileRows": 18,
+      "desktopRows": 21,
+      "scale": 0.0215,
+      "gap": 11
+     },
+     "blocks": [
+      {
+       "id": "yui_3_17_2_1_1738377496426_1694",
+       "area": {
+        "desktop": "1/2/2/6",
+        "mobile": "1/2/3/10",
+        "z": 2,
+        "zMobile": 2
+       },
+       "type": "social",
+       "links": [
+        "https://www.instagram.com/nerinefloral"
+       ]
+      },
+      {
+       "id": "yui_3_17_2_1_1738115573473_4044",
+       "area": {
+        "desktop": "3/2/19/10",
+        "mobile": "3/2/19/10",
+        "z": 1,
+        "zMobile": 1
+       },
+       "type": "form",
+       "schema": {
+        "name": "Contact Form",
+        "fields": [
+         {
+          "id": "name-yui_3_17_2_1_1738115954858_896",
+          "type": "name",
+          "title": "Name",
+          "required": true
+         },
+         {
+          "id": "email-yui_3_17_2_1_1738115954858_897",
+          "type": "email",
+          "title": "Email",
+          "required": true,
+          "mailingList": true
+         },
+         {
+          "id": "select-d3df3d99-d534-416a-807e-25bcf561e551",
+          "type": "select",
+          "title": "occasion",
+          "placeholder": "Select an option",
+          "required": false,
+          "options": [
+           "event",
+           "wedding",
+           "styling (corporate/residential)",
+           "custom order"
+          ],
+          "followUps": [
+           {
+            "id": "date-8f725c4a-7238-40b8-b90d-00298228774f",
+            "type": "date",
+            "title": "date",
+            "description": "if date is tbd, please input potential date",
+            "required": false,
+            "when": "event"
+           },
+           {
+            "id": "text-09028eb8-5d12-49be-b67c-51081ba230f1",
+            "type": "text",
+            "title": "venue",
+            "required": false,
+            "when": "event"
+           },
+           {
+            "id": "file-02d35de7-397d-4e50-be5e-828672153bf9",
+            "type": "file",
+            "title": "moodboard or inspo photos",
+            "required": false,
+            "numFiles": 5,
+            "when": "event"
+           },
+           {
+            "id": "date-ee654c24-e35d-4c73-a20b-b46be27fef3c",
+            "type": "date",
+            "title": "date",
+            "required": false,
+            "when": "custom order"
+           },
+           {
+            "id": "file-09ec4bd7-ecae-4b93-abf6-d4adfc234de8",
+            "type": "file",
+            "title": "moodboard or inspo photos",
+            "required": false,
+            "numFiles": 5,
+            "when": "custom order"
+           },
+           {
+            "id": "text-46d46c0c-4af7-4c94-91ca-4f918179bf6b",
+            "type": "text",
+            "title": "desired budget",
+            "required": false,
+            "when": "custom order"
+           },
+           {
+            "id": "select-aba69a06-5627-4df2-8783-15f8bb7ed4d3",
+            "type": "select",
+            "title": "floral budget",
+            "description": "for your reference, our current event minimum is $750 + our current full-service wedding minimum is $8000",
+            "placeholder": "Select an option",
+            "required": true,
+            "options": [
+             "$750-$1000",
+             "$1000-$3000",
+             "$3000-$5000",
+             "$5000-$8000",
+             "$8000-$10000",
+             "$10000-$150000",
+             "$15000-$25000",
+             "$25000+"
+            ],
+            "when": "event"
+           },
+           {
+            "id": "date-dbff4317-fd11-4fe1-a870-6983d970dbae",
+            "type": "date",
+            "title": "date",
+            "required": true,
+            "when": "styling (corporate/residential)"
+           },
+           {
+            "id": "address-e36ef3b7-ae6d-4b4f-b614-d144acca24d0",
+            "type": "address",
+            "title": "address",
+            "required": false,
+            "when": "styling (corporate/residential)"
+           },
+           {
+            "id": "file-80755cd8-a44b-4121-82d1-1059db372e38",
+            "type": "file",
+            "title": "moodboard or inspo photos",
+            "required": false,
+            "numFiles": 1,
+            "when": "styling (corporate/residential)"
+           },
+           {
+            "id": "date-70cbd1b8-a5e2-493e-baea-25f1e05c1957",
+            "type": "date",
+            "title": "date",
+            "description": "if date is tbd, please input potential date",
+            "required": true,
+            "when": "wedding"
+           },
+           {
+            "id": "text-a534c400-4e21-4851-8e84-0c5d2dd24558",
+            "type": "text",
+            "title": "venue",
+            "description": "if venue is tbd, please input potential venue",
+            "required": true,
+            "when": "wedding"
+           },
+           {
+            "id": "select-f97dd8ec-d527-42b9-93c5-2e08f5687b70",
+            "type": "select",
+            "title": "floral budget",
+            "description": "for your reference, our current full-service wedding minimum is $8000. our full-service wedding package includes a free consultation, a custom design deck, in person or remote design check-ins, venue walkthrough, event delivery, installation, and tear down. however, we can sometimes accommodate different budgets during off-season or for pick-up or delivery, which would not include the full service package. ",
+            "placeholder": "Select an option",
+            "required": false,
+            "options": [
+             "$1000-$3000",
+             "$3000-$5000",
+             "$5000-$8000",
+             "$8000-$10000",
+             "$10000-$15000",
+             "$15000-$20000",
+             "$20000-$30000",
+             "$30000+"
+            ],
+            "when": "wedding"
+           },
+           {
+            "id": "file-7d71eb9e-1525-445a-aafc-f2c4c167b04f",
+            "type": "file",
+            "title": "moodboard or inspo pics",
+            "required": false,
+            "numFiles": 1,
+            "when": "wedding"
+           }
+          ]
+         },
+         {
+          "id": "textarea-yui_3_17_2_1_1738115954858_899",
+          "type": "textarea",
+          "title": "notes/anything else you’d like us to know?",
+          "required": false
+         }
+        ],
+        "submit": "Submit",
+        "success": "<p>Thank you!</p>"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "/micro-weddings": {
+   "url": "/micro-weddings",
+   "title": "Micro Weddings | Plan Your Micro Wedding Today — nerine",
+   "desc": "Explore Nerine's self-service micro-wedding floral options in Chicago, perfect for intimate and budget-friendly celebrations. Easily customize and order online.",
+   "headerVisible": true,
+   "sections": [
+    {
+     "id": "6a3b04a4cbfe086ecb8a1ae3",
+     "theme": "black",
+     "kind": "grid",
+     "height": "section-height--medium",
+     "contentWidth": "content-width--wide",
+     "verticalAlign": "vertical-alignment--middle",
+     "bg": {
+      "color": "rgb(0, 0, 0)",
+      "image": "9be8a81a-ea36-4362-8aaa-b6e983959712/IMG_3020.JPEG",
+      "video": null,
+      "overlay": 0.2
+     },
+     "grid": {
+      "mobileRows": 8,
+      "desktopRows": 9,
+      "scale": 0.0215,
+      "gap": 11
+     },
+     "blocks": [
+      {
+       "id": "2bd35be5dade36aaa96f",
+       "area": {
+        "desktop": "1/2/10/14",
+        "mobile": "1/2/6/10",
+        "z": 0,
+        "zMobile": 0
+       },
+       "valign": "bottom",
+       "type": "text",
+       "html": "<h2>nerine’s self service micro-wedding option exists to serve the unconventional couple who wants to keep planning minimal and easy.</h2>"
+      }
+     ]
+    },
+    {
+     "id": "6a3b04cb5ad28b1344178c35",
+     "theme": "",
+     "kind": "grid",
+     "height": "section-height--small",
+     "contentWidth": "content-width--wide",
+     "verticalAlign": "vertical-alignment--middle",
+     "bg": {
+      "color": "rgb(240, 240, 240)",
+      "image": null,
+      "video": null,
+      "overlay": 0.15
+     },
+     "grid": {
+      "mobileRows": 10,
+      "desktopRows": 9,
+      "scale": 0.0215,
+      "gap": 11
+     },
+     "blocks": [
+      {
+       "id": "yui_3_17_2_3_1782252663065_952",
+       "area": {
+        "desktop": "1/2/3/10",
+        "mobile": "1/2/3/10",
+        "z": 1,
+        "zMobile": 1
+       },
+       "type": "text",
+       "html": "<h3>ideal for:</h3>"
+      },
+      {
+       "id": "71c8e7c68e86cd74949a",
+       "area": {
+        "desktop": "1/4/7/12",
+        "mobile": "3/2/5/10",
+        "z": 2,
+        "zMobile": 2
+       },
+       "type": "text",
+       "html": "<ol><li><p>budgets under our 8k full service wedding minimum</p></li><li><p>couples who want to celebrate their big day in a smaller, more intimate way.</p></li><li><p>couples who love our style and trust us to create modern and memorable floral moments.</p></li></ol><p>our microwedding option is available for free pick-up from our storefront located in humboldt park, chicago or delivery for a zipcode and scale dependent fee. </p><p>our minimum for all projects is $300. please see FAQ’s and terms + conditions below before placing your order. *</p>"
+      },
+      {
+       "id": "6822e693620d77679fcd",
+       "area": {
+        "desktop": "7/4/9/12",
+        "mobile": "5/2/7/10",
+        "z": 3,
+        "zMobile": 3
+       },
+       "type": "text",
+       "html": "<p>*although requests for specific flowers or colors are encouraged, this option does not include consultations, design proposals, on-site styling, or room flips. if you’re looking for full-service wedding florals, please inquire here.</p>"
+      },
+      {
+       "id": "d6b3ac5eba7711a29165",
+       "area": {
+        "desktop": "1/14/3/22",
+        "mobile": "7/2/9/10",
+        "z": 2,
+        "zMobile": 2
+       },
+       "type": "text",
+       "html": "<h3>how it works</h3>"
+      },
+      {
+       "id": "46db501b4e56c93d8a61",
+       "area": {
+        "desktop": "1/17/5/25",
+        "mobile": "9/2/11/10",
+        "z": 3,
+        "zMobile": 3
+       },
+       "type": "text",
+       "html": "<p>take a look through our available items and color palettes on our microwedding shop page and add them to your cart. at checkout, we will collect full payment, pickup or delivery information, and the contact information of the person receiving your items. </p><p>you will receive a confirmation email of your order, as well as a follow up when your order is ready for pickup or out for delivery.</p>"
+      }
+     ]
+    },
+    {
+     "id": "6a3b06f8a176d2160a723c60",
+     "theme": "white",
+     "kind": "grid",
+     "height": "section-height--small",
+     "contentWidth": "content-width--wide",
+     "verticalAlign": "vertical-alignment--middle",
+     "bg": {
+      "color": "rgb(240, 240, 240)",
+      "image": null,
+      "video": null,
+      "overlay": 0.3
+     },
+     "grid": {
+      "mobileRows": 16,
+      "desktopRows": 8,
+      "scale": 0.0215,
+      "gap": 11
+     },
+     "blocks": [
+      {
+       "id": "7cf906d792303a4130da",
+       "area": {
+        "desktop": "1/2/8/11",
+        "mobile": "1/2/4/10",
+        "z": 2,
+        "zMobile": 1
+       },
+       "type": "text",
+       "html": "<h3>Frequently Asked Questions</h3>"
+      },
+      {
+       "id": "14602b9b604627daf76e",
+       "area": {
+        "desktop": "1/14/9/26",
+        "mobile": "7/2/17/10",
+        "z": 4,
+        "zMobile": 4
+       },
+       "type": "accordion",
+       "items": [
+        {
+         "title": "are vases included?",
+         "html": "\n          <p>yes! we include the cost of all vases and vessels for each item above. no need to return them to us. please keep, gift, or do as you wish with these at the end of your celebrations. your arrangements will be carefully packed in boxes and ready to unpack and place.</p>\n        "
+        },
+        {
+         "title": "can i speak with a consultant on my needs via phone or in person?",
+         "html": "\n          <p>we strive to provide a quick and easy service for customers who trust our vision and want nerine wedding florals at any budget. in order to make this happen, self service is online-based. </p><p>if you have further questions you cannot find answers to within our FAQs, shop, or terms + conditions, please reach out to <a href=\"mailto:hello@nerinefloral.com\">hello@nerinefloral.com</a>.</p>\n        "
+        },
+        {
+         "title": "is there an order minimum?",
+         "html": "\n          <p>our a la carte special event order minimum is $300.</p>\n        "
+        },
+        {
+         "title": "tips for order pick up?",
+         "html": "\n          <p>if you are picking up your order we recommend making space in your vehicle ahead of time, a flat, clear space such as a backseat, footwell, or trunk are recommended especially for larger orders. driving carefully helps your arrangements stay as intact as possible. taking stops, starts, and turns especially slow will help to ensure that your arrangements arrive safely.</p>\n        "
+        },
+        {
+         "title": "can i request specific flowers?",
+         "html": "\n          <p>you may leave requests for specific types and colors or flowers in the order note at checkout and we will do our best to accommodate. we can never guarantee that we will be able to source every request because of the unreliability of the global floral market however we will do our absolute best to cater to special requests.</p>\n        "
+        },
+        {
+         "title": "is everything fully customizable?",
+         "html": "\n          <p>we do our best to accommodate special requests; however, choosing our a la carte wedding service requires a level of trust in our work. at nerine our work is designer’s choice, meaning, we take into account your requests however we will use our expertise to design your pieces in accordance with what is looking best at the market, is in season, and will best achieve the color palette and style you have ordered. </p>\n        "
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "6a3b084f31bcab01a0bd5954",
+     "theme": "",
+     "kind": "grid",
+     "height": "section-height--medium",
+     "contentWidth": "content-width--wide",
+     "verticalAlign": "vertical-alignment--middle",
+     "bg": {
+      "color": "rgb(240, 240, 240)",
+      "image": null,
+      "video": null,
+      "overlay": 0.15
+     },
+     "grid": {
+      "mobileRows": 42,
+      "desktopRows": 11,
+      "scale": 0.0215,
+      "gap": 11
+     },
+     "blocks": [
+      {
+       "id": "yui_3_17_2_3_1782253481452_1888",
+       "area": {
+        "desktop": "1/2/3/10",
+        "mobile": "1/2/3/10",
+        "z": 1,
+        "zMobile": 1
+       },
+       "type": "text",
+       "html": "<h3>style options</h3>"
+      },
+      {
+       "id": "yui_3_17_2_3_1782253481452_2116",
+       "area": {
+        "desktop": "3/2/9/6",
+        "mobile": "3/2/9/10",
+        "z": 2,
+        "zMobile": 2
+       },
+       "valign": "middle",
+       "type": "image",
+       "src": "56fb347d-604e-45c5-a5e1-a6fc28f05598/DSCF1009-2.jpg",
+       "alt": "A floral arrangement in a metallic silver vase on a dark surface, with pink, purple, and white flowers and a twisted garland on and around the arrangement.",
+       "fit": "cover",
+       "position": "50% 50%"
+      },
+      {
+       "id": "yui_3_17_2_3_1782253481452_3142",
+       "area": {
+        "desktop": "9/2/11/6",
+        "mobile": "9/2/11/10",
+        "z": 7,
+        "zMobile": 7
+       },
+       "type": "text",
+       "html": "<p>01 - minimal</p><p style=\"text-align:justify\">focused on sculptural shape, composition, and minimal ingredients.</p>"
+      },
+      {
+       "id": "c121269b77876fba4367",
+       "area": {
+        "desktop": "3/7/9/11",
+        "mobile": "11/2/17/10",
+        "z": 3,
+        "zMobile": 3
+       },
+       "valign": "middle",
+       "type": "image",
+       "src": "56fb347d-604e-45c5-a5e1-a6fc28f05598/DSCF1009-2.jpg",
+       "alt": "A floral arrangement in a silver vase featuring pink, purple, white, and red flowers on a darkly colored table with a cream-colored curtain in the background.",
+       "fit": "cover",
+       "position": "50% 50%"
+      },
+      {
+       "id": "266f6c7e750b76edb6c5",
+       "area": {
+        "desktop": "9/7/12/11",
+        "mobile": "17/2/19/10",
+        "z": 8,
+        "zMobile": 8
+       },
+       "type": "text",
+       "html": "<p>02 - meadow</p><p style=\"text-align:justify\">featuring seasonal grasses and wildflowers. airy, whimsical, and full of movement.</p>"
+      },
+      {
+       "id": "e5d372bbecefbf812ba0",
+       "area": {
+        "desktop": "3/12/9/16",
+        "mobile": "19/2/25/10",
+        "z": 4,
+        "zMobile": 4
+       },
+       "valign": "middle",
+       "type": "image",
+       "src": "56fb347d-604e-45c5-a5e1-a6fc28f05598/DSCF1009-2.jpg",
+       "alt": "A floral arrangement in a silver vase on a dark table, consisting of pink, white, and purple flowers, with a curtain in the background.",
+       "fit": "cover",
+       "position": "50% 50%"
+      },
+      {
+       "id": "b2a2d862468c7a532196",
+       "area": {
+        "desktop": "9/12/12/16",
+        "mobile": "25/2/27/10",
+        "z": 9,
+        "zMobile": 9
+       },
+       "type": "text",
+       "html": "<p>03 - botanical</p><p style=\"text-align:justify\">integration of botanical elements + foliage, nerine’s take on a more “tropical” look.</p>"
+      },
+      {
+       "id": "c3cc3c7eceb0f34945f6",
+       "area": {
+        "desktop": "3/17/9/21",
+        "mobile": "27/2/33/10",
+        "z": 5,
+        "zMobile": 5
+       },
+       "valign": "middle",
+       "type": "image",
+       "src": "56fb347d-604e-45c5-a5e1-a6fc28f05598/DSCF1009-2.jpg",
+       "alt": "A floral arrangement with pink, red, and white flowers in a silver vase on a dark surface, with a white curtain in the background.",
+       "fit": "cover",
+       "position": "50% 50%"
+      },
+      {
+       "id": "bdcbd45d413cec52006c",
+       "area": {
+        "desktop": "9/17/12/21",
+        "mobile": "33/2/35/10",
+        "z": 10,
+        "zMobile": 10
+       },
+       "type": "text",
+       "html": "<p>04 - modern</p><p style=\"text-align:justify\">featuring on trend elements such as anthurium, amaranthus, calla lilies in the signature nerine style.</p>"
+      },
+      {
+       "id": "448ca5c857b226f2b570",
+       "area": {
+        "desktop": "3/22/9/26",
+        "mobile": "35/2/41/10",
+        "z": 6,
+        "zMobile": 6
+       },
+       "valign": "middle",
+       "type": "image",
+       "src": "56fb347d-604e-45c5-a5e1-a6fc28f05598/DSCF1009-2.jpg",
+       "alt": "A floral bouquet with pink, white, and purple flowers in a silver vase on a dark surface, with a background of a white curtain and a part of a shelf.",
+       "fit": "cover",
+       "position": "50% 50%"
+      },
+      {
+       "id": "1560f63392efcef67528",
+       "area": {
+        "desktop": "9/22/11/26",
+        "mobile": "41/2/43/10",
+        "z": 11,
+        "zMobile": 11
+       },
+       "type": "text",
+       "html": "<p>05 - romantic</p><p style=\"text-align:justify\">lush and bloom-forward. nerine’s take on a classical, garden-style look.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "/faq-2-1": {
+   "url": "/faq-2-1",
+   "title": "FAQ — nerine",
+   "desc": "",
+   "headerVisible": true,
+   "sections": [
+    {
+     "id": "6ad7f17f68166a57ce64c85f",
+     "theme": "white",
+     "kind": "grid",
+     "height": "section-height--medium",
+     "contentWidth": "content-width--wide",
+     "verticalAlign": "vertical-alignment--middle",
+     "bg": {
+      "color": "rgb(240, 240, 240)",
+      "image": null,
+      "video": null,
+      "overlay": 0.3
+     },
+     "grid": {
+      "mobileRows": 16,
+      "desktopRows": 33,
+      "scale": 0.0215,
+      "gap": 11
+     },
+     "blocks": [
+      {
+       "id": "cfc5727de1dad5535b69",
+       "area": {
+        "desktop": "1/2/6/11",
+        "mobile": "1/2/4/10",
+        "z": 2,
+        "zMobile": 1
+       },
+       "type": "text",
+       "html": "<h4>Frequently asked questions</h4>"
+      },
+      {
+       "id": "9a56d522b512af213c1c",
+       "area": {
+        "desktop": "1/14/34/26",
+        "mobile": "7/2/17/10",
+        "z": 4,
+        "zMobile": 4
+       },
+       "type": "accordion",
+       "items": [
+        {
+         "title": "our services",
+         "html": "\n          <p>nerine specializes in floral design for installations, events, weddings, brand activations, private residences, corporate offices, and editorial styling.</p><p> </p><p>we are based in Chicago, il and offer services in the city + surrounding areas. we are also always open to travel.</p>\n        "
+        },
+        {
+         "title": "nerine humboldt location",
+         "html": "\n          <p>nerine humboldt</p><p>our full service flagship storefront location accommodating walk in florals, pre-orders for pick-up + delivery, as well as weddings, events, and corporate/residential styling.</p><p></p><p>3236 w division st, chicago, il 60651</p><p>312.210.0251</p><p><a href=\"mailto:hello@nerinefloral.com\">hello@nerinefloral.com</a></p><p></p><p>shop hours</p><p>mon closed</p><p>tues closed</p><p>weds closed</p><p>thurs 11-6</p><p>fri 11-6</p><p>sat 11-6</p><p>sun 11-6</p>\n        "
+        },
+        {
+         "title": "nerine wilmette location",
+         "html": "\n          <p>nerine wilmette</p><p>our walk-up counter service neighborhood flower stand offering flowers by the stem, custom bouquets, and vase arrangements.</p><p></p><p>the arcade at plaza del lago, 1515 sheridan rd, wilmette, il 60091</p><p>312.219.4905</p><p><a href=\"mailto:pdl@nerinefloral.com\">pdl@nerinefloral.com</a></p><p class=\"sm\"></p><p>mall hours</p><p>mon 10-6</p><p>tues 10-6</p><p>weds 10-6</p><p>thurs 10-6</p><p>fri 10-6</p><p>sat 10-6</p><p>sun 11-5</p>\n        "
+        },
+        {
+         "title": "how to order flowers",
+         "html": "\n          <ol><li><p>start by choosing your desired product. each palette reflects a different style + mood.</p></li><li><p>then choose a price point + whether you would like your florals to come arranged in a vase or wrapped as a bouquet in paper.</p></li><li><p>you’ll then be prompted to a window where you can select a delivery or pick up date, add a gift note, and optionally add any order notes for our designer’s reference.</p></li><li><p>add your item to the cart and at checkout, select in store pick up or local delivery (shipping) in chicago<strong>.</strong></p></li><li><p>pick up and delivery are available thursday-sunday between 12-6 pm. if this time frame does not work for you, please reach out to <a href=\"mailto:hello@nerinefloral.com\">hello@nerinefloral.com</a> to coordinate a time that does.</p></li><li><p>if you plan on getting your florals delivered, the nerine team will reach out to the recipient the selected day of delivery to coordinate.</p></li></ol>\n        "
+        },
+        {
+         "title": "delivery",
+         "html": "\n          <p>Once your order is placed, you’ll receive an email from our team confirming your order and delivery date.</p><p>Your order will show as pending until the designated delivery day. You will receive an email notification when it is marked as out for delivery.</p><p>We have a delivery window of 12-6 Thursday-Sunday. As there are multiple deliveries on each route, we cannot guarantee an exact delivery time, however we are always happy to accommodate if there is a specific 2 hour time window within our regular delivery window that works best.<br><br>For residential deliveries, we will knock or ring the doorbell upon arrival. our delivery driver may also call the recipient upon arrival. If no one answers within 10 minutes, the flowers can be left in a safe location if there is one. Flowers will only be left at a secure outdoor location if weather allows i.e. if it is not too hot or too cold as this can be hazardous to flower survival. Because our drivers are often completing multiple deliveries, we’re unable to wait longer than our 10 minute window. It is the customer’s responsibility to make sure someone will be home to receive the delivery or to ensure there is a safe place to leave the flowers. Please plan to be available to receive your flowers or let the recipient know to expect the delivery. If flowers are unable to be delivered, they will be brought back to our shop where we can coordinate redelivery for an additional fee. nerine is not responsible for damage, theft or other circumstances outside of our control once the order has been delivered to an approved location. <br><br>For condominium/apartment buildings or offices/storefronts with a lobby or mailroom, flowers will be left with the front desk or at the designated delivery location and the recipient will be notified by their building management instead of our delivery person.</p>\n        "
+        },
+        {
+         "title": "pick-up",
+         "html": "\n          <p>Once your order is placed, you’ll receive an email from our team confirming your order and pick-up date.</p><p>Your order will show as pending until the designated pick-up day. You will receive an email notification when it is marked as ready for pick-up.</p><p>our pick-up hours are from 12-6pm Thursday-sunday. </p><p>pick-up is only available at our storefront location at 3236 W Division St, chicago, il 60651.</p>\n        "
+        },
+        {
+         "title": "price + sizing",
+         "html": "\n          <p>although we generally do our best to choose floral ingredients that will make the most impact possible at any price point, size + fullness of your florals will vary depending on the types of flowers and vessels used, as different stems can vary greatly in value/cost.</p><p>we're always happy to advise you on the varieties of flowers we can use to achieve different looks at different price points if size, fullness, or impact in a certain space is a concern.</p>\n        "
+        },
+        {
+         "title": "seasonality",
+         "html": "\n          <p>nerine was founded as an antithesis to the traditional flower shop. therefore, we always try to source seasonal flowers + foliage that reflect the local landscape in which we are situated- an urban environment surrounded by expanses of grasses, woodlands, and lakes of the midwest. we combine sculptural, modern design with an organic, nature led composition, hence our floral inventory shifts to reflect seasonal availability.</p><p>though certain types of stems may be available for most of the year, much of the product we use is only available for short periods of time, so no two arrangements will ever be a copy + paste recipe, as our design approach focuses on letting the materials guide the design.</p><p>we always do our best to accommodate specific requests, but please note that images seen on our website or socials are for reference, as floral selections depend on availability. </p><p>we hope you can trust our artistic expertise and lean into the gesture of our designer’s floral interpretations.</p>\n        "
+        },
+        {
+         "title": "vase arrangement care info",
+         "html": "\n          <p>flowers are an ephemeral moment in time– it is a gift to share in this cyle of nature.</p><p>to honor their beauty a little longer:</p><ul><li><p> ensure water level stays topped up + that all stems are in water.</p></li><li><p>change the water every other day to keep bacteria at a minimum.</p></li><li><p>if possible, trim the stems for a helpful refresh.</p></li><li><p>keep your florals out of direct sunlight and away from heat vents.</p></li><li><p>remove any spent blooms as they expire to keep enjoying the remainder of your flowers for as long as possible.</p></li></ul><p>should any other questions regarding the care + longevity of your flowers arise, do not hesitate to reach out.</p><p><br></p>\n        "
+        },
+        {
+         "title": "wrapped bouquet care info",
+         "html": "\n          <p>flowers are an ephemeral moment in time— it is a gift to share in this cycle of nature.</p><p>to honor their beauty a little longer:</p><ul><li><p>if you’re gifting the bouquet longer than one hour after purchase, leave it wrapped in the paper and put the exposed stems into a vase or cup of water until you’re ready to gift them.</p></li><li><p>If the bouquet is for you and your home, remove bouquet from paper,  trim stems to height of the vase, filled with clean, cool water, </p></li><li><p>leave the brown bind wire wrapped around the bouquet  if you’d like to keep its shape, otherwise feel free to remove the bind wire and loosely mix your bouquet into the vase</p></li><li><p>ensure the ends of all stems are in water + add water to the vase as needed..</p></li><li><p> change the water every other day to keep bacteria at a minimum.</p></li><li><p> trim the stems for a helpful refresh.</p></li><li><p>keep your florals out of direct sunlight and away from heat vents.</p></li><li><p>remove any spent blooms as they expire to keep enjoying the remainder of your flowers for as long as possible.</p></li></ul><p>should any other questions regarding the care + longevity of your flowers arise, do not hesitate to reach out.</p><p><br></p>\n        "
+        },
+        {
+         "title": "weddings",
+         "html": "\n          <p>we are currently booking for the 2027 wedding season!</p><p>for your reference, our full-service wedding minimum is $8000. our full-service wedding package includes a free consultation, a custom design deck, in person or remote design check-ins, venue walkthrough, event delivery, installation, and tear down. however, we can sometimes accommodate different budgets during off-season or for pick-up or delivery, which would not include the full service package.</p><p>we do not offer set pricing packages within our full-service scope, as we prefer to customize items tailored to a couple’s floral needs for their day.</p><p>we are currently working on an a-la-carte self service page for pick-up + delivery for weddings below our minimum. </p><p>if you’d like to get in touch about your wedding, please fill out a <a href=\"/contact\">contact form </a>and we’ll be in touch with you shortly.</p>\n        "
+        },
+        {
+         "title": "events",
+         "html": "\n          <p>For full-service florals for private or  corporate events, workshops, and brand activations. <br><br>We have a $750 minimum spend for full service, custom florals.<br><br>If you'd like to inquire about having us provide florals for your event, please fill out our <a href=\"/contact\">contact form</a> and we'll be in touch shortly.<br><br>If your event budget is less than $750, you can order flowers for pick-up or delivery via <a href=\"/shop\">our à la carte online shop.</a></p>\n        "
+        },
+        {
+         "title": "custom orders",
+         "html": "\n          <p>if you have a specific concept or floral request in mind, we’re happy to work together to create something outside of the bounds of what we offer on our site.</p><p>please note that even custom orders still operate as designer’s choice. we don’t copy + paste other artist’s work, so we’ll do our best to bring a specific vision together while still working within the scope of seasonal + market floral availability as well as our own unique design style at nerine.</p><p>We have a $150 minimum for customs.</p><p><br>If you’d like to inquire about a custom order, please fill out our <a href=\"/contact\">contact form</a> and we'll be in touch shortly. <br></p>\n        "
+        },
+        {
+         "title": "refund + return policy",
+         "html": "\n          <p>At nerine we work hard to provide the freshest possible florals. however, it's important that customers understand that cut flowers are delicate, ephemeral, and require specific care. under proper conditions, we guarantee your flowers will last a minimum of 72 hours from pickup or delivery date. <br><br>Making sure your flowers have sufficient clean water, all stems are submerged in the water source, and keeping your flowers out of direct sunlight, and away from vents in a temperate controlled room is crucial to their longevity. Sometimes flowers can crash if they experience temperate shock which can happen in extreme weather conditions. at the end of the day, flowers are ephemeral and sometimes act unpredictably, no matter how fresh they may be. If you are not happy with the quality of your flowers, please get in touch at hello@nerinefloral.com within 72 hours of your pickup or delivery date. <br><br>Please provide a detailed description of your quality issue as well as photos of your flowers. In the event that a customer has a valid quality issue, we exchange the faulty arrangement/bouquet for a new arrangement/bouquet. If a replacement is not desirable, we are happy to offer a full or partial refund.<br><br>We do not offer refunds or replacements based off of personal tastes, color or flower preferences. All arrangements are Designer's Choice and made at our designer’s discretion using what is fresh and available at the market. This flexibility is what allows us to create unique work with interesting flowers that are available during each season. We are not a traditional flower shop and can understand this way of working may not serve your needs or preferences, so we are always happy to refer you to a florist who works within pre-determined styles if that is your preference.</p>\n        "
+        },
+        {
+         "title": "let's talk flowers",
+         "html": "\n          <p>looking to discuss a custom order, wedding, event, or corporate + residential styling? <a href=\"/contact\">click here</a> to get in touch.</p>\n        "
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "/shop": {
+   "url": "/shop",
+   "title": "shop — nerine",
+   "desc": "Shop unique floral arrangements, bouquets, wreaths and seasonal flowers at Nerine Floral in Chicago. Order online for pickup or local delivery, or explore our curated floral gifts.",
+   "headerVisible": true,
+   "sections": [
+    {
+     "id": "6ad6a771289b5a5b2efd22f6",
+     "theme": "white",
+     "kind": "grid",
+     "height": "section-height--medium",
+     "contentWidth": "content-width--wide",
+     "verticalAlign": "vertical-alignment--middle",
+     "bg": {
+      "color": "rgb(240, 240, 240)",
+      "image": null,
+      "video": null,
+      "overlay": 0.15
+     },
+     "grid": {
+      "mobileRows": 12,
+      "desktopRows": 4,
+      "scale": 0.0215,
+      "gap": 11
+     },
+     "blocks": [
+      {
+       "id": "546a9b76a91e281576b9",
+       "area": {
+        "desktop": "1/2/5/14",
+        "mobile": "1/2/7/10",
+        "z": 0,
+        "zMobile": 0
+       },
+       "type": "text",
+       "html": "<h2>shop flowers</h2><p>our curated selection of florals, designed around color, texture, and seasonality. From sculptural vase arrangements to hand-tied bouquets, and wearable flowers, each reflecting our approach to floral design.</p><p>Discover more offerings, including flower subscriptions, elopement florals, seasonal wreaths, specialty orchids, and nerine merch.</p>"
+      },
+      {
+       "id": "e8146322c4c2f0dff9c8",
+       "area": {
+        "desktop": "1/17/5/26",
+        "mobile": "7/2/13/10",
+        "z": 1,
+        "zMobile": 1
+       },
+       "type": "accordion",
+       "items": [
+        {
+         "title": "how to order florals",
+         "html": "\n          <ol><li><p>start by choosing your desired product. each palette reflects a different style + mood.</p></li><li><p>then choose a price point + whether you would like your florals to come arranged in a vase or wrapped as a bouquet in paper.</p></li><li><p>you’ll then be prompted to a window where you can select a delivery or pick up date, add a gift note, and optionally add any order notes for our designer’s reference.</p></li><li><p>add your item to the cart and at checkout, select in store pick up or local delivery (shipping) in chicago<strong>.</strong> </p></li><li><p>pick up and delivery are available thursday-sunday between 12-6 pm. if this time frame does not work for you, please reach out to <a href=\"mailto:hello@nerinefloral.com\">hello@nerinefloral.com</a> to coordinate a time that does.</p></li><li><p>if you plan on getting your florals delivered, the nerine team will reach out to the recipient the selected day of delivery to coordinate.</p></li></ol>\n        "
+        },
+        {
+         "title": "price + sizing",
+         "html": "\n          <p>although we generally do our best to choose floral ingredients that will make the most impact possible at any price point, size + fullness of your florals will vary depending on the types of flowers and vessels used, as different stems can vary greatly in value/cost. </p><p>we're always happy to advise you on the varieties of flowers we can use to achieve different looks at different price points if size, fullness, or impact in a certain space is a concern. <br></p>\n        "
+        },
+        {
+         "title": "seasonality",
+         "html": "\n          <p>nerine was founded as an antithesis to the traditional flower shop. therefore, we always try to source seasonal flowers + foliage that reflect the local landscape in which we are situated- an urban environment surrounded by expanses of grasses, woodlands, and lakes of the midwest. we combine sculptural, modern design with an organic, nature led composition, hence our floral inventory shifts to reflect seasonal availability. </p><p>though certain types of stems may be available for most of the year, much of the product we use is only available for short periods of time, so no two arrangements will ever be a copy + paste recipe, as our design approach focuses on letting the materials guide the design.</p><p>we always do our best to accommodate specific requests, but please note that images seen on our website or socials are for reference, as floral selections depend on availability. </p><p>we hope you can trust our artistic expertise and lean into the gesture of our designer’s floral interpretations.</p>\n        "
+        },
+        {
+         "title": "let's talk flowers",
+         "html": "\n          <p>looking to discuss a custom order, wedding, event, or corporate + residential styling? click <a href=\"/contact\">here</a> to get in touch.</p>\n        "
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "67a1c4b02e069970903f65c3",
+     "theme": "white",
+     "kind": "commerce",
+     "bg": {
+      "color": "rgb(240, 240, 240)",
+      "image": null,
+      "video": null
+     },
+     "grid": null,
+     "blocks": []
+    }
+   ]
+  },
+  "/shop/flowers": {
+   "url": "/shop/flowers",
+   "title": "flowers — shop — nerine",
+   "desc": "",
+   "headerVisible": true,
+   "sections": [
+    {
+     "id": "6ad6a771289b5a5b2efd22f6",
+     "theme": "white",
+     "kind": "grid",
+     "height": "section-height--medium",
+     "contentWidth": "content-width--wide",
+     "verticalAlign": "vertical-alignment--middle",
+     "bg": {
+      "color": "rgb(240, 240, 240)",
+      "image": null,
+      "video": null,
+      "overlay": 0.15
+     },
+     "grid": {
+      "mobileRows": 12,
+      "desktopRows": 4,
+      "scale": 0.0215,
+      "gap": 11
+     },
+     "blocks": [
+      {
+       "id": "546a9b76a91e281576b9",
+       "area": {
+        "desktop": "1/2/5/14",
+        "mobile": "1/2/7/10",
+        "z": 0,
+        "zMobile": 0
+       },
+       "type": "text",
+       "html": "<h2>shop flowers</h2><p>our curated selection of florals, designed around color, texture, and seasonality. From sculptural vase arrangements to hand-tied bouquets, and wearable flowers, each reflecting our approach to floral design.</p><p>Discover more offerings, including flower subscriptions, elopement florals, seasonal wreaths, specialty orchids, and nerine merch.</p>"
+      },
+      {
+       "id": "e8146322c4c2f0dff9c8",
+       "area": {
+        "desktop": "1/17/5/26",
+        "mobile": "7/2/13/10",
+        "z": 1,
+        "zMobile": 1
+       },
+       "type": "accordion",
+       "items": [
+        {
+         "title": "how to order florals",
+         "html": "\n          <ol><li><p>start by choosing your desired product. each palette reflects a different style + mood.</p></li><li><p>then choose a price point + whether you would like your florals to come arranged in a vase or wrapped as a bouquet in paper.</p></li><li><p>you’ll then be prompted to a window where you can select a delivery or pick up date, add a gift note, and optionally add any order notes for our designer’s reference.</p></li><li><p>add your item to the cart and at checkout, select in store pick up or local delivery (shipping) in chicago<strong>.</strong> </p></li><li><p>pick up and delivery are available thursday-sunday between 12-6 pm. if this time frame does not work for you, please reach out to <a href=\"mailto:hello@nerinefloral.com\">hello@nerinefloral.com</a> to coordinate a time that does.</p></li><li><p>if you plan on getting your florals delivered, the nerine team will reach out to the recipient the selected day of delivery to coordinate.</p></li></ol>\n        "
+        },
+        {
+         "title": "price + sizing",
+         "html": "\n          <p>although we generally do our best to choose floral ingredients that will make the most impact possible at any price point, size + fullness of your florals will vary depending on the types of flowers and vessels used, as different stems can vary greatly in value/cost. </p><p>we're always happy to advise you on the varieties of flowers we can use to achieve different looks at different price points if size, fullness, or impact in a certain space is a concern. <br></p>\n        "
+        },
+        {
+         "title": "seasonality",
+         "html": "\n          <p>nerine was founded as an antithesis to the traditional flower shop. therefore, we always try to source seasonal flowers + foliage that reflect the local landscape in which we are situated- an urban environment surrounded by expanses of grasses, woodlands, and lakes of the midwest. we combine sculptural, modern design with an organic, nature led composition, hence our floral inventory shifts to reflect seasonal availability. </p><p>though certain types of stems may be available for most of the year, much of the product we use is only available for short periods of time, so no two arrangements will ever be a copy + paste recipe, as our design approach focuses on letting the materials guide the design.</p><p>we always do our best to accommodate specific requests, but please note that images seen on our website or socials are for reference, as floral selections depend on availability. </p><p>we hope you can trust our artistic expertise and lean into the gesture of our designer’s floral interpretations.</p>\n        "
+        },
+        {
+         "title": "let's talk flowers",
+         "html": "\n          <p>looking to discuss a custom order, wedding, event, or corporate + residential styling? click <a href=\"/contact\">here</a> to get in touch.</p>\n        "
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "67a1c4b02e069970903f65c3",
+     "theme": "white",
+     "kind": "commerce",
+     "bg": {
+      "color": "rgb(240, 240, 240)",
+      "image": null,
+      "video": null
+     },
+     "grid": null,
+     "blocks": []
+    }
+   ]
+  },
+  "/shop/merch": {
+   "url": "/shop/merch",
+   "title": "merch — shop — nerine",
+   "desc": "",
+   "headerVisible": true,
+   "sections": [
+    {
+     "id": "6ad6a771289b5a5b2efd22f6",
+     "theme": "white",
+     "kind": "grid",
+     "height": "section-height--medium",
+     "contentWidth": "content-width--wide",
+     "verticalAlign": "vertical-alignment--middle",
+     "bg": {
+      "color": "rgb(240, 240, 240)",
+      "image": null,
+      "video": null,
+      "overlay": 0.15
+     },
+     "grid": {
+      "mobileRows": 12,
+      "desktopRows": 4,
+      "scale": 0.0215,
+      "gap": 11
+     },
+     "blocks": [
+      {
+       "id": "546a9b76a91e281576b9",
+       "area": {
+        "desktop": "1/2/5/14",
+        "mobile": "1/2/7/10",
+        "z": 0,
+        "zMobile": 0
+       },
+       "type": "text",
+       "html": "<h2>shop flowers</h2><p>our curated selection of florals, designed around color, texture, and seasonality. From sculptural vase arrangements to hand-tied bouquets, and wearable flowers, each reflecting our approach to floral design.</p><p>Discover more offerings, including flower subscriptions, elopement florals, seasonal wreaths, specialty orchids, and nerine merch.</p>"
+      },
+      {
+       "id": "e8146322c4c2f0dff9c8",
+       "area": {
+        "desktop": "1/17/5/26",
+        "mobile": "7/2/13/10",
+        "z": 1,
+        "zMobile": 1
+       },
+       "type": "accordion",
+       "items": [
+        {
+         "title": "how to order florals",
+         "html": "\n          <ol><li><p>start by choosing your desired product. each palette reflects a different style + mood.</p></li><li><p>then choose a price point + whether you would like your florals to come arranged in a vase or wrapped as a bouquet in paper.</p></li><li><p>you’ll then be prompted to a window where you can select a delivery or pick up date, add a gift note, and optionally add any order notes for our designer’s reference.</p></li><li><p>add your item to the cart and at checkout, select in store pick up or local delivery (shipping) in chicago<strong>.</strong> </p></li><li><p>pick up and delivery are available thursday-sunday between 12-6 pm. if this time frame does not work for you, please reach out to <a href=\"mailto:hello@nerinefloral.com\">hello@nerinefloral.com</a> to coordinate a time that does.</p></li><li><p>if you plan on getting your florals delivered, the nerine team will reach out to the recipient the selected day of delivery to coordinate.</p></li></ol>\n        "
+        },
+        {
+         "title": "price + sizing",
+         "html": "\n          <p>although we generally do our best to choose floral ingredients that will make the most impact possible at any price point, size + fullness of your florals will vary depending on the types of flowers and vessels used, as different stems can vary greatly in value/cost. </p><p>we're always happy to advise you on the varieties of flowers we can use to achieve different looks at different price points if size, fullness, or impact in a certain space is a concern. <br></p>\n        "
+        },
+        {
+         "title": "seasonality",
+         "html": "\n          <p>nerine was founded as an antithesis to the traditional flower shop. therefore, we always try to source seasonal flowers + foliage that reflect the local landscape in which we are situated- an urban environment surrounded by expanses of grasses, woodlands, and lakes of the midwest. we combine sculptural, modern design with an organic, nature led composition, hence our floral inventory shifts to reflect seasonal availability. </p><p>though certain types of stems may be available for most of the year, much of the product we use is only available for short periods of time, so no two arrangements will ever be a copy + paste recipe, as our design approach focuses on letting the materials guide the design.</p><p>we always do our best to accommodate specific requests, but please note that images seen on our website or socials are for reference, as floral selections depend on availability. </p><p>we hope you can trust our artistic expertise and lean into the gesture of our designer’s floral interpretations.</p>\n        "
+        },
+        {
+         "title": "let's talk flowers",
+         "html": "\n          <p>looking to discuss a custom order, wedding, event, or corporate + residential styling? click <a href=\"/contact\">here</a> to get in touch.</p>\n        "
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "67a1c4b02e069970903f65c3",
+     "theme": "white",
+     "kind": "commerce",
+     "bg": {
+      "color": "rgb(240, 240, 240)",
+      "image": null,
+      "video": null
+     },
+     "grid": null,
+     "blocks": []
+    }
+   ]
+  },
+  "/shop/potted-orchids": {
+   "url": "/shop/potted-orchids",
+   "title": "potted orchids — shop — nerine",
+   "desc": "",
+   "headerVisible": true,
+   "sections": [
+    {
+     "id": "6ad6a771289b5a5b2efd22f6",
+     "theme": "white",
+     "kind": "grid",
+     "height": "section-height--medium",
+     "contentWidth": "content-width--wide",
+     "verticalAlign": "vertical-alignment--middle",
+     "bg": {
+      "color": "rgb(240, 240, 240)",
+      "image": null,
+      "video": null,
+      "overlay": 0.15
+     },
+     "grid": {
+      "mobileRows": 12,
+      "desktopRows": 4,
+      "scale": 0.0215,
+      "gap": 11
+     },
+     "blocks": [
+      {
+       "id": "546a9b76a91e281576b9",
+       "area": {
+        "desktop": "1/2/5/14",
+        "mobile": "1/2/7/10",
+        "z": 0,
+        "zMobile": 0
+       },
+       "type": "text",
+       "html": "<h2>shop flowers</h2><p>our curated selection of florals, designed around color, texture, and seasonality. From sculptural vase arrangements to hand-tied bouquets, and wearable flowers, each reflecting our approach to floral design.</p><p>Discover more offerings, including flower subscriptions, elopement florals, seasonal wreaths, specialty orchids, and nerine merch.</p>"
+      },
+      {
+       "id": "e8146322c4c2f0dff9c8",
+       "area": {
+        "desktop": "1/17/5/26",
+        "mobile": "7/2/13/10",
+        "z": 1,
+        "zMobile": 1
+       },
+       "type": "accordion",
+       "items": [
+        {
+         "title": "how to order florals",
+         "html": "\n          <ol><li><p>start by choosing your desired product. each palette reflects a different style + mood.</p></li><li><p>then choose a price point + whether you would like your florals to come arranged in a vase or wrapped as a bouquet in paper.</p></li><li><p>you’ll then be prompted to a window where you can select a delivery or pick up date, add a gift note, and optionally add any order notes for our designer’s reference.</p></li><li><p>add your item to the cart and at checkout, select in store pick up or local delivery (shipping) in chicago<strong>.</strong> </p></li><li><p>pick up and delivery are available thursday-sunday between 12-6 pm. if this time frame does not work for you, please reach out to <a href=\"mailto:hello@nerinefloral.com\">hello@nerinefloral.com</a> to coordinate a time that does.</p></li><li><p>if you plan on getting your florals delivered, the nerine team will reach out to the recipient the selected day of delivery to coordinate.</p></li></ol>\n        "
+        },
+        {
+         "title": "price + sizing",
+         "html": "\n          <p>although we generally do our best to choose floral ingredients that will make the most impact possible at any price point, size + fullness of your florals will vary depending on the types of flowers and vessels used, as different stems can vary greatly in value/cost. </p><p>we're always happy to advise you on the varieties of flowers we can use to achieve different looks at different price points if size, fullness, or impact in a certain space is a concern. <br></p>\n        "
+        },
+        {
+         "title": "seasonality",
+         "html": "\n          <p>nerine was founded as an antithesis to the traditional flower shop. therefore, we always try to source seasonal flowers + foliage that reflect the local landscape in which we are situated- an urban environment surrounded by expanses of grasses, woodlands, and lakes of the midwest. we combine sculptural, modern design with an organic, nature led composition, hence our floral inventory shifts to reflect seasonal availability. </p><p>though certain types of stems may be available for most of the year, much of the product we use is only available for short periods of time, so no two arrangements will ever be a copy + paste recipe, as our design approach focuses on letting the materials guide the design.</p><p>we always do our best to accommodate specific requests, but please note that images seen on our website or socials are for reference, as floral selections depend on availability. </p><p>we hope you can trust our artistic expertise and lean into the gesture of our designer’s floral interpretations.</p>\n        "
+        },
+        {
+         "title": "let's talk flowers",
+         "html": "\n          <p>looking to discuss a custom order, wedding, event, or corporate + residential styling? click <a href=\"/contact\">here</a> to get in touch.</p>\n        "
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "67a1c4b02e069970903f65c3",
+     "theme": "white",
+     "kind": "commerce",
+     "bg": {
+      "color": "rgb(240, 240, 240)",
+      "image": null,
+      "video": null
+     },
+     "grid": null,
+     "blocks": []
+    }
+   ]
+  },
+  "/shop/seasonal-offerings": {
+   "url": "/shop/seasonal-offerings",
+   "title": "seasonal offerings — shop — nerine",
+   "desc": "",
+   "headerVisible": true,
+   "sections": [
+    {
+     "id": "6ad6a771289b5a5b2efd22f6",
+     "theme": "white",
+     "kind": "grid",
+     "height": "section-height--medium",
+     "contentWidth": "content-width--wide",
+     "verticalAlign": "vertical-alignment--middle",
+     "bg": {
+      "color": "rgb(240, 240, 240)",
+      "image": null,
+      "video": null,
+      "overlay": 0.15
+     },
+     "grid": {
+      "mobileRows": 12,
+      "desktopRows": 4,
+      "scale": 0.0215,
+      "gap": 11
+     },
+     "blocks": [
+      {
+       "id": "546a9b76a91e281576b9",
+       "area": {
+        "desktop": "1/2/5/14",
+        "mobile": "1/2/7/10",
+        "z": 0,
+        "zMobile": 0
+       },
+       "type": "text",
+       "html": "<h2>shop flowers</h2><p>our curated selection of florals, designed around color, texture, and seasonality. From sculptural vase arrangements to hand-tied bouquets, and wearable flowers, each reflecting our approach to floral design.</p><p>Discover more offerings, including flower subscriptions, elopement florals, seasonal wreaths, specialty orchids, and nerine merch.</p>"
+      },
+      {
+       "id": "e8146322c4c2f0dff9c8",
+       "area": {
+        "desktop": "1/17/5/26",
+        "mobile": "7/2/13/10",
+        "z": 1,
+        "zMobile": 1
+       },
+       "type": "accordion",
+       "items": [
+        {
+         "title": "how to order florals",
+         "html": "\n          <ol><li><p>start by choosing your desired product. each palette reflects a different style + mood.</p></li><li><p>then choose a price point + whether you would like your florals to come arranged in a vase or wrapped as a bouquet in paper.</p></li><li><p>you’ll then be prompted to a window where you can select a delivery or pick up date, add a gift note, and optionally add any order notes for our designer’s reference.</p></li><li><p>add your item to the cart and at checkout, select in store pick up or local delivery (shipping) in chicago<strong>.</strong> </p></li><li><p>pick up and delivery are available thursday-sunday between 12-6 pm. if this time frame does not work for you, please reach out to <a href=\"mailto:hello@nerinefloral.com\">hello@nerinefloral.com</a> to coordinate a time that does.</p></li><li><p>if you plan on getting your florals delivered, the nerine team will reach out to the recipient the selected day of delivery to coordinate.</p></li></ol>\n        "
+        },
+        {
+         "title": "price + sizing",
+         "html": "\n          <p>although we generally do our best to choose floral ingredients that will make the most impact possible at any price point, size + fullness of your florals will vary depending on the types of flowers and vessels used, as different stems can vary greatly in value/cost. </p><p>we're always happy to advise you on the varieties of flowers we can use to achieve different looks at different price points if size, fullness, or impact in a certain space is a concern. <br></p>\n        "
+        },
+        {
+         "title": "seasonality",
+         "html": "\n          <p>nerine was founded as an antithesis to the traditional flower shop. therefore, we always try to source seasonal flowers + foliage that reflect the local landscape in which we are situated- an urban environment surrounded by expanses of grasses, woodlands, and lakes of the midwest. we combine sculptural, modern design with an organic, nature led composition, hence our floral inventory shifts to reflect seasonal availability. </p><p>though certain types of stems may be available for most of the year, much of the product we use is only available for short periods of time, so no two arrangements will ever be a copy + paste recipe, as our design approach focuses on letting the materials guide the design.</p><p>we always do our best to accommodate specific requests, but please note that images seen on our website or socials are for reference, as floral selections depend on availability. </p><p>we hope you can trust our artistic expertise and lean into the gesture of our designer’s floral interpretations.</p>\n        "
+        },
+        {
+         "title": "let's talk flowers",
+         "html": "\n          <p>looking to discuss a custom order, wedding, event, or corporate + residential styling? click <a href=\"/contact\">here</a> to get in touch.</p>\n        "
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "67a1c4b02e069970903f65c3",
+     "theme": "white",
+     "kind": "commerce",
+     "bg": {
+      "color": "rgb(240, 240, 240)",
+      "image": null,
+      "video": null
+     },
+     "grid": null,
+     "blocks": []
+    }
+   ]
+  },
+  "/shop/valentines-day-offerings": {
+   "url": "/shop/valentines-day-offerings",
+   "title": "valentine's day offerings — shop — nerine",
+   "desc": "",
+   "headerVisible": true,
+   "sections": [
+    {
+     "id": "6ad6a771289b5a5b2efd22f6",
+     "theme": "white",
+     "kind": "grid",
+     "height": "section-height--medium",
+     "contentWidth": "content-width--wide",
+     "verticalAlign": "vertical-alignment--middle",
+     "bg": {
+      "color": "rgb(240, 240, 240)",
+      "image": null,
+      "video": null,
+      "overlay": 0.15
+     },
+     "grid": {
+      "mobileRows": 12,
+      "desktopRows": 4,
+      "scale": 0.0215,
+      "gap": 11
+     },
+     "blocks": [
+      {
+       "id": "546a9b76a91e281576b9",
+       "area": {
+        "desktop": "1/2/5/14",
+        "mobile": "1/2/7/10",
+        "z": 0,
+        "zMobile": 0
+       },
+       "type": "text",
+       "html": "<h2>shop flowers</h2><p>our curated selection of florals, designed around color, texture, and seasonality. From sculptural vase arrangements to hand-tied bouquets, and wearable flowers, each reflecting our approach to floral design.</p><p>Discover more offerings, including flower subscriptions, elopement florals, seasonal wreaths, specialty orchids, and nerine merch.</p>"
+      },
+      {
+       "id": "e8146322c4c2f0dff9c8",
+       "area": {
+        "desktop": "1/17/5/26",
+        "mobile": "7/2/13/10",
+        "z": 1,
+        "zMobile": 1
+       },
+       "type": "accordion",
+       "items": [
+        {
+         "title": "how to order florals",
+         "html": "\n          <ol><li><p>start by choosing your desired product. each palette reflects a different style + mood.</p></li><li><p>then choose a price point + whether you would like your florals to come arranged in a vase or wrapped as a bouquet in paper.</p></li><li><p>you’ll then be prompted to a window where you can select a delivery or pick up date, add a gift note, and optionally add any order notes for our designer’s reference.</p></li><li><p>add your item to the cart and at checkout, select in store pick up or local delivery (shipping) in chicago<strong>.</strong> </p></li><li><p>pick up and delivery are available thursday-sunday between 12-6 pm. if this time frame does not work for you, please reach out to <a href=\"mailto:hello@nerinefloral.com\">hello@nerinefloral.com</a> to coordinate a time that does.</p></li><li><p>if you plan on getting your florals delivered, the nerine team will reach out to the recipient the selected day of delivery to coordinate.</p></li></ol>\n        "
+        },
+        {
+         "title": "price + sizing",
+         "html": "\n          <p>although we generally do our best to choose floral ingredients that will make the most impact possible at any price point, size + fullness of your florals will vary depending on the types of flowers and vessels used, as different stems can vary greatly in value/cost. </p><p>we're always happy to advise you on the varieties of flowers we can use to achieve different looks at different price points if size, fullness, or impact in a certain space is a concern. <br></p>\n        "
+        },
+        {
+         "title": "seasonality",
+         "html": "\n          <p>nerine was founded as an antithesis to the traditional flower shop. therefore, we always try to source seasonal flowers + foliage that reflect the local landscape in which we are situated- an urban environment surrounded by expanses of grasses, woodlands, and lakes of the midwest. we combine sculptural, modern design with an organic, nature led composition, hence our floral inventory shifts to reflect seasonal availability. </p><p>though certain types of stems may be available for most of the year, much of the product we use is only available for short periods of time, so no two arrangements will ever be a copy + paste recipe, as our design approach focuses on letting the materials guide the design.</p><p>we always do our best to accommodate specific requests, but please note that images seen on our website or socials are for reference, as floral selections depend on availability. </p><p>we hope you can trust our artistic expertise and lean into the gesture of our designer’s floral interpretations.</p>\n        "
+        },
+        {
+         "title": "let's talk flowers",
+         "html": "\n          <p>looking to discuss a custom order, wedding, event, or corporate + residential styling? click <a href=\"/contact\">here</a> to get in touch.</p>\n        "
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "67a1c4b02e069970903f65c3",
+     "theme": "white",
+     "kind": "commerce",
+     "bg": {
+      "color": "rgb(240, 240, 240)",
+      "image": null,
+      "video": null
+     },
+     "grid": null,
+     "blocks": []
+    }
+   ]
+  },
+  "/shop/vessels": {
+   "url": "/shop/vessels",
+   "title": "vessels — shop — nerine",
+   "desc": "",
+   "headerVisible": true,
+   "sections": [
+    {
+     "id": "6ad6a771289b5a5b2efd22f6",
+     "theme": "white",
+     "kind": "grid",
+     "height": "section-height--medium",
+     "contentWidth": "content-width--wide",
+     "verticalAlign": "vertical-alignment--middle",
+     "bg": {
+      "color": "rgb(240, 240, 240)",
+      "image": null,
+      "video": null,
+      "overlay": 0.15
+     },
+     "grid": {
+      "mobileRows": 12,
+      "desktopRows": 4,
+      "scale": 0.0215,
+      "gap": 11
+     },
+     "blocks": [
+      {
+       "id": "546a9b76a91e281576b9",
+       "area": {
+        "desktop": "1/2/5/14",
+        "mobile": "1/2/7/10",
+        "z": 0,
+        "zMobile": 0
+       },
+       "type": "text",
+       "html": "<h2>shop flowers</h2><p>our curated selection of florals, designed around color, texture, and seasonality. From sculptural vase arrangements to hand-tied bouquets, and wearable flowers, each reflecting our approach to floral design.</p><p>Discover more offerings, including flower subscriptions, elopement florals, seasonal wreaths, specialty orchids, and nerine merch.</p>"
+      },
+      {
+       "id": "e8146322c4c2f0dff9c8",
+       "area": {
+        "desktop": "1/17/5/26",
+        "mobile": "7/2/13/10",
+        "z": 1,
+        "zMobile": 1
+       },
+       "type": "accordion",
+       "items": [
+        {
+         "title": "how to order florals",
+         "html": "\n          <ol><li><p>start by choosing your desired product. each palette reflects a different style + mood.</p></li><li><p>then choose a price point + whether you would like your florals to come arranged in a vase or wrapped as a bouquet in paper.</p></li><li><p>you’ll then be prompted to a window where you can select a delivery or pick up date, add a gift note, and optionally add any order notes for our designer’s reference.</p></li><li><p>add your item to the cart and at checkout, select in store pick up or local delivery (shipping) in chicago<strong>.</strong> </p></li><li><p>pick up and delivery are available thursday-sunday between 12-6 pm. if this time frame does not work for you, please reach out to <a href=\"mailto:hello@nerinefloral.com\">hello@nerinefloral.com</a> to coordinate a time that does.</p></li><li><p>if you plan on getting your florals delivered, the nerine team will reach out to the recipient the selected day of delivery to coordinate.</p></li></ol>\n        "
+        },
+        {
+         "title": "price + sizing",
+         "html": "\n          <p>although we generally do our best to choose floral ingredients that will make the most impact possible at any price point, size + fullness of your florals will vary depending on the types of flowers and vessels used, as different stems can vary greatly in value/cost. </p><p>we're always happy to advise you on the varieties of flowers we can use to achieve different looks at different price points if size, fullness, or impact in a certain space is a concern. <br></p>\n        "
+        },
+        {
+         "title": "seasonality",
+         "html": "\n          <p>nerine was founded as an antithesis to the traditional flower shop. therefore, we always try to source seasonal flowers + foliage that reflect the local landscape in which we are situated- an urban environment surrounded by expanses of grasses, woodlands, and lakes of the midwest. we combine sculptural, modern design with an organic, nature led composition, hence our floral inventory shifts to reflect seasonal availability. </p><p>though certain types of stems may be available for most of the year, much of the product we use is only available for short periods of time, so no two arrangements will ever be a copy + paste recipe, as our design approach focuses on letting the materials guide the design.</p><p>we always do our best to accommodate specific requests, but please note that images seen on our website or socials are for reference, as floral selections depend on availability. </p><p>we hope you can trust our artistic expertise and lean into the gesture of our designer’s floral interpretations.</p>\n        "
+        },
+        {
+         "title": "let's talk flowers",
+         "html": "\n          <p>looking to discuss a custom order, wedding, event, or corporate + residential styling? click <a href=\"/contact\">here</a> to get in touch.</p>\n        "
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "67a1c4b02e069970903f65c3",
+     "theme": "white",
+     "kind": "commerce",
+     "bg": {
+      "color": "rgb(240, 240, 240)",
+      "image": null,
+      "video": null
+     },
+     "grid": null,
+     "blocks": []
+    }
+   ]
+  },
+  "/portfolio-1-3": {
+   "url": "/portfolio-1-3",
+   "title": "Work — nerine",
+   "desc": "",
+   "headerVisible": true,
+   "sections": [
+    {
+     "id": "6ad7f1f39affd82ad94a1388",
+     "theme": "white",
+     "kind": "grid",
+     "height": "section-height--small",
+     "contentWidth": "content-width--wide",
+     "verticalAlign": "vertical-alignment--middle",
+     "bg": {
+      "color": "rgb(240, 240, 240)",
+      "image": null,
+      "video": null,
+      "overlay": 0.15
+     },
+     "grid": {
+      "mobileRows": 21,
+      "desktopRows": 16,
+      "scale": 0.0215,
+      "gap": 11
+     },
+     "blocks": [
+      {
+       "id": "7d2c7932e641725545e1",
+       "area": {
+        "desktop": "1/15/17/26",
+        "mobile": "1/4/10/10",
+        "z": 2,
+        "zMobile": 2
+       },
+       "valign": "middle",
+       "type": "image",
+       "src": "0e635883-76c3-4ea2-ab34-8130490fb41e/Edward%2BChris-6404.jpg",
+       "alt": "",
+       "fit": "cover",
+       "position": "50% 50%"
+      },
+      {
+       "id": "a7d0e92153190b92adb3",
+       "area": {
+        "desktop": "1/2/3/13",
+        "mobile": "11/2/17/9",
+        "z": 3,
+        "zMobile": 3
+       },
+       "type": "text",
+       "html": "<h4>weddings + events</h4>"
+      },
+      {
+       "id": "4f225e50eacd002512dd",
+       "area": {
+        "desktop": "4/2/5/9",
+        "mobile": "17/2/21/10",
+        "z": 4,
+        "zMobile": 4
+       },
+       "type": "text",
+       "html": "<p>offering floral design for installations, events, weddings, brand activations, private residences, corporate offices, and editorial styling.</p>"
+      }
+     ]
+    },
+    {
+     "id": "6ad7f5081a14143f2e50d0a1",
+     "theme": "white",
+     "kind": "grid",
+     "height": "section-height--medium",
+     "contentWidth": "content-width--wide",
+     "verticalAlign": "vertical-alignment--middle",
+     "bg": {
+      "color": "rgb(240, 240, 240)",
+      "image": null,
+      "video": null,
+      "overlay": 0.15
+     },
+     "grid": {
+      "mobileRows": 12,
+      "desktopRows": 12,
+      "scale": 0.0215,
+      "gap": 11
+     },
+     "blocks": [
+      {
+       "id": "ca7cca0c2337fcfbb90e",
+       "area": {
+        "desktop": "1/3/10/14",
+        "mobile": "1/2/7/10",
+        "z": 1,
+        "zMobile": 1
+       },
+       "valign": "middle",
+       "type": "image",
+       "src": "f70297d6-e928-4316-b14f-88ab895f7a80/EMILY_BRICK_COURTHOUSE-62.jpg",
+       "alt": "",
+       "fit": "cover",
+       "position": "50% 50%"
+      },
+      {
+       "id": "yui_3_17_2_3_1793040060486_3664",
+       "area": {
+        "desktop": "4/16/13/24",
+        "mobile": "7/2/13/10",
+        "z": 2,
+        "zMobile": 2
+       },
+       "valign": "middle",
+       "type": "image",
+       "src": "d54f717b-9edd-4a99-834a-dbf1f154dbc6/Emily+%26+Micah_s+Elopement-96.jpg",
+       "alt": "",
+       "fit": "contain",
+       "position": "50% 50%"
+      }
+     ]
+    },
+    {
+     "id": "6ad7f4da4a3d391336806b57",
+     "theme": "white",
+     "kind": "grid",
+     "height": "section-height--medium",
+     "contentWidth": "content-width--wide",
+     "verticalAlign": "vertical-alignment--middle",
+     "bg": {
+      "color": "rgb(240, 240, 240)",
+      "image": null,
+      "video": null,
+      "overlay": 0.15
+     },
+     "grid": {
+      "mobileRows": 157,
+      "desktopRows": 240,
+      "scale": 0.0215,
+      "gap": 11
+     },
+     "blocks": [
+      {
+       "id": "c59b4b788a4575e53da7",
+       "area": {
+        "desktop": "1/4/21/14",
+        "mobile": "2/2/10/6",
+        "z": 14,
+        "zMobile": 14
+       },
+       "valign": "middle",
+       "type": "image",
+       "src": "21cf06f8-8149-43c4-ba48-0d584fa33376/EMILY_BRICK_COURTHOUSE-19.jpg",
+       "alt": "",
+       "fit": "cover",
+       "position": "50% 50%"
+      },
+      {
+       "id": "33b332dd3e02bf2c4d8d",
+       "area": {
+        "desktop": "13/18/23/23",
+        "mobile": "7/7/13/10",
+        "z": 15,
+        "zMobile": 15
+       },
+       "valign": "middle",
+       "type": "image",
+       "src": "5416449b-0280-4e84-9fd8-6c9240f06c34/LILKEV_mel0dierose-660.jpg",
+       "alt": "",
+       "fit": "cover",
+       "position": "50% 50%"
+      },
+      {
+       "id": "yui_3_17_2_3_1792537763683_3116",
+       "area": {
+        "desktop": "28/4/34/10",
+        "mobile": "13/2/19/10",
+        "z": 17,
+        "zMobile": 17
+       },
+       "valign": "middle",
+       "type": "image",
+       "src": "a4983174-b463-45a3-9949-4e73634f6779/E%2BB_WF-279_websize.jpg",
+       "alt": "",
+       "fit": "contain",
+       "position": "50% 50%"
+      },
+      {
+       "id": "2d613200d8a306938d05",
+       "area": {
+        "desktop": "26/14/46/24",
+        "mobile": "22/6/30/10",
+        "z": 15,
+        "zMobile": 15
+       },
+       "valign": "middle",
+       "type": "image",
+       "src": "7abd56b8-24f5-4a20-8f79-8716b92ee32b/Emily_Brick_Websters-34.jpg",
+       "alt": "",
+       "fit": "cover",
+       "position": "50% 50%"
+      },
+      {
+       "id": "f104b44e3ca4ac46b92f",
+       "area": {
+        "desktop": "38/5/48/10",
+        "mobile": "19/2/25/5",
+        "z": 16,
+        "zMobile": 16
+       },
+       "valign": "middle",
+       "type": "image",
+       "src": "0e56dfbf-6528-4458-9dd7-1a68112e92bb/Emily_Brick_Wedding_Film_008.jpg",
+       "alt": "",
+       "fit": "cover",
+       "position": "50% 50%"
+      },
+      {
+       "id": "yui_3_17_2_3_1793040060486_4153",
+       "area": {
+        "desktop": "53/19/59/25",
+        "mobile": "30/2/36/10",
+        "z": 18,
+        "zMobile": 18
+       },
+       "valign": "middle",
+       "type": "image",
+       "src": "5dc04f9a-31e8-4714-899c-81bce85b56f1/Edward%2BChris-6387.jpg",
+       "alt": "",
+       "fit": "contain",
+       "position": "50% 50%"
+      },
+      {
+       "id": "f5eb930914f1517f4666",
+       "area": {
+        "desktop": "63/19/69/25",
+        "mobile": "36/2/42/10",
+        "z": 19,
+        "zMobile": 19
+       },
+       "valign": "middle",
+       "type": "image",
+       "src": "0a817510-858b-4d52-8798-239c14bf2883/E%2BB_WF-405_websize.jpg",
+       "alt": "",
+       "fit": "contain",
+       "position": "50% 50%"
+      },
+      {
+       "id": "ba29cef37c58f3cc9ae2",
+       "area": {
+        "desktop": "75/14/95/24",
+        "mobile": "42/6/50/10",
+        "z": 17,
+        "zMobile": 17
+       },
+       "valign": "middle",
+       "type": "image",
+       "src": "e8d6c03b-ad5b-4808-9ac1-2bc1a6270edf/Mel0dieRose_lilkev-322.jpg",
+       "alt": "",
+       "fit": "cover",
+       "position": "50% 50%"
+      },
+      {
+       "id": "03b43aece74ffcb5e2e4",
+       "area": {
+        "desktop": "104/19/114/24",
+        "mobile": "50/7/56/10",
+        "z": 17,
+        "zMobile": 17
+       },
+       "valign": "middle",
+       "type": "image",
+       "src": "8a71c113-86ab-4c38-9651-1776cc78b991/09a-3.jpg",
+       "alt": "",
+       "fit": "cover",
+       "position": "47.9071% 68.0085%"
+      },
+      {
+       "id": "8d658d47e326ffb34ee9",
+       "area": {
+        "desktop": "122/10/142/20",
+        "mobile": "56/6/64/10",
+        "z": 19,
+        "zMobile": 19
+       },
+       "valign": "middle",
+       "type": "image",
+       "src": "bc5275e0-ed21-4188-808f-fd8ad2df416b/clayandlolaforever116.jpg",
+       "alt": "",
+       "fit": "cover",
+       "position": "50% 50%"
+      },
+      {
+       "id": "yui_3_17_2_3_1793040060486_8283",
+       "area": {
+        "desktop": "144/17/153/24",
+        "mobile": "64/2/70/10",
+        "z": 21,
+        "zMobile": 21
+       },
+       "valign": "middle",
+       "type": "image",
+       "src": "81af6b3f-0e6d-4d28-9827-814bf956844a/Emily_Brick_Wedding_Film_032.jpg",
+       "alt": "",
+       "fit": "contain",
+       "position": "50% 50%"
+      },
+      {
+       "id": "eb6fdb5b9b0fc6237b9d",
+       "area": {
+        "desktop": "161/14/181/24",
+        "mobile": "70/6/78/10",
+        "z": 20,
+        "zMobile": 20
+       },
+       "valign": "middle",
+       "type": "image",
+       "src": "8400da21-1e69-4f09-8067-f900cb5d9e29/mari-trancoso-77_websize.jpg",
+       "alt": "",
+       "fit": "cover",
+       "position": "50% 50%"
+      },
+      {
+       "id": "fff36779ae2d3faf71c9",
+       "area": {
+        "desktop": "190/16/199/24",
+        "mobile": "78/2/84/10",
+        "z": 25,
+        "zMobile": 25
+       },
+       "valign": "middle",
+       "type": "image",
+       "src": "612d481e-0430-4d36-a1d9-62fbf248f384/_97A8681copy.jpg",
+       "alt": "",
+       "fit": "contain",
+       "position": "50% 50%"
+      },
+      {
+       "id": "5efded7f2e8e487ac1eb",
+       "area": {
+        "desktop": "205/9/225/19",
+        "mobile": "84/6/92/10",
+        "z": 21,
+        "zMobile": 21
+       },
+       "valign": "middle",
+       "type": "image",
+       "src": "616137a7-cc62-4c66-a81f-2b56128bc545/nerine-thelane-8.jpg",
+       "alt": "",
+       "fit": "cover",
+       "position": "50% 50%"
+      },
+      {
+       "id": "bd9bd8b88a5c4307ab85",
+       "area": {
+        "desktop": "229/15/238/23",
+        "mobile": "92/2/98/10",
+        "z": 26,
+        "zMobile": 26
+       },
+       "valign": "middle",
+       "type": "image",
+       "src": "b6ab67d8-6135-4a2a-87fc-03d1fd8d13dc/TNS-film-41_websize.jpg",
+       "alt": "",
+       "fit": "contain",
+       "position": "50% 50%"
+      },
+      {
+       "id": "c014631197b1c81d52a9",
+       "area": {
+        "desktop": "51/6/71/16",
+        "mobile": "98/6/106/10",
+        "z": 16,
+        "zMobile": 16
+       },
+       "valign": "middle",
+       "type": "image",
+       "src": "41899688-949f-469b-a6e9-13eece6b702b/Mel0dieRose_lilkev-218.jpg",
+       "alt": "",
+       "fit": "cover",
+       "position": "50% 50%"
+      },
+      {
+       "id": "b4b262e470292646ae43",
+       "area": {
+        "desktop": "80/5/90/10",
+        "mobile": "106/7/112/10",
+        "z": 16,
+        "zMobile": 16
+       },
+       "valign": "middle",
+       "type": "image",
+       "src": "5416449b-0280-4e84-9fd8-6c9240f06c34/LILKEV_mel0dierose-660.jpg",
+       "alt": "",
+       "fit": "cover",
+       "position": "50% 50%"
+      },
+      {
+       "id": "9eff3ab344670555d40b",
+       "area": {
+        "desktop": "99/6/119/16",
+        "mobile": "112/6/120/10",
+        "z": 18,
+        "zMobile": 18
+       },
+       "valign": "middle",
+       "type": "image",
+       "src": "3b6801c0-ee13-4659-bec9-dea63e63fc7a/image_123650291-2.JPG",
+       "alt": "",
+       "fit": "cover",
+       "position": "50% 50%"
+      },
+      {
+       "id": "yui_3_17_2_3_1793040060486_7789",
+       "area": {
+        "desktop": "137/2/146/9",
+        "mobile": "120/2/126/10",
+        "z": 20,
+        "zMobile": 20
+       },
+       "valign": "middle",
+       "type": "image",
+       "src": "0ef6791a-96a5-4b17-94e6-8c1ee93bfda7/000046370018.jpg",
+       "alt": "",
+       "fit": "contain",
+       "position": "50% 50%"
+      },
+      {
+       "id": "yui_3_17_2_3_1793040060486_8642",
+       "area": {
+        "desktop": "150/6/160/16",
+        "mobile": "126/2/132/10",
+        "z": 22,
+        "zMobile": 22
+       },
+       "valign": "middle",
+       "type": "image",
+       "src": "ad67786f-12c4-4fe2-bfdd-306ac23575b9/mari-trancoso-78_websize.jpg",
+       "alt": "",
+       "fit": "contain",
+       "position": "50% 50%"
+      },
+      {
+       "id": "yui_3_17_2_3_1793040060486_10107",
+       "area": {
+        "desktop": "163/4/172/12",
+        "mobile": "132/2/138/10",
+        "z": 23,
+        "zMobile": 23
+       },
+       "valign": "middle",
+       "type": "image",
+       "src": "3e1f4ff5-b24d-4599-ac93-332e76853068/mari-trancoso-70_websize-2.jpg",
+       "alt": "",
+       "fit": "contain",
+       "position": "50% 50%"
+      },
+      {
+       "id": "3f5d6fb4fbd8842e2316",
+       "area": {
+        "desktop": "174/7/183/15",
+        "mobile": "138/2/144/10",
+        "z": 24,
+        "zMobile": 24
+       },
+       "valign": "middle",
+       "type": "image",
+       "src": "272f201d-4d5c-4797-b07c-88e42b44ae33/mari-trancoso-1_websize.jpg",
+       "alt": "",
+       "fit": "contain",
+       "position": "50% 50%"
+      },
+      {
+       "id": "a38084a884f14a54fed9",
+       "area": {
+        "desktop": "186/5/203/14",
+        "mobile": "144/6/152/10",
+        "z": 21,
+        "zMobile": 21
+       },
+       "valign": "middle",
+       "type": "image",
+       "src": "134bd204-80c8-4197-b28a-12cb683d2e57/_97A9157copy.jpg",
+       "alt": "",
+       "fit": "cover",
+       "position": "50% 50%"
+      },
+      {
+       "id": "a187767db60890f79000",
+       "area": {
+        "desktop": "229/5/238/13",
+        "mobile": "152/2/158/10",
+        "z": 27,
+        "zMobile": 27
+       },
+       "valign": "middle",
+       "type": "image",
+       "src": "e2c0d861-5d96-4b94-9acd-6e29e1bb9a7d/TNS-film-46.jpg",
+       "alt": "",
+       "fit": "contain",
+       "position": "50% 50%"
+      }
+     ]
+    },
+    {
+     "id": "6ad7f1f39affd82ad94a138b",
+     "theme": "white",
+     "kind": "other",
+     "bg": {
+      "color": "rgba(0, 0, 0, 0)",
+      "image": null,
+      "video": null
+     },
+     "grid": null,
+     "blocks": []
+    }
+   ]
+  }
+ },
+ "footer": [
+  {
+   "id": "6ad7e77624608576d6ae29c4",
+   "theme": "",
+   "kind": "grid",
+   "height": "section-height--small",
+   "contentWidth": "content-width--wide",
+   "verticalAlign": "vertical-alignment--middle",
+   "bg": {
+    "color": "rgb(240, 240, 240)",
+    "image": null,
+    "video": null,
+    "overlay": 0.15
+   },
+   "grid": {
+    "mobileRows": 32,
+    "desktopRows": 6,
+    "scale": 0.0215,
+    "gap": 11
+   },
+   "blocks": [
+    {
+     "id": "9f888472d9f1f24203e1",
+     "area": {
+      "desktop": "1/2/3/6",
+      "mobile": "2/2/7/6",
+      "z": 1,
+      "zMobile": 1
+     },
+     "type": "text",
+     "html": "<p class=\"lg\">Hours</p><p>thursday – sunday<br>11 am - 6 pm</p>"
+    },
+    {
+     "id": "cff84b88bb4172d62eb3",
+     "area": {
+      "desktop": "1/6/4/13",
+      "mobile": "2/6/7/10",
+      "z": 0,
+      "zMobile": 0
+     },
+     "type": "text",
+     "html": "<p class=\"lg\">Follow</p><p><br><a href=\"https://www.instagram.com/nerinefloral/?utm_source=ig_web_button_share_sheet\" target=\"_blank\">Instagram</a><br><a href=\"https://www.tiktok.com/@nerinefloral?is_from_webapp=1&sender_device=pc\" target=\"_blank\">tiktok</a></p>"
+    },
+    {
+     "id": "yui_3_17_2_1_1793039980666_17466",
+     "area": {
+      "desktop": "1/9/3/12",
+      "mobile": "7/2/12/10",
+      "z": 4,
+      "zMobile": 4
+     },
+     "type": "link",
+     "text": "about",
+     "href": "/about"
+    },
+    {
+     "id": "yui_3_17_2_1_1793039980666_21303",
+     "area": {
+      "desktop": "1/12/3/15",
+      "mobile": "12/2/17/10",
+      "z": 5,
+      "zMobile": 5
+     },
+     "type": "link",
+     "text": "faq",
+     "href": "/faq-2-1"
+    },
+    {
+     "id": "yui_3_17_2_1_1793039980666_23581",
+     "area": {
+      "desktop": "1/15/3/18",
+      "mobile": "17/2/22/10",
+      "z": 6,
+      "zMobile": 6
+     },
+     "type": "link",
+     "text": "contact",
+     "href": "/contact"
+    },
+    {
+     "id": "yui_3_17_2_3_1794352456285_11631",
+     "area": {
+      "desktop": "1/18/2/21",
+      "mobile": "22/2/24/10",
+      "z": 7,
+      "zMobile": 7
+     },
+     "type": "text",
+     "html": "<p class=\"lg\"><a href=\"/portfolio-1-3\">work</a></p>"
+    },
+    {
+     "id": "6e0fac6e14c875e096d2",
+     "area": {
+      "desktop": "1/22/7/26",
+      "mobile": "25/2/31/10",
+      "z": 2,
+      "zMobile": 2
+     },
+     "type": "text",
+     "html": "<p class=\"lg\">nerine</p><p>3236 w division st<br>chicago, il 60651<br><br>hello@nerinefloral.com<br>312.210.0251</p>"
+    }
+   ]
+  }
+ ],
+ "products": [
+  {
+   "id": "6b0b0bf62b3ce74d317b90f8",
+   "slug": "0jp1e8lg2kb77tyhq3rjy9his1kima-5bnct-s9w8l-e6g2f-wpkab-8yaps-yczj5-7pzdf",
+   "title": "The Mini Norfolk Wreath",
+   "type": "physical",
+   "categories": [
+    "seasonal-offerings"
+   ],
+   "description": "<ul><li><p>a 6” mini wreath made of fresh norfolk pine tips. please note that images are for reference, each wreath is handmade and will have slight variety in appearance, as nature intends. </p></li><li><p>each wreath is made to order. please allow a 24 hour turnaround time for production. we do our best to accommodate, ordering in advance is recommended.</p></li><li><p>can easily be hung on a door, window, or wall. our wreaths do not come with hanging mechanics included.</p></li></ul><ul><li><p><strong>at checkout, select in store pick up or local delivery (shipping) in chicago</strong>. </p></li><li><p>pick up is between 12-6 pm. you will receive an email when your order is ready for pick up.</p></li><li><p>the mini wreath does not qualify for our local delivery order minimum of $50, so it must be selected for pick up, or bundled with other items to meet our local delivery minimum. </p></li></ul>",
+   "images": [
+    {
+     "src": "406c5e05-1d25-49c0-a917-11aef50b6a5a/pinewreath2.jpg",
+     "size": "1349x1686"
+    },
+    {
+     "src": "8117e4bc-5dc8-449d-af0d-112a0d98ec08/pinewreath1.jpg",
+     "size": "1484x1854"
+    },
+    {
+     "src": "40fb75fb-577d-47e5-bb17-1be0c2204cf6/pinewreath3.jpg",
+     "size": "1372x1716"
+    }
+   ],
+   "options": [
+    "Ribbon"
+   ],
+   "variants": [
+    {
+     "sku": "SQ7914723",
+     "options": {
+      "Ribbon": "burgundy"
+     },
+     "price": 3500,
+     "stock": null,
+     "image": "406c5e05-1d25-49c0-a917-11aef50b6a5a/pinewreath2.jpg"
+    },
+    {
+     "sku": "SQ1436725",
+     "options": {
+      "Ribbon": "moss"
+     },
+     "price": 3500,
+     "stock": null,
+     "image": "8117e4bc-5dc8-449d-af0d-112a0d98ec08/pinewreath1.jpg"
+    },
+    {
+     "sku": "SQ6428949",
+     "options": {
+      "Ribbon": "silver"
+     },
+     "price": 3500,
+     "stock": null,
+     "image": "40fb75fb-577d-47e5-bb17-1be0c2204cf6/pinewreath3.jpg"
+    }
+   ],
+   "form": "local"
+  },
+  {
+   "id": "68f2b27b85c0c97bfc66e1ee",
+   "slug": "0jp1e8lg2kb77tyhq3rjy9his1kima-5bnct-s9w8l-e6g2f-wpkab-8yaps",
+   "title": "The Seasonal Dried Wreath (Store Pick Up + Local Delivery)",
+   "type": "physical",
+   "categories": [
+    "seasonal-offerings"
+   ],
+   "description": "<ul><li><p>a designer’s choice asymmetrical, unexpected seasonal wreath using dried ingredients. please note that images are for reference, floral selections depend on availability. if you have ingredient or color preferences, feel free to leave a note at checkout.</p></li><li><p>all nerine wreaths are made using dried florals- they are ideal for indoor display. with proper storage, your wreath can be used for many seasons to come.</p></li><li><p>each wreath is made to order. please allow a 48 hour turnaround time for production. we do our best to accommodate, ordering in advance is recommended.</p></li><li><p>can easily be hung on a door, window, or wall. our wreaths do not come with hanging mechanics included.</p></li></ul><ul><li><p><strong>at checkout, select in store pick up or local delivery (shipping) in chicago</strong>. </p></li><li><p>pick up is between 12-6 pm. you will receive an email when your order is ready for pick up.</p></li><li><p>if you plan on getting your florals delivered, the nerine team will be in touch to coordinate.</p></li><li><p><strong>this product page is for store pick up or local delivery- if you are outside of the chicago area and wish to ship a wreath </strong><a href=\"/shop/p/0jp1e8lg2kb77tyhq3rjy9his1kima-5bnct-s9w8l-e6g2f-wpkab-8yaps-rd2p5-Zpu4n-76bnd\"><strong>please click here</strong></a></p></li></ul>",
+   "images": [
+    {
+     "src": "11e7f54a-398e-4012-9f1d-11f85523e147/nerine_export_-7.jpg",
+     "size": "3799x4749"
+    },
+    {
+     "src": "0584c6cb-a7f6-4644-9299-3e27c5087682/nerine_export_-18.jpg",
+     "size": "3660x4880"
+    },
+    {
+     "src": "e2e9e902-f711-45e3-9029-c52076b97baa/nerine_export_-9.jpg",
+     "size": "4130x5163"
+    },
+    {
+     "src": "3c695ffd-53a1-44c7-a131-39d2298f2127/nerine_export_-17.jpg",
+     "size": "4160x5547"
+    },
+    {
+     "src": "ec4d864d-b3f6-4043-bfaa-c3f1e781f810/nerine_export_-3.jpg",
+     "size": "4160x5547"
+    },
+    {
+     "src": "96bb2606-b174-49a3-818c-6667226bd8fd/nerine_export_.jpg",
+     "size": "3885x5180"
+    }
+   ],
+   "options": [
+    "Size",
+    "Ribbon"
+   ],
+   "variants": [
+    {
+     "sku": "SQ9346638",
+     "options": {
+      "Ribbon": "burgundy",
+      "Size": "10\""
+     },
+     "price": 10000,
+     "stock": null
+    },
+    {
+     "sku": "SQ0917891",
+     "options": {
+      "Ribbon": "moss",
+      "Size": "10\""
+     },
+     "price": 10000,
+     "stock": null
+    },
+    {
+     "sku": "SQ5428034",
+     "options": {
+      "Ribbon": "silver",
+      "Size": "10\""
+     },
+     "price": 10000,
+     "stock": null,
+     "image": "11e7f54a-398e-4012-9f1d-11f85523e147/nerine_export_-7.jpg"
+    },
+    {
+     "sku": "SQ7047624",
+     "options": {
+      "Ribbon": "no ribbon",
+      "Size": "10\""
+     },
+     "price": 10000,
+     "stock": null
+    },
+    {
+     "sku": "SQ7756112",
+     "options": {
+      "Ribbon": "burgundy",
+      "Size": "18\""
+     },
+     "price": 20000,
+     "stock": null
+    },
+    {
+     "sku": "SQ3447083",
+     "options": {
+      "Ribbon": "moss",
+      "Size": "18\""
+     },
+     "price": 20000,
+     "stock": null,
+     "image": "e2e9e902-f711-45e3-9029-c52076b97baa/nerine_export_-9.jpg"
+    },
+    {
+     "sku": "SQ5572632",
+     "options": {
+      "Ribbon": "silver",
+      "Size": "18\""
+     },
+     "price": 20000,
+     "stock": null
+    },
+    {
+     "sku": "SQ5858647",
+     "options": {
+      "Ribbon": "no ribbon",
+      "Size": "18\""
+     },
+     "price": 20000,
+     "stock": null
+    }
+   ],
+   "form": "local"
+  },
+  {
+   "id": "68fbe7ca30bb1332167e6da2",
+   "slug": "0jp1e8lg2kb77tyhq3rjy9his1kima-5bnct-s9w8l-e6g2f-wpkab-8yaps-rd2p5-Zpu4n-76bnd",
+   "title": "The Seasonal Dried Wreath (Outside of Chicago Shipping)",
+   "type": "physical",
+   "categories": [
+    "seasonal-offerings"
+   ],
+   "description": "<ul><li><p>a designer’s choice asymmetrical, unexpected seasonal wreath using dried ingredients. please note that images are for reference, floral selections depend on availability. if you have ingredient or color preferences, feel free to leave a note at checkout.</p></li><li><p>all nerine wreaths are made using dried florals- they are ideal for indoor display. with proper storage, your wreath can be used for many seasons to come.</p></li><li><p>each wreath is made to order. please allow a 48 hour turnaround time for production. we do our best to accommodate, ordering in advance is recommended.</p></li><li><p>can easily be hung on a door, window, or wall. our wreaths do not come with hanging mechanics included.</p></li><li><p><strong>this product page is for shipping outside of the chicago area- if you are looking for store pick up or local delivery </strong><a href=\"/shop/p/0jp1e8lg2kb77tyhq3rjy9his1kima-5bnct-s9w8l-e6g2f-wpkab-8yaps\"><strong>please click here</strong></a></p></li></ul>",
+   "images": [
+    {
+     "src": "e2e9e902-f711-45e3-9029-c52076b97baa/nerine_export_-9.jpg",
+     "size": "4130x5163"
+    },
+    {
+     "src": "3c695ffd-53a1-44c7-a131-39d2298f2127/nerine_export_-17.jpg",
+     "size": "4160x5547"
+    },
+    {
+     "src": "11e7f54a-398e-4012-9f1d-11f85523e147/nerine_export_-7.jpg",
+     "size": "3799x4749"
+    },
+    {
+     "src": "0584c6cb-a7f6-4644-9299-3e27c5087682/nerine_export_-18.jpg",
+     "size": "3660x4880"
+    },
+    {
+     "src": "ec4d864d-b3f6-4043-bfaa-c3f1e781f810/nerine_export_-3.jpg",
+     "size": "4160x5547"
+    },
+    {
+     "src": "96bb2606-b174-49a3-818c-6667226bd8fd/nerine_export_.jpg",
+     "size": "3885x5180"
+    }
+   ],
+   "options": [
+    "Size",
+    "Ribbon"
+   ],
+   "variants": [
+    {
+     "sku": "SQ7510658",
+     "options": {
+      "Ribbon": "burgundy",
+      "Size": "10\""
+     },
+     "price": 10000,
+     "stock": null
+    },
+    {
+     "sku": "SQ6501172",
+     "options": {
+      "Ribbon": "moss",
+      "Size": "10\""
+     },
+     "price": 10000,
+     "stock": null
+    },
+    {
+     "sku": "SQ2533737",
+     "options": {
+      "Ribbon": "silver",
+      "Size": "10\""
+     },
+     "price": 10000,
+     "stock": null,
+     "image": "11e7f54a-398e-4012-9f1d-11f85523e147/nerine_export_-7.jpg"
+    },
+    {
+     "sku": "SQ7060641",
+     "options": {
+      "Ribbon": "no ribbon",
+      "Size": "10\""
+     },
+     "price": 10000,
+     "stock": null
+    },
+    {
+     "sku": "SQ3434251",
+     "options": {
+      "Ribbon": "burgundy",
+      "Size": "18\""
+     },
+     "price": 20000,
+     "stock": null
+    },
+    {
+     "sku": "SQ5354177",
+     "options": {
+      "Ribbon": "moss",
+      "Size": "18\""
+     },
+     "price": 20000,
+     "stock": null,
+     "image": "e2e9e902-f711-45e3-9029-c52076b97baa/nerine_export_-9.jpg"
+    },
+    {
+     "sku": "SQ3542072",
+     "options": {
+      "Ribbon": "silver",
+      "Size": "18\""
+     },
+     "price": 20000,
+     "stock": null
+    },
+    {
+     "sku": "SQ5152874",
+     "options": {
+      "Ribbon": "no ribbon",
+      "Size": "18\""
+     },
+     "price": 20000,
+     "stock": null
+    }
+   ],
+   "form": "shipping"
+  },
+  {
+   "id": "692b6786ae21e864b5bc4398",
+   "slug": "0jp1e8lg2kb77tyhq3rjy9his1kima-5bnct-s9w8l-e6g2f-wpkab-8yaps-yczj5",
+   "title": "The Seasonal Evergreen Wreath",
+   "type": "physical",
+   "categories": [
+    "seasonal-offerings"
+   ],
+   "description": "<ul><li><p>a designer’s choice asymmetrical, unexpected seasonal wreath using fresh evergreens. please note that images are for reference, floral selections depend on availability. if you have ingredient or color preferences, feel free to leave a note at checkout.</p></li><li><p>outdoor display is recommended for the longevity of fresh wreaths.</p></li><li><p>each wreath is made to order. please allow a 48 hour turnaround time for production. we do our best to accommodate, ordering in advance is recommended.</p></li><li><p>can easily be hung on a door, window, or wall. our wreaths do not come with hanging mechanics included.</p></li></ul><ul><li><p><strong>at checkout, select in store pick up or local delivery (shipping) in chicago</strong>. </p></li><li><p>pick up is between 12-6 pm. you will receive an email when your order is ready for pick up.</p></li><li><p>if you plan on getting your florals delivered, the nerine team will be in touch to coordinate.</p></li></ul>",
+   "images": [
+    {
+     "src": "5aa0b496-456c-4029-9a27-228c8ddc0f95/DSCF0970-2edit.jpg",
+     "size": "1440x1800"
+    },
+    {
+     "src": "083b00e5-7937-41a9-a899-8b918c1e9fd6/IMG_1742.png",
+     "size": "2353x2941"
+    },
+    {
+     "src": "ff45483d-6f0a-4438-83ad-45bb379c98a7/IMG_5547.png",
+     "size": "2312x2890"
+    }
+   ],
+   "options": [
+    "Size",
+    "Ribbon"
+   ],
+   "variants": [
+    {
+     "sku": "SQ8604033",
+     "options": {
+      "Ribbon": "burgundy",
+      "Size": "10\""
+     },
+     "price": 7500,
+     "stock": null
+    },
+    {
+     "sku": "SQ2655576",
+     "options": {
+      "Ribbon": "moss",
+      "Size": "10\""
+     },
+     "price": 7500,
+     "stock": null
+    },
+    {
+     "sku": "SQ7447346",
+     "options": {
+      "Ribbon": "silver",
+      "Size": "10\""
+     },
+     "price": 7500,
+     "stock": null
+    },
+    {
+     "sku": "SQ1013233",
+     "options": {
+      "Ribbon": "no ribbon",
+      "Size": "10\""
+     },
+     "price": 7500,
+     "stock": null
+    },
+    {
+     "sku": "SQ0450804",
+     "options": {
+      "Ribbon": "burgundy",
+      "Size": "18\""
+     },
+     "price": 15000,
+     "stock": null
+    },
+    {
+     "sku": "SQ3233826",
+     "options": {
+      "Ribbon": "moss",
+      "Size": "18\""
+     },
+     "price": 15000,
+     "stock": null
+    },
+    {
+     "sku": "SQ2448204",
+     "options": {
+      "Ribbon": "silver",
+      "Size": "18\""
+     },
+     "price": 15000,
+     "stock": null
+    },
+    {
+     "sku": "SQ0716553",
+     "options": {
+      "Ribbon": "no ribbon",
+      "Size": "18\""
+     },
+     "price": 15000,
+     "stock": null
+    }
+   ],
+   "form": "local"
+  },
+  {
+   "id": "679838705dbcfa139b049e88",
+   "slug": "0jp1e8lg2kb77tyhq3rjy9his1kima-5bnct-s9w8l",
+   "title": "The Light",
+   "type": "physical",
+   "categories": [
+    "flowers"
+   ],
+   "description": "<ul><li><p>our version of a pastel-toned palette featuring a delicate soft, romantic look. an ethereal + organic design that combines natural greens with gentle shades of blush pink, lavender, cream, soft yellow, and peach.</p></li><li><p>please note that images are for reference, floral selections depend on availability. </p></li><li><p>if <strong>wrapped</strong> is selected, the bouquet will come wrapped in paper.</p></li><li><p>if <strong>vase</strong> is selected, the arrangement will come in a low profile clear glass cylinder vase.</p></li></ul><ul><li><p><strong>at checkout, select in store pick up or local delivery (shipping) in chicago</strong>. we do our best to accommodate, ordering in advance is recommended.</p></li><li><p>pick up is between 12-6 pm. if this time frame does not work for you, please reach out to <a href=\"mailto:hello@nerinefloral.com\">hello@nerinefloral.com</a> to coordinate a time that does.</p></li><li><p>if you plan on getting your florals delivered, the nerine team will reach out to the recipient the selected day of delivery to coordinate.</p></li></ul>",
+   "images": [
+    {
+     "src": "e9fe731b-131e-4ac2-8282-31fba439fe7c/DSCF7393-Edit.jpg",
+     "size": "1440x1800",
+     "focal": [
+      0.49,
+      0.51
+     ]
+    },
+    {
+     "src": "711a48a9-8968-4faa-b2ed-d5c999fca439/IMG_8581.png",
+     "size": "1469x1836"
+    },
+    {
+     "src": "7bfab24c-4f25-4233-a47f-a68bfdd08ea1/IMG_3156.png",
+     "size": "2500x3125"
+    },
+    {
+     "src": "ca1574fd-78a4-4498-9744-11a33630b654/nerine_export_.jpg",
+     "size": "1808x2260"
+    },
+    {
+     "src": "43a02e0d-9cbc-4282-82b8-044214fb6c50/IMG_4236.png",
+     "size": "1440x1800"
+    },
+    {
+     "src": "ec8b43b5-999d-4cd9-94a0-32af1c909fc0/IMG_2091%2B2.png",
+     "size": "2420x3025"
+    },
+    {
+     "src": "7962bb97-cdf8-4467-b5c8-3068bc7f586a/IMG_8609.png",
+     "size": "1333x1666"
+    },
+    {
+     "src": "ca3ada8b-df22-4995-8788-6f52f9ce80bf/IMG_6110.png",
+     "size": "1259x1573"
+    },
+    {
+     "src": "40bd9c70-7e59-4049-ba2d-0f20449490fc/IMG_1412%2B2.png",
+     "size": "2499x3124"
+    },
+    {
+     "src": "391640a7-b2f4-4d88-92bf-f892c21c1e9e/IMG_8614.png",
+     "size": "1418x1773"
+    },
+    {
+     "src": "5d91fab6-e18e-410e-b33e-101010b71266/nerine_export_-11+2.JPG",
+     "size": "949x1186"
+    },
+    {
+     "src": "27b6ff02-9dd9-4efc-bbad-b9e9e0fa5ea5/IMG_5500.png",
+     "size": "1387x1734"
+    },
+    {
+     "src": "4ceff82d-eea2-4fce-813e-ac9c96e82c57/IMG_5965.png",
+     "size": "1522x1903"
+    },
+    {
+     "src": "45b09f1f-5c01-4bca-8c4b-b8bd2953b960/IMG_7098%2B2.png",
+     "size": "1368x1710"
+    },
+    {
+     "src": "57bf0339-136e-4945-b390-f18d38b921d8/IMG_4515.png",
+     "size": "1482x1853"
+    },
+    {
+     "src": "7f17f410-8336-46af-b327-6dcd2e6a075b/IMG_2225.png",
+     "size": "2500x3125"
+    },
+    {
+     "src": "b8e53fb0-bbf3-4f63-ae07-66a800c21420/IMG_9369.png",
+     "size": "1124x1405"
+    },
+    {
+     "src": "cc8624c8-8115-4d58-b397-ccf296a1d948/IMG_5824.png",
+     "size": "1339x1674"
+    },
+    {
+     "src": "3540be8f-8986-44c8-8374-5ff8fa74072f/IMG_2416.jpg",
+     "size": "2275x2844"
+    },
+    {
+     "src": "af4e1782-06fd-49a7-9e2f-1963690d15df/IMG_5917.png",
+     "size": "1536x1920"
+    },
+    {
+     "src": "7d01ec98-5bda-4b79-8fb5-5f8ac63b28b1/IMG_9116.png",
+     "size": "1103x1379"
+    },
+    {
+     "src": "19a20a87-cc50-4aa3-a097-ded9b5282a18/IMG_2838%2B3.png",
+     "size": "1536x1920"
+    },
+    {
+     "src": "31dd4518-812d-4eb3-a0c6-0ea1166b6414/IMG_8483.png",
+     "size": "1352x1690"
+    },
+    {
+     "src": "49ac0bf9-74d4-43f5-bf4d-7346e83e609f/IMG_3866.png",
+     "size": "1463x1829"
+    }
+   ],
+   "options": [
+    "Vessel",
+    "Size"
+   ],
+   "variants": [
+    {
+     "sku": "SQ2244880",
+     "options": {
+      "Vessel": "wrapped",
+      "Size": "$50"
+     },
+     "price": 5000,
+     "stock": null
+    },
+    {
+     "sku": "SQ8075443",
+     "options": {
+      "Vessel": "wrapped",
+      "Size": "$75"
+     },
+     "price": 7500,
+     "stock": null
+    },
+    {
+     "sku": "SQ6815434",
+     "options": {
+      "Vessel": "wrapped",
+      "Size": "$100"
+     },
+     "price": 10000,
+     "stock": null
+    },
+    {
+     "sku": "SQ5554805",
+     "options": {
+      "Vessel": "wrapped",
+      "Size": "$150"
+     },
+     "price": 15000,
+     "stock": null,
+     "image": "40bd9c70-7e59-4049-ba2d-0f20449490fc/IMG_1412%2B2.png"
+    },
+    {
+     "sku": "SQ3850769",
+     "options": {
+      "Vessel": "wrapped",
+      "Size": "$200"
+     },
+     "price": 20000,
+     "stock": null
+    },
+    {
+     "sku": "SQ2046203",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$100"
+     },
+     "price": 10000,
+     "stock": null,
+     "image": "5d91fab6-e18e-410e-b33e-101010b71266/nerine_export_-11+2.JPG"
+    },
+    {
+     "sku": "SQ5226866",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$150"
+     },
+     "price": 15000,
+     "stock": null,
+     "image": "e9fe731b-131e-4ac2-8282-31fba439fe7c/DSCF7393-Edit.jpg"
+    },
+    {
+     "sku": "SQ7221177",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$200"
+     },
+     "price": 20000,
+     "stock": null,
+     "image": "ca1574fd-78a4-4498-9744-11a33630b654/nerine_export_.jpg"
+    },
+    {
+     "sku": "SQ6582599",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$250"
+     },
+     "price": 25000,
+     "stock": null
+    },
+    {
+     "sku": "SQ0187114",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$300"
+     },
+     "price": 30000,
+     "stock": null
+    },
+    {
+     "sku": "SQ3829041",
+     "options": {
+      "Vessel": "vase",
+      "Size": "350"
+     },
+     "price": 35000,
+     "stock": null
+    },
+    {
+     "sku": "SQ3449392",
+     "options": {
+      "Vessel": "vase",
+      "Size": "400"
+     },
+     "price": 40000,
+     "stock": null
+    }
+   ],
+   "form": "local"
+  },
+  {
+   "id": "67983a185d2fd56b2cf503ac",
+   "slug": "0jp1e8lg2kb77tyhq3rjy9his1kima-5bnct-s9w8l-awrt2",
+   "title": "The Dark",
+   "type": "physical",
+   "categories": [
+    "flowers"
+   ],
+   "description": "<ul><li><p>a rich palette of deep purple, mauve, brown, and burgundy tones, our dark palette exudes elegance + drama. a mix of striking and unusual blooms often including branches or other unique foliage.</p></li><li><p>please note that images are for reference, floral selections depend on availability. </p></li><li><p>if <strong>wrapped</strong> is selected, the bouquet will come wrapped in paper.</p></li><li><p>if <strong>vase</strong> is selected, the arrangement will come in a low profile clear glass cylinder vase.</p></li></ul><ul><li><p><strong>at checkout, select in store pick up or local delivery (shipping) in chicago</strong>. we do our best to accommodate, ordering in advance is recommended.</p></li><li><p>pick up is between 12-6 pm. if this time frame does not work for you, please reach out to <a href=\"mailto:hello@nerinefloral.com\">hello@nerinefloral.com</a> to coordinate a time that does.</p></li><li><p>if you plan on getting your florals delivered, the nerine team will reach out to the recipient the selected day of delivery to coordinate.</p></li></ul>",
+   "images": [
+    {
+     "src": "c8474183-6299-4d16-9d5d-1726d90f558e/DSCF7386-Edit.jpg",
+     "size": "1440x1800"
+    },
+    {
+     "src": "3fe47331-c156-4467-bc22-0ad16957da73/IMG_9111.png",
+     "size": "1113x1391"
+    },
+    {
+     "src": "214425ef-5bb1-4997-82d0-f11d09b932a2/IMG_0784%2B2.png",
+     "size": "2499x3124"
+    },
+    {
+     "src": "116b8b75-61ab-4413-be41-b998b897129a/IMG_1687.jpg",
+     "size": "1200x1500"
+    },
+    {
+     "src": "a476ba84-0980-475d-9376-937dceb624ac/IMG_3804.png",
+     "size": "2500x3125"
+    },
+    {
+     "src": "61648dcc-7d7b-4adb-aec0-b4eae255a2fa/DSCF8488.JPG",
+     "size": "3777x4721"
+    },
+    {
+     "src": "f38d72ab-2449-49e5-99c3-83ada33e1187/IMG_8715+2.JPG",
+     "size": "2683x3354"
+    },
+    {
+     "src": "d787b611-79f4-44de-bcac-f2ebf88dcc15/IMG_4461.JPG",
+     "size": "1535x2316"
+    },
+    {
+     "src": "1eaea54f-ffe7-4ffc-9fbf-e8b44ec10794/IMG_6937.JPG",
+     "size": "3024x4032"
+    },
+    {
+     "src": "91bf48e3-fc35-4c56-ba2f-30c8739469eb/IMG_6538.JPG",
+     "size": "1536x2048"
+    },
+    {
+     "src": "a440c6a7-15d4-4240-a54e-1048de5bdcd2/DSCF7333-Edit.jpg",
+     "size": "1440x1800"
+    },
+    {
+     "src": "d4cf1174-0287-4b94-bf36-5a4df6c4dfd9/IMG_1683%2B2.png",
+     "size": "2275x2844"
+    },
+    {
+     "src": "bb9c9cce-4642-40b4-89e3-7b811727c2e9/IMG_6118.png",
+     "size": "1267x1584"
+    },
+    {
+     "src": "087bade3-482b-48da-baf4-a657b23d28ae/IMG_8738%2B2.png",
+     "size": "2499x3124"
+    },
+    {
+     "src": "50736309-7530-4b6f-b52d-37f401a33896/IMG_9540%2B2.png",
+     "size": "2385x2981"
+    },
+    {
+     "src": "098d0681-4f32-4158-988e-da4dc7155585/IMG_1192%2B2.png",
+     "size": "2381x2977"
+    },
+    {
+     "src": "888ae783-54e8-455a-af16-20f8812fc511/IMG_1277%2B2.png",
+     "size": "2499x3124"
+    },
+    {
+     "src": "541cedf2-334e-44e0-af11-2a0d662532d0/IMG_5815.png",
+     "size": "1536x1920"
+    },
+    {
+     "src": "c4339e66-b541-45e9-abd9-2fb99f436a69/IMG_6933.png",
+     "size": "2453x3066"
+    }
+   ],
+   "options": [
+    "Vessel",
+    "Size"
+   ],
+   "variants": [
+    {
+     "sku": "SQ0538067",
+     "options": {
+      "Vessel": "wrapped",
+      "Size": "$50"
+     },
+     "price": 5000,
+     "stock": null,
+     "image": "087bade3-482b-48da-baf4-a657b23d28ae/IMG_8738%2B2.png"
+    },
+    {
+     "sku": "SQ3426744",
+     "options": {
+      "Vessel": "wrapped",
+      "Size": "$75"
+     },
+     "price": 7500,
+     "stock": null,
+     "image": "a440c6a7-15d4-4240-a54e-1048de5bdcd2/DSCF7333-Edit.jpg"
+    },
+    {
+     "sku": "SQ8787335",
+     "options": {
+      "Vessel": "wrapped",
+      "Size": "$100"
+     },
+     "price": 10000,
+     "stock": null,
+     "image": "098d0681-4f32-4158-988e-da4dc7155585/IMG_1192%2B2.png"
+    },
+    {
+     "sku": "SQ7478031",
+     "options": {
+      "Vessel": "wrapped",
+      "Size": "$150"
+     },
+     "price": 15000,
+     "stock": null,
+     "image": "214425ef-5bb1-4997-82d0-f11d09b932a2/IMG_0784%2B2.png"
+    },
+    {
+     "sku": "SQ4721630",
+     "options": {
+      "Vessel": "wrapped",
+      "Size": "$200"
+     },
+     "price": 20000,
+     "stock": null
+    },
+    {
+     "sku": "SQ5441747",
+     "options": {
+      "Vessel": "wrapped",
+      "Size": "$250"
+     },
+     "price": 20000,
+     "stock": null
+    },
+    {
+     "sku": "SQ6330362",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$100"
+     },
+     "price": 10000,
+     "stock": null,
+     "image": "f38d72ab-2449-49e5-99c3-83ada33e1187/IMG_8715+2.JPG"
+    },
+    {
+     "sku": "SQ5202570",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$150"
+     },
+     "price": 15000,
+     "stock": null,
+     "image": "c8474183-6299-4d16-9d5d-1726d90f558e/DSCF7386-Edit.jpg"
+    },
+    {
+     "sku": "SQ9705696",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$200"
+     },
+     "price": 20000,
+     "stock": null
+    },
+    {
+     "sku": "SQ5343649",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$250"
+     },
+     "price": 25000,
+     "stock": null
+    },
+    {
+     "sku": "SQ8344166",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$300"
+     },
+     "price": 30000,
+     "stock": null
+    },
+    {
+     "sku": "SQ8778703",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$350"
+     },
+     "price": 35000,
+     "stock": null
+    },
+    {
+     "sku": "SQ7786746",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$400"
+     },
+     "price": 40000,
+     "stock": null
+    }
+   ],
+   "form": "local"
+  },
+  {
+   "id": "67983a46ed3b465acb4feeb8",
+   "slug": "0jp1e8lg2kb77tyhq3rjy9his1kima-5bnct-s9w8l-awrt2-wdlh5",
+   "title": "The Monochrome",
+   "type": "physical",
+   "categories": [
+    "flowers"
+   ],
+   "description": "<ul><li><p>the monochrome offers a bold + artful blend of textures and shades. using one to three elements, our monochromatic palette is luxuriously minimal. choose one of our seasonally offered colors: red, purple, green, or white.</p></li><li><p>please note that images are for reference, floral selections depend on availability. </p></li><li><p>if <strong>wrapped</strong> is selected, the bouquet will come wrapped in paper.</p></li><li><p>if <strong>vase</strong> is selected, the arrangement will come in a low profile clear glass cylinder vase.</p></li></ul><ul><li><p><strong>at checkout, select in store pick up or local delivery (shipping) in chicago</strong>. we do our best to accommodate, ordering in advance is recommended.</p></li><li><p>pick up is between 12-6 pm. if this time frame does not work for you, please reach out to <a href=\"mailto:hello@nerinefloral.com\">hello@nerinefloral.com</a> to coordinate a time that does.</p></li><li><p>if you plan on getting your florals delivered, the nerine team will reach out to the recipient the selected day of delivery to coordinate.</p></li></ul>",
+   "images": [
+    {
+     "src": "df4d1aef-7a7d-4c06-9232-ff080d307a07/DSCF7417-Edit.jpg",
+     "size": "1440x1800"
+    },
+    {
+     "src": "220ca5eb-746f-4c0d-bf36-560b06993e13/IMG_5527.png",
+     "size": "1328x1661"
+    },
+    {
+     "src": "9fb318b2-3431-49bf-bdaa-3b4efb27a3bf/DSCF7437-Edit.jpg",
+     "size": "1440x1800"
+    },
+    {
+     "src": "67c8342e-5b3a-486e-aa7f-f7872e4c4c16/IMG_2222.png",
+     "size": "2500x3125"
+    },
+    {
+     "src": "f02b85be-4f44-4675-82d4-bbafc88836c7/nerine_export_-14.jpg",
+     "size": "1808x2260"
+    },
+    {
+     "src": "f9cec6e5-15f4-4594-9d16-ba8f37894746/DSCF7408-Edit.jpg",
+     "size": "1440x1800"
+    },
+    {
+     "src": "dea4afe8-d7c7-4ecc-841c-2203cb914bd7/IMG_9893.png",
+     "size": "2382x2978"
+    },
+    {
+     "src": "5e33444a-70d6-41d5-a9d2-1469ee829663/IMG_0255%2B2.png",
+     "size": "1536x1920"
+    },
+    {
+     "src": "4253c190-a47f-4581-bdbe-ebc98e369ad5/DSCF7344-Edit.jpg",
+     "size": "1440x1800"
+    },
+    {
+     "src": "adae84b1-2c58-4294-932a-082073ae6e97/IMG_3378.png",
+     "size": "1536x1920"
+    },
+    {
+     "src": "42d5c3eb-6a8e-4a98-bffb-c6998d534733/IMG_0050.png",
+     "size": "2500x3125"
+    },
+    {
+     "src": "bdf089a0-93ce-46f8-b153-725f3d0a2e73/filmexport-4.jpg",
+     "size": "1808x2260"
+    },
+    {
+     "src": "6cd7d4d1-c668-42d4-a421-63e33321448e/IMG_0120.png",
+     "size": "2500x3125"
+    },
+    {
+     "src": "60e44419-1f96-4290-8e8f-7ca9e3db8a9d/DSCF7364-Edit.jpg",
+     "size": "1440x1800"
+    },
+    {
+     "src": "dcfd9580-bb66-432b-8a8d-3abb21128fc6/IMG_6125.png",
+     "size": "1368x1710"
+    },
+    {
+     "src": "ac4bfc11-3000-43b5-91ae-50d3a54ab4b3/nerine_export_-5.jpg",
+     "size": "1808x2260"
+    },
+    {
+     "src": "7be83310-cff8-4b1d-a059-d64e2d95d7c7/IMG_9058%2B2.png",
+     "size": "2500x3125"
+    }
+   ],
+   "options": [
+    "Vessel",
+    "Size",
+    "Color"
+   ],
+   "variants": [
+    {
+     "sku": "SQ6099501",
+     "options": {
+      "Vessel": "wrapped",
+      "Size": "$50",
+      "Color": "Red"
+     },
+     "price": 5000,
+     "stock": null,
+     "image": "f02b85be-4f44-4675-82d4-bbafc88836c7/nerine_export_-14.jpg"
+    },
+    {
+     "sku": "SQ3731011",
+     "options": {
+      "Vessel": "wrapped",
+      "Size": "$50",
+      "Color": "Green"
+     },
+     "price": 5000,
+     "stock": null
+    },
+    {
+     "sku": "SQ2803218",
+     "options": {
+      "Vessel": "wrapped",
+      "Size": "$50",
+      "Color": "Purple"
+     },
+     "price": 5000,
+     "stock": null
+    },
+    {
+     "sku": "SQ3415874",
+     "options": {
+      "Vessel": "wrapped",
+      "Size": "$50",
+      "Color": "White"
+     },
+     "price": 5000,
+     "stock": null
+    },
+    {
+     "sku": "SQ2660094",
+     "options": {
+      "Vessel": "wrapped",
+      "Size": "$50",
+      "Color": "Yellow"
+     },
+     "price": 5000,
+     "stock": null
+    },
+    {
+     "sku": "SQ7714949",
+     "options": {
+      "Vessel": "wrapped",
+      "Size": "$50",
+      "Color": "Pink"
+     },
+     "price": 5000,
+     "stock": null
+    },
+    {
+     "sku": "SQ3702166",
+     "options": {
+      "Vessel": "wrapped",
+      "Size": "$75",
+      "Color": "Red"
+     },
+     "price": 7500,
+     "stock": null,
+     "image": "bdf089a0-93ce-46f8-b153-725f3d0a2e73/filmexport-4.jpg"
+    },
+    {
+     "sku": "SQ2112986",
+     "options": {
+      "Vessel": "wrapped",
+      "Size": "$75",
+      "Color": "Green"
+     },
+     "price": 7500,
+     "stock": null,
+     "image": "4253c190-a47f-4581-bdbe-ebc98e369ad5/DSCF7344-Edit.jpg"
+    },
+    {
+     "sku": "SQ6400683",
+     "options": {
+      "Vessel": "wrapped",
+      "Size": "$75",
+      "Color": "Purple"
+     },
+     "price": 7500,
+     "stock": null
+    },
+    {
+     "sku": "SQ4912290",
+     "options": {
+      "Vessel": "wrapped",
+      "Size": "$75",
+      "Color": "White"
+     },
+     "price": 7500,
+     "stock": null
+    },
+    {
+     "sku": "SQ3489943",
+     "options": {
+      "Vessel": "wrapped",
+      "Size": "$75",
+      "Color": "Yellow"
+     },
+     "price": 7500,
+     "stock": null
+    },
+    {
+     "sku": "SQ7518396",
+     "options": {
+      "Vessel": "wrapped",
+      "Size": "$75",
+      "Color": "Pink"
+     },
+     "price": 7500,
+     "stock": null
+    },
+    {
+     "sku": "SQ9731502",
+     "options": {
+      "Vessel": "wrapped",
+      "Size": "$100",
+      "Color": "Red"
+     },
+     "price": 10000,
+     "stock": null,
+     "image": "60e44419-1f96-4290-8e8f-7ca9e3db8a9d/DSCF7364-Edit.jpg"
+    },
+    {
+     "sku": "SQ5410400",
+     "options": {
+      "Vessel": "wrapped",
+      "Size": "$100",
+      "Color": "Green"
+     },
+     "price": 10000,
+     "stock": null
+    },
+    {
+     "sku": "SQ4674288",
+     "options": {
+      "Vessel": "wrapped",
+      "Size": "$100",
+      "Color": "Purple"
+     },
+     "price": 10000,
+     "stock": null
+    },
+    {
+     "sku": "SQ5584790",
+     "options": {
+      "Vessel": "wrapped",
+      "Size": "$100",
+      "Color": "White"
+     },
+     "price": 10000,
+     "stock": null
+    },
+    {
+     "sku": "SQ7559358",
+     "options": {
+      "Vessel": "wrapped",
+      "Size": "$100",
+      "Color": "Yellow"
+     },
+     "price": 10000,
+     "stock": null
+    },
+    {
+     "sku": "SQ2346918",
+     "options": {
+      "Vessel": "wrapped",
+      "Size": "$100",
+      "Color": "Pink"
+     },
+     "price": 10000,
+     "stock": null
+    },
+    {
+     "sku": "SQ1073288",
+     "options": {
+      "Vessel": "wrapped",
+      "Size": "$150",
+      "Color": "Red"
+     },
+     "price": 15000,
+     "stock": null
+    },
+    {
+     "sku": "SQ3069218",
+     "options": {
+      "Vessel": "wrapped",
+      "Size": "$150",
+      "Color": "Green"
+     },
+     "price": 15000,
+     "stock": null
+    },
+    {
+     "sku": "SQ7396732",
+     "options": {
+      "Vessel": "wrapped",
+      "Size": "$150",
+      "Color": "Purple"
+     },
+     "price": 15000,
+     "stock": null
+    },
+    {
+     "sku": "SQ6370698",
+     "options": {
+      "Vessel": "wrapped",
+      "Size": "$150",
+      "Color": "White"
+     },
+     "price": 15000,
+     "stock": null
+    },
+    {
+     "sku": "SQ8404187",
+     "options": {
+      "Vessel": "wrapped",
+      "Size": "$150",
+      "Color": "Yellow"
+     },
+     "price": 15000,
+     "stock": null
+    },
+    {
+     "sku": "SQ0563661",
+     "options": {
+      "Vessel": "wrapped",
+      "Size": "$150",
+      "Color": "Pink"
+     },
+     "price": 15000,
+     "stock": null
+    },
+    {
+     "sku": "SQ0647852",
+     "options": {
+      "Vessel": "wrapped",
+      "Size": "$200",
+      "Color": "Red"
+     },
+     "price": 20000,
+     "stock": null
+    },
+    {
+     "sku": "SQ7730072",
+     "options": {
+      "Vessel": "wrapped",
+      "Size": "$200",
+      "Color": "Green"
+     },
+     "price": 20000,
+     "stock": null
+    },
+    {
+     "sku": "SQ4965996",
+     "options": {
+      "Vessel": "wrapped",
+      "Size": "$200",
+      "Color": "Purple"
+     },
+     "price": 20000,
+     "stock": null
+    },
+    {
+     "sku": "SQ7633702",
+     "options": {
+      "Vessel": "wrapped",
+      "Size": "$200",
+      "Color": "White"
+     },
+     "price": 20000,
+     "stock": null
+    },
+    {
+     "sku": "SQ8622326",
+     "options": {
+      "Vessel": "wrapped",
+      "Size": "$200",
+      "Color": "Yellow"
+     },
+     "price": 20000,
+     "stock": null
+    },
+    {
+     "sku": "SQ8858304",
+     "options": {
+      "Vessel": "wrapped",
+      "Size": "$200",
+      "Color": "Pink"
+     },
+     "price": 20000,
+     "stock": null
+    },
+    {
+     "sku": "SQ9689666",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$100",
+      "Color": "Red"
+     },
+     "price": 10000,
+     "stock": null,
+     "image": "df4d1aef-7a7d-4c06-9232-ff080d307a07/DSCF7417-Edit.jpg"
+    },
+    {
+     "sku": "SQ1837620",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$100",
+      "Color": "Green"
+     },
+     "price": 10000,
+     "stock": null,
+     "image": "ac4bfc11-3000-43b5-91ae-50d3a54ab4b3/nerine_export_-5.jpg"
+    },
+    {
+     "sku": "SQ2308808",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$100",
+      "Color": "Purple"
+     },
+     "price": 10000,
+     "stock": null
+    },
+    {
+     "sku": "SQ3379208",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$100",
+      "Color": "White"
+     },
+     "price": 10000,
+     "stock": null
+    },
+    {
+     "sku": "SQ0881681",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$100",
+      "Color": "Yellow"
+     },
+     "price": 10000,
+     "stock": null
+    },
+    {
+     "sku": "SQ4901609",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$100",
+      "Color": "Pink"
+     },
+     "price": 10000,
+     "stock": null
+    },
+    {
+     "sku": "SQ0243641",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$150",
+      "Color": "Red"
+     },
+     "price": 15000,
+     "stock": null
+    },
+    {
+     "sku": "SQ1414526",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$150",
+      "Color": "Green"
+     },
+     "price": 15000,
+     "stock": null,
+     "image": "9fb318b2-3431-49bf-bdaa-3b4efb27a3bf/DSCF7437-Edit.jpg"
+    },
+    {
+     "sku": "SQ9275550",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$150",
+      "Color": "Purple"
+     },
+     "price": 15000,
+     "stock": null
+    },
+    {
+     "sku": "SQ3227371",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$150",
+      "Color": "White"
+     },
+     "price": 15000,
+     "stock": null
+    },
+    {
+     "sku": "SQ1714205",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$150",
+      "Color": "Yellow"
+     },
+     "price": 15000,
+     "stock": null
+    },
+    {
+     "sku": "SQ5083620",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$150",
+      "Color": "Pink"
+     },
+     "price": 15000,
+     "stock": null
+    },
+    {
+     "sku": "SQ2798787",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$200",
+      "Color": "Red"
+     },
+     "price": 20000,
+     "stock": null
+    },
+    {
+     "sku": "SQ2952917",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$200",
+      "Color": "Green"
+     },
+     "price": 20000,
+     "stock": null
+    },
+    {
+     "sku": "SQ2752739",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$200",
+      "Color": "Purple"
+     },
+     "price": 20000,
+     "stock": null
+    },
+    {
+     "sku": "SQ3645615",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$200",
+      "Color": "White"
+     },
+     "price": 20000,
+     "stock": null
+    },
+    {
+     "sku": "SQ1074025",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$200",
+      "Color": "Yellow"
+     },
+     "price": 20000,
+     "stock": null
+    },
+    {
+     "sku": "SQ9524915",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$200",
+      "Color": "Pink"
+     },
+     "price": 20000,
+     "stock": null
+    },
+    {
+     "sku": "SQ2723722",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$250",
+      "Color": "Red"
+     },
+     "price": 30000,
+     "stock": null
+    },
+    {
+     "sku": "SQ2929146",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$250",
+      "Color": "Green"
+     },
+     "price": 30000,
+     "stock": null
+    },
+    {
+     "sku": "SQ7481042",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$250",
+      "Color": "Purple"
+     },
+     "price": 30000,
+     "stock": null
+    },
+    {
+     "sku": "SQ2170124",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$250",
+      "Color": "White"
+     },
+     "price": 30000,
+     "stock": null
+    },
+    {
+     "sku": "SQ1986654",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$250",
+      "Color": "Yellow"
+     },
+     "price": 30000,
+     "stock": null
+    },
+    {
+     "sku": "SQ9360953",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$250",
+      "Color": "Pink"
+     },
+     "price": 30000,
+     "stock": null
+    },
+    {
+     "sku": "SQ3390596",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$300",
+      "Color": "Red"
+     },
+     "price": 30000,
+     "stock": null
+    },
+    {
+     "sku": "SQ3964207",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$300",
+      "Color": "Green"
+     },
+     "price": 30000,
+     "stock": null
+    },
+    {
+     "sku": "SQ9576023",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$300",
+      "Color": "Purple"
+     },
+     "price": 30000,
+     "stock": null
+    },
+    {
+     "sku": "SQ7505054",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$300",
+      "Color": "White"
+     },
+     "price": 30000,
+     "stock": null
+    },
+    {
+     "sku": "SQ0729422",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$300",
+      "Color": "Yellow"
+     },
+     "price": 30000,
+     "stock": null
+    },
+    {
+     "sku": "SQ1142236",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$300",
+      "Color": "Pink"
+     },
+     "price": 30000,
+     "stock": null
+    },
+    {
+     "sku": "SQ5231392",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$350",
+      "Color": "Red"
+     },
+     "price": 35000,
+     "stock": null
+    },
+    {
+     "sku": "SQ5860392",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$350",
+      "Color": "Green"
+     },
+     "price": 35000,
+     "stock": null
+    },
+    {
+     "sku": "SQ8054431",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$350",
+      "Color": "Purple"
+     },
+     "price": 35000,
+     "stock": null
+    },
+    {
+     "sku": "SQ5886340",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$350",
+      "Color": "White"
+     },
+     "price": 35000,
+     "stock": null
+    },
+    {
+     "sku": "SQ4279002",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$350",
+      "Color": "Yellow"
+     },
+     "price": 35000,
+     "stock": null
+    },
+    {
+     "sku": "SQ1040698",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$350",
+      "Color": "Pink"
+     },
+     "price": 35000,
+     "stock": null
+    },
+    {
+     "sku": "SQ9905135",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$400",
+      "Color": "Red"
+     },
+     "price": 40000,
+     "stock": null
+    },
+    {
+     "sku": "SQ6393737",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$400",
+      "Color": "Green"
+     },
+     "price": 40000,
+     "stock": null
+    },
+    {
+     "sku": "SQ1277405",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$400",
+      "Color": "Purple"
+     },
+     "price": 40000,
+     "stock": null
+    },
+    {
+     "sku": "SQ0644820",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$400",
+      "Color": "White"
+     },
+     "price": 40000,
+     "stock": null
+    },
+    {
+     "sku": "SQ7082076",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$400",
+      "Color": "Yellow"
+     },
+     "price": 40000,
+     "stock": null
+    },
+    {
+     "sku": "SQ4293169",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$400",
+      "Color": "Pink"
+     },
+     "price": 40000,
+     "stock": null
+    }
+   ],
+   "form": "local"
+  },
+  {
+   "id": "67983ef773699742cd364276",
+   "slug": "0jp1e8lg2kb77tyhq3rjy9his1kima-5bnct-s9w8l-e6g2f-wpkab",
+   "title": "The Sculptural Arrangement",
+   "type": "physical",
+   "categories": [
+    "flowers"
+   ],
+   "description": "<ul><li><p>an arrangement that features layered texture and movement that is truly unique to the flowers and foliage each season offers. this arrangement combines the organic ephemerality of flowers with the artistry of sculptural design, a distinctive work of natural art for any occasion.</p></li><li><p>please note that images are for reference, floral selections depend on availability. </p></li><li><p>all arrangements will come in a low profile clear glass cylinder vase.</p></li></ul><ul><li><p><strong>at checkout, select in store pick up or local delivery (shipping) in chicago</strong>. we do our best to accommodate, ordering in advance is recommended.</p></li><li><p>pick up is between 12-6 pm. if this time frame does not work for you, please reach out to <a href=\"mailto:hello@nerinefloral.com\">hello@nerinefloral.com</a> to coordinate a time that does.</p></li><li><p>if you plan on getting your florals delivered, the nerine team will reach out to the recipient the selected day of delivery to coordinate.</p></li></ul>",
+   "images": [
+    {
+     "src": "21e1c733-84d6-49db-9de7-6851737f9e99/DSCF7445-Edit.jpg",
+     "size": "1440x1800"
+    },
+    {
+     "src": "61ea631f-0697-418e-8b2d-cec353898ccd/IMG_9529%2B2.png",
+     "size": "2499x3124"
+    },
+    {
+     "src": "0a886e5a-d57b-4210-80b1-71756da19a8f/IMG_3872.png",
+     "size": "2500x3125"
+    },
+    {
+     "src": "9be8a81a-ea36-4362-8aaa-b6e983959712/IMG_3020.JPEG",
+     "size": "2074x3129"
+    },
+    {
+     "src": "0bacabe2-5351-4afe-8a95-96141d9838f1/nerine_export_.jpg",
+     "size": "1808x2260"
+    },
+    {
+     "src": "1da4365a-2758-4ade-a810-4c037063120d/IMG_0441%2B2.png",
+     "size": "2144x2680"
+    },
+    {
+     "src": "625bd964-aa57-4327-b85a-6338ef9a2e24/IMG_5095.JPG",
+     "size": "1536x2048"
+    },
+    {
+     "src": "d327d43c-82e0-4bdd-89c0-b285d164f0bd/nerine_export_-6.jpg",
+     "size": "1808x2260"
+    },
+    {
+     "src": "b11d0253-ed4c-41ad-948f-7f236ca1b031/DSCF7602-Edit.jpg",
+     "size": "1440x1800"
+    },
+    {
+     "src": "33df31c4-e89a-4e2d-9ae5-a802eaef6677/IMG_7171.JPG",
+     "size": "1536x2048"
+    },
+    {
+     "src": "430ddbd8-3633-4f34-b113-4d964c686104/IMG_9090.png",
+     "size": "1536x1920"
+    },
+    {
+     "src": "0412a6bc-1e6a-4425-8bf7-68bb86e0f0f2/DSCF7619.JPG",
+     "size": "1200x1500"
+    },
+    {
+     "src": "ac7e6b1d-9974-4af3-ab56-738d5fbc6b1c/IMG_1858.png",
+     "size": "2499x3124"
+    },
+    {
+     "src": "fe8f804f-3fef-4e9a-b41c-88a9a4324c9b/IMG_0716.png",
+     "size": "1536x1920"
+    },
+    {
+     "src": "4be989c0-6330-474c-bbae-06b70816127b/IMG_1483%2B2.png",
+     "size": "2499x3124"
+    },
+    {
+     "src": "0f2f20bf-f885-42ab-98f8-a65181d1b608/C02104EA-BC33-41F7-940A-B0EAF3FF8FA1+2.JPG",
+     "size": "1440x1920"
+    },
+    {
+     "src": "8afef37c-ffdf-4766-8d86-7e402adc7937/IMG_9712.png",
+     "size": "1536x1920"
+    },
+    {
+     "src": "73f9ce83-63ca-4c54-89c9-363c551f9c26/IMG_9100%2B2.png",
+     "size": "2111x2638"
+    },
+    {
+     "src": "aed31c10-001a-4682-90ca-e5bcefd67961/IMG_9349.png",
+     "size": "1535x1919"
+    },
+    {
+     "src": "67ae150e-14a8-4aac-9aba-09312b9c3247/IMG_9807%2B2.png",
+     "size": "2500x3125"
+    },
+    {
+     "src": "25c0f7a3-338d-40c5-a91a-cc50b7a21d59/IMG_0502.png",
+     "size": "1501x1876"
+    },
+    {
+     "src": "8e0dc8a1-a01f-4a58-86ef-d0e14438b492/IMG_2235.png",
+     "size": "2443x3054"
+    },
+    {
+     "src": "c6ea0c4e-059c-4b2e-b0af-db7ab7dc3996/IMG_6299.png",
+     "size": "1536x1920"
+    },
+    {
+     "src": "6932963c-a09e-4367-9507-8e4ad3c4c4a2/IMG_5279.JPG",
+     "size": "1536x2048"
+    }
+   ],
+   "options": [
+    "Vessel",
+    "Size"
+   ],
+   "variants": [
+    {
+     "sku": "SQ1553701",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$150"
+     },
+     "price": 15000,
+     "stock": null,
+     "image": "21e1c733-84d6-49db-9de7-6851737f9e99/DSCF7445-Edit.jpg"
+    },
+    {
+     "sku": "SQ7745823",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$200"
+     },
+     "price": 20000,
+     "stock": null,
+     "image": "1da4365a-2758-4ade-a810-4c037063120d/IMG_0441%2B2.png"
+    },
+    {
+     "sku": "SQ6700346",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$250"
+     },
+     "price": 25000,
+     "stock": null,
+     "image": "61ea631f-0697-418e-8b2d-cec353898ccd/IMG_9529%2B2.png"
+    },
+    {
+     "sku": "SQ0864567",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$300"
+     },
+     "price": 30000,
+     "stock": null,
+     "image": "ac7e6b1d-9974-4af3-ab56-738d5fbc6b1c/IMG_1858.png"
+    },
+    {
+     "sku": "SQ5745845",
+     "options": {
+      "Vessel": "vase",
+      "Size": "350"
+     },
+     "price": 35000,
+     "stock": null,
+     "image": "ac7e6b1d-9974-4af3-ab56-738d5fbc6b1c/IMG_1858.png"
+    },
+    {
+     "sku": "SQ8316971",
+     "options": {
+      "Vessel": "vase",
+      "Size": "400"
+     },
+     "price": 40000,
+     "stock": null,
+     "image": "ac7e6b1d-9974-4af3-ab56-738d5fbc6b1c/IMG_1858.png"
+    },
+    {
+     "sku": "SQ4781539",
+     "options": {
+      "Vessel": "vase",
+      "Size": "450"
+     },
+     "price": 45000,
+     "stock": null,
+     "image": "ac7e6b1d-9974-4af3-ab56-738d5fbc6b1c/IMG_1858.png"
+    },
+    {
+     "sku": "SQ1887907",
+     "options": {
+      "Vessel": "vase",
+      "Size": "500"
+     },
+     "price": 50000,
+     "stock": null,
+     "image": "ac7e6b1d-9974-4af3-ab56-738d5fbc6b1c/IMG_1858.png"
+    }
+   ],
+   "form": "local"
+  },
+  {
+   "id": "67983c6d6ab9150037575a6f",
+   "slug": "0jp1e8lg2kb77tyhq3rjy9his1kima-5bnct-s9w8l-e6g2f",
+   "title": "The Nerine",
+   "type": "physical",
+   "categories": [
+    "flowers"
+   ],
+   "description": "<ul><li><p>the palette that stars the shop’s namesake flower. the nerine lily is named after the sea nymph Nerine from Greek mythology and symbolizes elegance, tenderness, femininity, connection, joy, security, and affection. in this palette, the flower’s whimsical shape informs the playful and ephemeral structure of the arrangement. nerines are grown to bloom only in white, pink, and red. color will be selected based upon flower availability. this palette may include another floral element per designer’s choice.</p></li><li><p>please note that images are for reference, floral selections depend on availability. </p></li><li><p>if <strong>wrapped</strong> is selected, the bouquet will come wrapped in paper.</p></li><li><p>if <strong>vase</strong> is selected, the arrangement will come in a low profile clear glass cylinder vase.</p></li></ul><ul><li><p><strong>at checkout, select in store pick up or local delivery (shipping) in chicago</strong>. we do our best to accommodate, ordering in advance is recommended.</p></li><li><p>pick up is between 12-6 pm. if this time frame does not work for you, please reach out to <a href=\"mailto:hello@nerinefloral.com\">hello@nerinefloral.com</a> to coordinate a time that does.</p></li><li><p>if you plan on getting your florals delivered, the nerine team will reach out to the recipient the selected day of delivery to coordinate.</p></li></ul>",
+   "images": [
+    {
+     "src": "449ccac9-955e-4ee7-bab8-dc67b8bb8337/DSCF7543-Edit.jpg",
+     "size": "1440x1800"
+    },
+    {
+     "src": "b8bc892f-98c9-49d1-8db5-6972765e34de/IMG_1289%2B2.png",
+     "size": "2424x3031"
+    },
+    {
+     "src": "a863e085-eed6-456d-bacb-4a6d6cb68fb0/DSCF75894.jpg",
+     "size": "3294x4117"
+    },
+    {
+     "src": "7dca5c9b-9b40-4153-977d-1c357f139aae/IMG_3403.JPG",
+     "size": "1536x2048"
+    },
+    {
+     "src": "9337076f-837f-4cdd-a403-d071f1c1d551/nerine_bouquet_1.jpg",
+     "size": "1808x2260"
+    },
+    {
+     "src": "a736fde2-1637-489c-b778-2acb4dfce7ea/IMG_3020.JPEG",
+     "size": "2074x3129"
+    },
+    {
+     "src": "b4e94ca4-d47e-4244-ac3d-8e5c41f4e4c5/IMG_5340.JPG",
+     "size": "2400x3200"
+    },
+    {
+     "src": "dbdf4c10-175b-419e-b058-1eaec8ccd8a4/nerine_vase_2.jpg",
+     "size": "1808x2260",
+     "focal": [
+      0.5,
+      0.6
+     ]
+    }
+   ],
+   "options": [
+    "Vessel",
+    "Size"
+   ],
+   "variants": [
+    {
+     "sku": "SQ8311473",
+     "options": {
+      "Vessel": "wrapped",
+      "Size": "$150"
+     },
+     "price": 15000,
+     "stock": null,
+     "image": "b8bc892f-98c9-49d1-8db5-6972765e34de/IMG_1289%2B2.png"
+    },
+    {
+     "sku": "SQ6332061",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$150"
+     },
+     "price": 15000,
+     "stock": null,
+     "image": "a863e085-eed6-456d-bacb-4a6d6cb68fb0/DSCF75894.jpg"
+    },
+    {
+     "sku": "SQ5551114",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$200"
+     },
+     "price": 20000,
+     "stock": null,
+     "image": "449ccac9-955e-4ee7-bab8-dc67b8bb8337/DSCF7543-Edit.jpg"
+    },
+    {
+     "sku": "SQ0047710",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$300"
+     },
+     "price": 30000,
+     "stock": null
+    }
+   ],
+   "form": "local"
+  },
+  {
+   "id": "693b2908e5ab2d22288bdacc",
+   "slug": "0jp1e8lg2kb77tyhq3rjy9his1kima-5bnct-s9w8l-awrt2-p7pdk",
+   "title": "The Evergreen",
+   "type": "physical",
+   "categories": [
+    "seasonal-offerings",
+    "flowers"
+   ],
+   "description": "<ul><li><p>a wintery seasonal offering that includes evergreens, winter berries, winter bulbs such as amaryllis, nerines, and paper whites with a touch of chrome. </p></li><li><p>please note that images are for reference, floral selections depend on availability. </p></li><li><p>if <strong>wrapped</strong> is selected, the bouquet will come wrapped in paper.</p></li><li><p>if <strong>vase</strong> is selected, the arrangement will come in a low profile clear glass cylinder vase.</p></li></ul><ul><li><p><strong>at checkout, select in store pick up or local delivery (shipping) in chicago</strong>. we do our best to accommodate, ordering in advance is recommended.</p></li><li><p>pick up is between 12-6 pm. if this time frame does not work for you, please reach out to <a href=\"mailto:hello@nerinefloral.com\">hello@nerinefloral.com</a> to coordinate a time that does.</p></li><li><p>if you plan on getting your florals delivered, the nerine team will be in touch to coordinate.</p></li></ul>",
+   "images": [
+    {
+     "src": "d11c695e-d5fb-45fc-925d-4bce8c90a4bd/1974+Walnut+Plexi+Rhodes+Stage-28.jpg",
+     "size": "1200x1500",
+     "focal": [
+      0.48,
+      0.34
+     ]
+    },
+    {
+     "src": "90d206b2-e83e-4ebe-b59d-6eb6b7f77e45/IMG_2634.png",
+     "size": "1449x1811",
+     "focal": [
+      0.52,
+      0.69
+     ]
+    },
+    {
+     "src": "41506f63-c0de-433b-ad99-912acae154f0/IMG_6430.JPG",
+     "size": "3024x4032",
+     "focal": [
+      0.52,
+      0.43
+     ]
+    },
+    {
+     "src": "03cad6b1-c8ff-4711-9994-234bd484564a/IMG_6342.JPG",
+     "size": "3024x4032"
+    }
+   ],
+   "options": [
+    "Vessel",
+    "Size"
+   ],
+   "variants": [
+    {
+     "sku": "SQ4136606",
+     "options": {
+      "Vessel": "wrapped",
+      "Size": "$50"
+     },
+     "price": 5000,
+     "stock": null
+    },
+    {
+     "sku": "SQ3102026",
+     "options": {
+      "Vessel": "wrapped",
+      "Size": "$75"
+     },
+     "price": 7500,
+     "stock": null
+    },
+    {
+     "sku": "SQ7047224",
+     "options": {
+      "Vessel": "wrapped",
+      "Size": "$100"
+     },
+     "price": 10000,
+     "stock": null
+    },
+    {
+     "sku": "SQ6071023",
+     "options": {
+      "Vessel": "wrapped",
+      "Size": "$150"
+     },
+     "price": 15000,
+     "stock": null
+    },
+    {
+     "sku": "SQ8784015",
+     "options": {
+      "Vessel": "wrapped",
+      "Size": "$200"
+     },
+     "price": 20000,
+     "stock": null
+    },
+    {
+     "sku": "SQ5701606",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$75"
+     },
+     "price": 7500,
+     "stock": null
+    },
+    {
+     "sku": "SQ1056075",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$100"
+     },
+     "price": 10000,
+     "stock": null
+    },
+    {
+     "sku": "SQ7223625",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$150"
+     },
+     "price": 15000,
+     "stock": null
+    },
+    {
+     "sku": "SQ7511410",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$200"
+     },
+     "price": 20000,
+     "stock": null
+    },
+    {
+     "sku": "SQ3232656",
+     "options": {
+      "Vessel": "vase",
+      "Size": "$300"
+     },
+     "price": 30000,
+     "stock": null
+    }
+   ],
+   "form": "local"
+  },
+  {
+   "id": "6798413a98bc796f7e01011e",
+   "slug": "0jp1e8lg2kb77tyhq3rjy9his1kima-5bnct-s9w8l-6xxjh",
+   "title": "The Subscription",
+   "type": "physical",
+   "categories": [
+    "flowers"
+   ],
+   "description": "<ul><li><p>experience the shifts of the seasons through flowers with a weekly, bi weekly, or monthly floral subscription. each bouquet or arrangement is curated to showcase the best blooms of the moment. delivery and pick up options available. </p></li><li><p>too frequent, not frequent enough? giving a subscription as a gift? email us at <a href=\"mailto:hello@nerinefloral.com\">hello@nerinefloral.com</a></p></li><li><p>please note that images are for reference, floral selections depend on availability. </p></li><li><p>if <strong>wrapped</strong> is selected, the bouquet will come wrapped in paper.</p></li><li><p>if <strong>vase</strong> is selected, the arrangement will come in a low profile clear glass cylinder vase.</p></li></ul><ul><li><p><strong>at checkout, select in store pick up or local delivery (shipping) in chicago</strong>. we do our best to accommodate, ordering in advance is recommended.</p></li><li><p>pick up is between 12-6 pm. if this time frame does not work for you, please reach out to <a href=\"mailto:hello@nerinefloral.com\">hello@nerinefloral.com</a> to coordinate a time that does.</p></li><li><p>if you plan on getting your florals delivered, the nerine team will reach out to the recipient the selected day of delivery to coordinate.</p></li></ul>",
+   "images": [
+    {
+     "src": "03ddde1b-9c59-4687-ac97-398fa5758cdf/DSCF7459-Edit.jpg",
+     "size": "1440x1800"
+    },
+    {
+     "src": "7002fee5-15dc-4f7a-b5c8-51a5418bbcbe/IMG_2301.JPG",
+     "size": "1536x2048"
+    },
+    {
+     "src": "1ede834c-79de-4db9-b0f2-3629306a51ea/IMG_9121.JPG",
+     "size": "1536x2048"
+    },
+    {
+     "src": "bcb2f141-57a0-44a4-92c9-4cadb0b09a63/IMG_9363.png",
+     "size": "1452x1937"
+    },
+    {
+     "src": "3f9bce34-8129-4340-8845-7332dabd4592/IMG_3269.JPG",
+     "size": "1536x2048"
+    },
+    {
+     "src": "c207cae1-a798-48ff-abee-b1a2f17baf4a/IMG_9383.png",
+     "size": "1536x1920"
+    },
+    {
+     "src": "1b437c1d-84ef-4b58-8539-b60fab7d24f1/IMG_6952.png",
+     "size": "1254x1568"
+    },
+    {
+     "src": "bfedded5-7020-43fd-a750-16783eea65d4/IMG_7411.JPG",
+     "size": "3024x4032"
+    },
+    {
+     "src": "db1031a2-eb9d-4d9b-bde9-0cefe5cb20fe/IMG_0155.png",
+     "size": "2409x3012"
+    },
+    {
+     "src": "f369c2c0-ea1f-4ada-a80d-bd383f66c603/IMG_9389.png",
+     "size": "1411x1764"
+    },
+    {
+     "src": "45c05a96-e05f-4475-89f8-c76781d10c58/IMG_3952.png",
+     "size": "1536x1920"
+    },
+    {
+     "src": "88dfd052-288d-4b66-a5df-506830b87921/IMG_9106.png",
+     "size": "1223x1529"
+    },
+    {
+     "src": "7ee51a12-6136-498a-bf60-ab1b6ffa4b23/IMG_6937.png",
+     "size": "2400x3001"
+    },
+    {
+     "src": "07f4848b-f58c-4ce0-bfbc-8f09ab467071/IMG_0395.png",
+     "size": "1503x1878"
+    }
+   ],
+   "options": [
+    "Vessel",
+    "Size",
+    "Preferred Subscription Day"
+   ],
+   "variants": [
+    {
+     "sku": "SQ6147686",
+     "options": {
+      "Vessel": "wrapped",
+      "Preferred Subscription Day": "thursday",
+      "Size": "$75"
+     },
+     "price": 7500,
+     "stock": null
+    },
+    {
+     "sku": "SQ6133470",
+     "options": {
+      "Vessel": "wrapped",
+      "Preferred Subscription Day": "friday",
+      "Size": "$75"
+     },
+     "price": 7500,
+     "stock": null
+    },
+    {
+     "sku": "SQ5547387",
+     "options": {
+      "Vessel": "wrapped",
+      "Preferred Subscription Day": "saturday",
+      "Size": "$75"
+     },
+     "price": 7500,
+     "stock": null
+    },
+    {
+     "sku": "SQ9583527",
+     "options": {
+      "Vessel": "wrapped",
+      "Preferred Subscription Day": "sunday",
+      "Size": "$75"
+     },
+     "price": 7500,
+     "stock": null
+    },
+    {
+     "sku": "SQ6027534",
+     "options": {
+      "Vessel": "wrapped",
+      "Preferred Subscription Day": "thursday",
+      "Size": "$100"
+     },
+     "price": 10000,
+     "stock": null
+    },
+    {
+     "sku": "SQ2490716",
+     "options": {
+      "Vessel": "wrapped",
+      "Preferred Subscription Day": "friday",
+      "Size": "$100"
+     },
+     "price": 10000,
+     "stock": null
+    },
+    {
+     "sku": "SQ2845901",
+     "options": {
+      "Vessel": "wrapped",
+      "Preferred Subscription Day": "saturday",
+      "Size": "$100"
+     },
+     "price": 10000,
+     "stock": null
+    },
+    {
+     "sku": "SQ6756125",
+     "options": {
+      "Vessel": "wrapped",
+      "Preferred Subscription Day": "sunday",
+      "Size": "$100"
+     },
+     "price": 10000,
+     "stock": null
+    },
+    {
+     "sku": "SQ7200193",
+     "options": {
+      "Vessel": "wrapped",
+      "Preferred Subscription Day": "thursday",
+      "Size": "$150"
+     },
+     "price": 15000,
+     "stock": null
+    },
+    {
+     "sku": "SQ7585149",
+     "options": {
+      "Vessel": "wrapped",
+      "Preferred Subscription Day": "friday",
+      "Size": "$150"
+     },
+     "price": 15000,
+     "stock": null
+    },
+    {
+     "sku": "SQ0302572",
+     "options": {
+      "Vessel": "wrapped",
+      "Preferred Subscription Day": "saturday",
+      "Size": "$150"
+     },
+     "price": 15000,
+     "stock": null
+    },
+    {
+     "sku": "SQ1601953",
+     "options": {
+      "Vessel": "wrapped",
+      "Preferred Subscription Day": "sunday",
+      "Size": "$150"
+     },
+     "price": 15000,
+     "stock": null
+    },
+    {
+     "sku": "SQ3822032",
+     "options": {
+      "Vessel": "wrapped",
+      "Preferred Subscription Day": "thursday",
+      "Size": "$200"
+     },
+     "price": 20000,
+     "stock": null
+    },
+    {
+     "sku": "SQ6128004",
+     "options": {
+      "Vessel": "wrapped",
+      "Preferred Subscription Day": "friday",
+      "Size": "$200"
+     },
+     "price": 20000,
+     "stock": null
+    },
+    {
+     "sku": "SQ0468868",
+     "options": {
+      "Vessel": "wrapped",
+      "Preferred Subscription Day": "saturday",
+      "Size": "$200"
+     },
+     "price": 20000,
+     "stock": null
+    },
+    {
+     "sku": "SQ2210498",
+     "options": {
+      "Vessel": "wrapped",
+      "Preferred Subscription Day": "sunday",
+      "Size": "$200"
+     },
+     "price": 20000,
+     "stock": null
+    },
+    {
+     "sku": "SQ6816033",
+     "options": {
+      "Vessel": "vase",
+      "Preferred Subscription Day": "thursday",
+      "Size": "$100"
+     },
+     "price": 10000,
+     "stock": null
+    },
+    {
+     "sku": "SQ8319714",
+     "options": {
+      "Vessel": "vase",
+      "Preferred Subscription Day": "friday",
+      "Size": "$100"
+     },
+     "price": 10000,
+     "stock": null
+    },
+    {
+     "sku": "SQ7092581",
+     "options": {
+      "Vessel": "vase",
+      "Preferred Subscription Day": "saturday",
+      "Size": "$100"
+     },
+     "price": 10000,
+     "stock": null
+    },
+    {
+     "sku": "SQ0772261",
+     "options": {
+      "Vessel": "vase",
+      "Preferred Subscription Day": "sunday",
+      "Size": "$100"
+     },
+     "price": 10000,
+     "stock": null
+    },
+    {
+     "sku": "SQ1445696",
+     "options": {
+      "Vessel": "vase",
+      "Preferred Subscription Day": "thursday",
+      "Size": "$150"
+     },
+     "price": 15000,
+     "stock": null
+    },
+    {
+     "sku": "SQ0910391",
+     "options": {
+      "Vessel": "vase",
+      "Preferred Subscription Day": "friday",
+      "Size": "$150"
+     },
+     "price": 15000,
+     "stock": null
+    },
+    {
+     "sku": "SQ5163341",
+     "options": {
+      "Vessel": "vase",
+      "Preferred Subscription Day": "saturday",
+      "Size": "$150"
+     },
+     "price": 15000,
+     "stock": null
+    },
+    {
+     "sku": "SQ8887019",
+     "options": {
+      "Vessel": "vase",
+      "Preferred Subscription Day": "sunday",
+      "Size": "$150"
+     },
+     "price": 15000,
+     "stock": null
+    },
+    {
+     "sku": "SQ7183488",
+     "options": {
+      "Vessel": "vase",
+      "Preferred Subscription Day": "thursday",
+      "Size": "$200"
+     },
+     "price": 20000,
+     "stock": null
+    },
+    {
+     "sku": "SQ9459136",
+     "options": {
+      "Vessel": "vase",
+      "Preferred Subscription Day": "friday",
+      "Size": "$200"
+     },
+     "price": 20000,
+     "stock": null
+    },
+    {
+     "sku": "SQ3086471",
+     "options": {
+      "Vessel": "vase",
+      "Preferred Subscription Day": "saturday",
+      "Size": "$200"
+     },
+     "price": 20000,
+     "stock": null
+    },
+    {
+     "sku": "SQ5015563",
+     "options": {
+      "Vessel": "vase",
+      "Preferred Subscription Day": "sunday",
+      "Size": "$200"
+     },
+     "price": 20000,
+     "stock": null
+    },
+    {
+     "sku": "SQ2336775",
+     "options": {
+      "Vessel": "vase",
+      "Preferred Subscription Day": "thursday",
+      "Size": "$250"
+     },
+     "price": 25000,
+     "stock": null
+    },
+    {
+     "sku": "SQ7753607",
+     "options": {
+      "Vessel": "vase",
+      "Preferred Subscription Day": "friday",
+      "Size": "$250"
+     },
+     "price": 25000,
+     "stock": null
+    },
+    {
+     "sku": "SQ0793371",
+     "options": {
+      "Vessel": "vase",
+      "Preferred Subscription Day": "saturday",
+      "Size": "$250"
+     },
+     "price": 25000,
+     "stock": null
+    },
+    {
+     "sku": "SQ6069635",
+     "options": {
+      "Vessel": "vase",
+      "Preferred Subscription Day": "sunday",
+      "Size": "$250"
+     },
+     "price": 25000,
+     "stock": null
+    },
+    {
+     "sku": "SQ7401471",
+     "options": {
+      "Vessel": "vase",
+      "Preferred Subscription Day": "thursday",
+      "Size": "$300"
+     },
+     "price": 30000,
+     "stock": null
+    },
+    {
+     "sku": "SQ1918370",
+     "options": {
+      "Vessel": "vase",
+      "Preferred Subscription Day": "friday",
+      "Size": "$300"
+     },
+     "price": 30000,
+     "stock": null
+    },
+    {
+     "sku": "SQ2296533",
+     "options": {
+      "Vessel": "vase",
+      "Preferred Subscription Day": "saturday",
+      "Size": "$300"
+     },
+     "price": 30000,
+     "stock": null
+    },
+    {
+     "sku": "SQ8149108",
+     "options": {
+      "Vessel": "vase",
+      "Preferred Subscription Day": "sunday",
+      "Size": "$300"
+     },
+     "price": 30000,
+     "stock": null
+    },
+    {
+     "sku": "SQ6882380",
+     "options": {
+      "Vessel": "vase",
+      "Preferred Subscription Day": "thursday",
+      "Size": "$350"
+     },
+     "price": 35000,
+     "stock": null
+    },
+    {
+     "sku": "SQ9662076",
+     "options": {
+      "Vessel": "vase",
+      "Preferred Subscription Day": "friday",
+      "Size": "$350"
+     },
+     "price": 35000,
+     "stock": null
+    },
+    {
+     "sku": "SQ6213404",
+     "options": {
+      "Vessel": "vase",
+      "Preferred Subscription Day": "saturday",
+      "Size": "$350"
+     },
+     "price": 35000,
+     "stock": null
+    },
+    {
+     "sku": "SQ9054282",
+     "options": {
+      "Vessel": "vase",
+      "Preferred Subscription Day": "sunday",
+      "Size": "$350"
+     },
+     "price": 35000,
+     "stock": null
+    },
+    {
+     "sku": "SQ2420641",
+     "options": {
+      "Vessel": "vase",
+      "Preferred Subscription Day": "thursday",
+      "Size": "$400"
+     },
+     "price": 40000,
+     "stock": null
+    },
+    {
+     "sku": "SQ8562400",
+     "options": {
+      "Vessel": "vase",
+      "Preferred Subscription Day": "friday",
+      "Size": "$400"
+     },
+     "price": 40000,
+     "stock": null
+    },
+    {
+     "sku": "SQ2965552",
+     "options": {
+      "Vessel": "vase",
+      "Preferred Subscription Day": "saturday",
+      "Size": "$400"
+     },
+     "price": 40000,
+     "stock": null
+    },
+    {
+     "sku": "SQ1746310",
+     "options": {
+      "Vessel": "vase",
+      "Preferred Subscription Day": "sunday",
+      "Size": "$400"
+     },
+     "price": 40000,
+     "stock": null
+    }
+   ],
+   "form": "local"
+  },
+  {
+   "id": "6845b8e77451ff21ee8a8d5d",
+   "slug": "0jp1e8lg2kb77tyhq3rjy9his1kima-5bnct-s9w8l-79cbr",
+   "title": "The Elopement Special",
+   "type": "physical",
+   "categories": [
+    "flowers"
+   ],
+   "description": "<ul><li><p>the elopement special is our a-la-carte bridal bouquet + boutonniere bundle designed in our sculptural, whimsical, sophisticated style- perfect for the pair who wants to keep it simple without full-service wedding florals.</p></li><li><p>though this bundle is designer's choice, we certainly can accommodate specific requests when it comes to palette and featured florals, but please only choose this option if you trust us and are familiar with nerine’s style of work. add any requests for color palette or floral choices in the order notes section.</p></li><li><p>please note that images are for reference, floral selections depend on availability.</p></li><li><p>unless otherwise specified, our bridal bouquets are wrapped in a cream trailing ribbon and our boutonnieres are wrapped with a coordinating cream ribbon.</p></li><li><p>the bridal bouquet will come with a transportable bag + a clear glass cylinder vase to ensure it stays hydrated when it’s not in your hands!</p></li></ul><ul><li><p><strong>at checkout, select in store pick up or local delivery (shipping) in chicago</strong>. we do our best to accommodate, ordering in advance is recommended.</p></li><li><p>pick up is between 12-6 pm. if this time frame does not work for you, please reach out to <a href=\"mailto:hello@nerinefloral.com\">hello@nerinefloral.com</a> to coordinate a time that does.</p></li><li><p>if you plan on getting your florals delivered, the nerine team will reach out to the recipient the selected day of delivery to coordinate.</p></li></ul>",
+   "images": [
+    {
+     "src": "48e73ed7-f0ba-4320-a83d-60f05a192062/nerine_export_-3.jpg",
+     "size": "1808x2260"
+    },
+    {
+     "src": "a24b23a1-7151-4ef0-9485-00830277744a/IMG_8313.png",
+     "size": "1536x1920"
+    },
+    {
+     "src": "95a05593-a13c-46e5-b96e-00b6718690c2/73445457-9A2C-413B-9037-4C6BE1613D99+2.JPG",
+     "size": "1440x1920"
+    },
+    {
+     "src": "b05260d3-38f3-4996-8878-24c7a64968bf/nerine_export_-2.jpg",
+     "size": "1808x2260"
+    },
+    {
+     "src": "b8e74c9d-164c-4a7c-8db9-8b456a295a58/IMG_5771.png",
+     "size": "1536x1920"
+    },
+    {
+     "src": "972126ac-7f40-451b-8c09-a23dfe983308/Mel0dieRose_S%2BZ208_websize.JPG",
+     "size": "1061x1600"
+    },
+    {
+     "src": "7f8f0e52-ae36-418e-8836-a8edbce5db54/IMG_5413.png",
+     "size": "1536x1920"
+    },
+    {
+     "src": "e3469104-2800-4aac-9476-3789c06f0d10/nerine_export_-3.jpg",
+     "size": "1808x2260"
+    },
+    {
+     "src": "25b81c60-d847-4dba-8135-ddd73d56cb67/IMG_2801.JPG",
+     "size": "2222x2963"
+    },
+    {
+     "src": "770c252a-1ee6-413e-92d0-ef9fc9ea5e15/Mel0dieRose_S%2BZ22_websize.JPG",
+     "size": "1061x1600"
+    },
+    {
+     "src": "161aa2d6-04a4-453c-955e-6354d9edbb37/IMG_7587.png",
+     "size": "1456x1820"
+    },
+    {
+     "src": "c79ae65e-7372-4bd1-b573-de23824713cc/IMG_0304+2.JPG",
+     "size": "3024x4032"
+    },
+    {
+     "src": "e521f4c3-73cf-414f-ba73-13483f05ad05/IMG_1436.png",
+     "size": "2500x3125"
+    },
+    {
+     "src": "9732fc14-6474-4bed-9cf5-594c83d082ba/IMG_6585.png",
+     "size": "2500x3125"
+    },
+    {
+     "src": "24d4fe06-4f2e-40e1-9da8-be886c978fb5/IMG_1686.png",
+     "size": "1536x1920"
+    },
+    {
+     "src": "bd546274-f2e5-4811-a01b-705656301506/IMG_3843.jpg",
+     "size": "2148x2686"
+    },
+    {
+     "src": "ef6be8cb-b033-4442-8282-57ab121e83d8/IMG_1709.png",
+     "size": "1536x1920"
+    },
+    {
+     "src": "a818f3ad-7a44-41c7-99da-b72959430129/IMG_8095.jpg",
+     "size": "2356x2944"
+    },
+    {
+     "src": "6861633c-6795-41f6-9e83-3b20d9223864/IMG_4508.png",
+     "size": "1536x1920"
+    },
+    {
+     "src": "075c5e9c-368f-4267-98e7-9f6ae350683c/IMG_5485.jpg",
+     "size": "2450x3062"
+    },
+    {
+     "src": "d546cba7-a46c-46a7-a0c8-a495771c2ef1/IMG_3759.png",
+     "size": "1874x2343"
+    },
+    {
+     "src": "b2b58aae-8d31-43f9-b103-263dfaf5aca2/IMG_6761.png",
+     "size": "1422x1778"
+    },
+    {
+     "src": "71e7fd48-6db3-42b9-9083-51a59d940a40/IMG_7203.png",
+     "size": "1048x1311"
+    },
+    {
+     "src": "ff3e7833-47be-4391-8a20-97821410e085/IMG_6383.png",
+     "size": "1029x1286"
+    }
+   ],
+   "options": [
+    "Size"
+   ],
+   "variants": [
+    {
+     "sku": "SQ7201838",
+     "options": {
+      "Size": "petite bouquet + bout"
+     },
+     "price": 20000,
+     "stock": null,
+     "image": "a24b23a1-7151-4ef0-9485-00830277744a/IMG_8313.png"
+    },
+    {
+     "sku": "SQ1543811",
+     "options": {
+      "Size": "standard bouquet + bout"
+     },
+     "price": 30000,
+     "stock": null,
+     "image": "b2b58aae-8d31-43f9-b103-263dfaf5aca2/IMG_6761.png"
+    },
+    {
+     "sku": "SQ3981568",
+     "options": {
+      "Size": "cascading bouquet + bout"
+     },
+     "price": 50000,
+     "stock": null,
+     "image": "b8e74c9d-164c-4a7c-8db9-8b456a295a58/IMG_5771.png"
+    },
+    {
+     "sku": "SQ3132876",
+     "options": {
+      "Size": "2 standard boutonnieres"
+     },
+     "price": 7000,
+     "stock": null,
+     "image": "e3469104-2800-4aac-9476-3789c06f0d10/nerine_export_-3.jpg"
+    },
+    {
+     "sku": "SQ5495023",
+     "options": {
+      "Size": "2 standard bouquets"
+     },
+     "price": 50000,
+     "stock": null,
+     "image": "25b81c60-d847-4dba-8135-ddd73d56cb67/IMG_2801.JPG"
+    }
+   ],
+   "form": "local"
+  },
+  {
+   "id": "68505579c5e1df56323d1141",
+   "slug": "0jp1e8lg2kb77tyhq3rjy9his1kima-5bnct-s9w8l-79cbr-a2wcg",
+   "title": "The Wearables",
+   "type": "physical",
+   "categories": [
+    "flowers"
+   ],
+   "description": "<ul><li><p>wearable flowers are the ultimate ephemeral element to add to a look. choose a corsage (traditionally worn on the wrist), a boutonniere (traditionally worn on a shirt or jacket lapel), or a hair pin designed in our sculptural, whimsical, sophisticated style. they make a wonderful accessory or gift for any occasion- from weddings to birthdays to dinner parties. commemorate a moment of time, however special and fleeting.</p></li><li><p>though wearables are designer's choice, we certainly can accommodate specific requests when it comes to palette and featured florals. please add any requests for color palette or floral choices in the order notes section.</p></li><li><p>please note that images are for reference, floral selections depend on availability.</p></li></ul><ul><li><p><strong>our delivery minimum is $50, meaning this item is eligible for pick up only unless bundled with other items- please select pick up at checkout.</strong> we do our best to accommodate, ordering in advance is recommended.</p></li><li><p>pick up is between 12-6 pm. if this time frame does not work for you, please reach out to <a href=\"mailto:hello@nerinefloral.com\">hello@nerinefloral.com</a> to coordinate a time that does.</p></li></ul>",
+   "images": [
+    {
+     "src": "e3469104-2800-4aac-9476-3789c06f0d10/nerine_export_-3.jpg",
+     "size": "1808x2260"
+    },
+    {
+     "src": "cfe49690-9dea-4c54-97d1-33a8ac3222d4/nerine_export_-15+3.JPG",
+     "size": "894x1117"
+    },
+    {
+     "src": "7d2ad4aa-36fb-4232-99a5-afaf77ca8815/nerine_export_-3.JPG",
+     "size": "863x1079"
+    },
+    {
+     "src": "fe292b83-3c9b-49da-a5a2-253190dfe091/nerine_export_-3.jpg",
+     "size": "1808x2260"
+    },
+    {
+     "src": "7cdbbf46-4a6c-4df7-a050-1dfd20a25d59/nerine_export_.jpg",
+     "size": "1808x2260"
+    },
+    {
+     "src": "5d383b86-d425-4361-b591-7493f1bf9316/IMG_0482.JPG",
+     "size": "3024x4032"
+    },
+    {
+     "src": "df04c3eb-e157-4153-93f1-96707019aede/IMG_3782.JPG",
+     "size": "3024x4032"
+    },
+    {
+     "src": "dd1853b7-7e99-4432-bb26-50571323c4b5/nerine_export_-19+3.JPG",
+     "size": "881x1101"
+    },
+    {
+     "src": "76db41d0-f607-4721-a828-5a63210c1ea2/nerine_export_-5.jpg",
+     "size": "1808x2260"
+    },
+    {
+     "src": "8f9f23f1-eeee-427c-9ff9-04a31165117e/nerine_export_-9.jpg",
+     "size": "1808x2260"
+    },
+    {
+     "src": "c21ae901-e7ea-4238-a07e-ef44cfb568d8/IMG_3821.JPG",
+     "size": "3024x4032"
+    }
+   ],
+   "options": [
+    "Style",
+    "Ribbon color"
+   ],
+   "variants": [
+    {
+     "sku": "SQ8680053",
+     "options": {
+      "Style": "boutonniere",
+      "Ribbon color": "black"
+     },
+     "price": 3000,
+     "stock": null,
+     "image": "76db41d0-f607-4721-a828-5a63210c1ea2/nerine_export_-5.jpg"
+    },
+    {
+     "sku": "SQ4580875",
+     "options": {
+      "Style": "boutonniere",
+      "Ribbon color": "cream"
+     },
+     "price": 3000,
+     "stock": null,
+     "image": "e3469104-2800-4aac-9476-3789c06f0d10/nerine_export_-3.jpg"
+    },
+    {
+     "sku": "SQ0076680",
+     "options": {
+      "Style": "boutonniere",
+      "Ribbon color": "silver"
+     },
+     "price": 3000,
+     "stock": null,
+     "image": "fe292b83-3c9b-49da-a5a2-253190dfe091/nerine_export_-3.jpg"
+    },
+    {
+     "sku": "SQ5857440",
+     "options": {
+      "Style": "corsage",
+      "Ribbon color": "black"
+     },
+     "price": 3500,
+     "stock": null,
+     "image": "7d2ad4aa-36fb-4232-99a5-afaf77ca8815/nerine_export_-3.JPG"
+    },
+    {
+     "sku": "SQ2974045",
+     "options": {
+      "Style": "corsage",
+      "Ribbon color": "cream"
+     },
+     "price": 3500,
+     "stock": null,
+     "image": "7cdbbf46-4a6c-4df7-a050-1dfd20a25d59/nerine_export_.jpg"
+    },
+    {
+     "sku": "SQ1571428",
+     "options": {
+      "Style": "corsage",
+      "Ribbon color": "silver"
+     },
+     "price": 3500,
+     "stock": null,
+     "image": "7d2ad4aa-36fb-4232-99a5-afaf77ca8815/nerine_export_-3.JPG"
+    },
+    {
+     "sku": "SQ5540139",
+     "options": {
+      "Style": "hair pin",
+      "Ribbon color": "black"
+     },
+     "price": 4000,
+     "stock": null,
+     "image": "8f9f23f1-eeee-427c-9ff9-04a31165117e/nerine_export_-9.jpg"
+    },
+    {
+     "sku": "SQ1549126",
+     "options": {
+      "Style": "hair pin",
+      "Ribbon color": "cream"
+     },
+     "price": 4000,
+     "stock": null,
+     "image": "cfe49690-9dea-4c54-97d1-33a8ac3222d4/nerine_export_-15+3.JPG"
+    },
+    {
+     "sku": "SQ2242782",
+     "options": {
+      "Style": "hair pin",
+      "Ribbon color": "silver"
+     },
+     "price": 4000,
+     "stock": null,
+     "image": "dd1853b7-7e99-4432-bb26-50571323c4b5/nerine_export_-19+3.JPG"
+    }
+   ],
+   "form": "local"
+  },
+  {
+   "id": "68994c07a4d8c4021a624842",
+   "slug": "0jp1e8lg2kb77tyhq3rjy9his1kima-5bnct-s9w8l-2hxz7-6236m",
+   "title": "the paphiopedilum orchid",
+   "type": "physical",
+   "categories": [
+    "potted-orchids"
+   ],
+   "description": "<ul><li><p>pahpiopedilum orchid in a 5” or 6” plastic pot.</p></li><li><p>paphiopedilum orchids, also called slipper orchids, are a type of terrestrial orchid known for their pouch-shaped petals that resemble a dainty slipper. unlike epiphytic orchids, which grow in trees, these orchids grow on the floor of tropical forests in their native southeast asia. paphiopedilums are relatively easy to grow indoors as houseplants and thrive with high humidity, medium indirect light, and moist soil.</p></li><li><p>all potted orchids come with a care sheet for keeping your plant healthy + happy.</p></li><li><p>please note that images are for reference, orchid color selections depend on availability, and different varieties of orchids from the same genus may have slightly different bloom sizes, shapes, and colors.</p></li><li><p>if you wish to hand select your orchid, we recommend shopping in store.</p></li></ul><ul><li><p><strong>at checkout, select in store pick up or local delivery (shipping) in chicago</strong>. we do our best to accommodate, ordering in advance is recommended.</p></li><li><p>pick up is between 12-6 pm. if this time frame does not work for you, please reach out to <a href=\"mailto:hello@nerinefloral.com\">hello@nerinefloral.com</a> to coordinate a time that does.</p></li><li><p>if you plan on getting your orchid delivered, the nerine team will reach out to the recipient the selected day of delivery to coordinate.</p></li></ul>",
+   "images": [
+    {
+     "src": "b966cacb-70bc-4c5a-9cfe-27bbd7b23894/paphiopedulum_003.jpg",
+     "size": "4184x5230"
+    },
+    {
+     "src": "4adc85ac-7fd5-4242-ac60-e3223e99f751/nerine_export_-3.jpg",
+     "size": "3931x4914"
+    },
+    {
+     "src": "cd12308f-b8fe-4b91-bf86-6407eae3c8a7/IMG_3590.JPG",
+     "size": "2495x3327"
+    },
+    {
+     "src": "16b11c9f-00d7-406a-997b-e5f38271df08/000014300007.jpg",
+     "size": "1461x1827"
+    },
+    {
+     "src": "bcc1ee56-50cf-4b0b-8ce4-4c31f707f686/IMG_3527.JPG",
+     "size": "2074x2766"
+    },
+    {
+     "src": "8f39d876-58e2-4091-9e72-e7ca669ded6d/IMG_3563.JPG",
+     "size": "2210x2947"
+    },
+    {
+     "src": "a431a021-b8d7-429c-ba1d-c70eba04b2d7/IMG_3580.JPG",
+     "size": "2831x3775"
+    }
+   ],
+   "options": [
+    "Color"
+   ],
+   "variants": [
+    {
+     "sku": "SQ4256148",
+     "options": {
+      "Color": "green, 5\" pot"
+     },
+     "price": 7500,
+     "stock": 2,
+     "image": "4adc85ac-7fd5-4242-ac60-e3223e99f751/nerine_export_-3.jpg"
+    },
+    {
+     "sku": "SQ1741400",
+     "options": {
+      "Color": "purple, 5\" pot"
+     },
+     "price": 7500,
+     "stock": 1,
+     "image": "16b11c9f-00d7-406a-997b-e5f38271df08/000014300007.jpg"
+    },
+    {
+     "sku": "SQ3672970",
+     "options": {
+      "Color": "green + mauve, 6\" pot"
+     },
+     "price": 12000,
+     "stock": 0,
+     "image": "a431a021-b8d7-429c-ba1d-c70eba04b2d7/IMG_3580.JPG"
+    }
+   ],
+   "form": "local"
+  },
+  {
+   "id": "6899472d516b042e60c1f2bd",
+   "slug": "0jp1e8lg2kb77tyhq3rjy9his1kima-5bnct-s9w8l-2hxz7",
+   "title": "the oncidium orchid",
+   "type": "physical",
+   "categories": [
+    "potted-orchids"
+   ],
+   "description": "<ul><li><p>oncidium orchid in a 4” plastic pot.</p></li><li><p>sometimes called the dancing lady orchid, these orchids thrive under normal conditions with partial sun and well-drained soil. oncidiums typically flower in the fall.</p></li><li><p>all potted orchids come with a care sheet for keeping your plant healthy + happy.</p></li><li><p>please note that images are for reference, orchid color selections depend on availability, and different varieties of orchids from the same genus may have slightly different bloom sizes, shapes, and colors.</p></li><li><p>if you wish to hand select your orchid, we recommend shopping in store.</p></li></ul><ul><li><p><strong>at checkout, select in store pick up or local delivery (shipping) in chicago</strong>. we do our best to accommodate, ordering in advance is recommended.</p></li><li><p>pick up is between 12-6 pm. if this time frame does not work for you, please reach out to <a href=\"mailto:hello@nerinefloral.com\">hello@nerinefloral.com</a> to coordinate a time that does.</p></li><li><p>if you plan on getting your orchid delivered, the nerine team will reach out to the recipient the selected day of delivery to coordinate.</p></li></ul>",
+   "images": [
+    {
+     "src": "16801c23-13f9-4c70-900f-859f932dc261/oncidium_003.jpg",
+     "size": "3639x4548"
+    },
+    {
+     "src": "c271f9d9-9131-4a1c-b99c-0a0860431b02/nerine_export_-2.jpg",
+     "size": "3922x4902"
+    },
+    {
+     "src": "54d55dc7-c00d-4411-8755-42a676ab59c4/IMG_3487.JPG",
+     "size": "3024x4032"
+    },
+    {
+     "src": "b6d59c27-e7ee-4899-8101-449350a9ae39/nerine_export_-10.JPG",
+     "size": "1074x1342"
+    },
+    {
+     "src": "b9c8c58f-88f3-429a-a74e-a93a54a647ce/DSCF2231.JPG",
+     "size": "2080x3120"
+    },
+    {
+     "src": "c4fdd700-0ddf-4aea-82f8-8d0864aaea4a/IMG_8390.JPG",
+     "size": "2551x3189"
+    }
+   ],
+   "options": [
+    "Color"
+   ],
+   "variants": [
+    {
+     "sku": "SQ9722264",
+     "options": {
+      "Color": "purple, 4 inch pot"
+     },
+     "price": 5000,
+     "stock": 1,
+     "image": "b9c8c58f-88f3-429a-a74e-a93a54a647ce/DSCF2231.JPG"
+    },
+    {
+     "sku": "SQ6157568",
+     "options": {
+      "Color": "white, 4 inch pot"
+     },
+     "price": 7500,
+     "stock": 0,
+     "image": "54d55dc7-c00d-4411-8755-42a676ab59c4/IMG_3487.JPG"
+    },
+    {
+     "sku": "SQ5734305",
+     "options": {
+      "Color": "red, 4 inch. pot"
+     },
+     "price": 7500,
+     "stock": 1,
+     "image": "54d55dc7-c00d-4411-8755-42a676ab59c4/IMG_3487.JPG"
+    }
+   ],
+   "form": "local"
+  },
+  {
+   "id": "68994a2786dff97984291465",
+   "slug": "0jp1e8lg2kb77tyhq3rjy9his1kima-5bnct-s9w8l-2hxz7-95ttn",
+   "title": "the cattleya orchid",
+   "type": "physical",
+   "categories": [
+    "potted-orchids"
+   ],
+   "description": "<ul><li><p>cattleya orchid in a 5” or 7” plastic pot.</p></li><li><p>cattleya orchids, also sometimes called corsage orchids or queen of orchids, typically feature showy, fragrant flowers that come in a wide variety of shapes, colors, and color combinations. when grown as houseplants, cattleya orchids prefer bright, indirect light, an orchid-specific potting mix, and somewhat high humidity.</p></li><li><p>all potted orchids come with a care sheet for keeping your plant healthy + happy.</p></li><li><p>please note that images are for reference, orchid color selections depend on availability, and different varieties of orchids from the same genus may have slightly different bloom sizes, shapes, and colors.</p></li><li><p>if you wish to hand select your orchid, we recommend shopping in store.</p></li></ul><ul><li><p><strong>at checkout, select in store pick up or local delivery (shipping) in chicago</strong>. we do our best to accommodate, ordering in advance is recommended.</p></li><li><p>pick up is between 12-6 pm. if this time frame does not work for you, please reach out to <a href=\"mailto:hello@nerinefloral.com\">hello@nerinefloral.com</a> to coordinate a time that does.</p></li><li><p>if you plan on getting your orchid delivered, the nerine team will reach out to the recipient the selected day of delivery to coordinate.</p></li></ul>",
+   "images": [
+    {
+     "src": "00a81cd8-f22c-4429-a0ba-eb21e953e3d8/cattleya_002.jpg",
+     "size": "2222x2778"
+    },
+    {
+     "src": "28c2777f-1956-4ce9-bd65-2fe604a5fff4/A1990D95-B320-485E-A4E5-54438AE56C35.JPG",
+     "size": "1440x1918"
+    },
+    {
+     "src": "64388582-4185-430b-afb0-0e1f43d2d8a6/IMG_3471.JPG",
+     "size": "3024x4032"
+    },
+    {
+     "src": "67ab8d9f-447a-4d56-b6f9-bc168ddbf2b3/IMG_3480.JPG",
+     "size": "3024x4032"
+    },
+    {
+     "src": "45284a78-9147-4259-9650-958f776f7edb/IMG_3465.JPG",
+     "size": "3024x4032"
+    },
+    {
+     "src": "55961cf6-485b-42e0-8f11-fa92fb2e8b53/IMG_3483.JPG",
+     "size": "3024x4032"
+    },
+    {
+     "src": "c62d9a92-9a62-46ce-b7fe-1ba6d8aa17f5/nerine_export_-4.jpg",
+     "size": "3691x4614"
+    },
+    {
+     "src": "29ef89f1-c199-42ed-a98d-ca74f78f76df/IMG_3478.JPG",
+     "size": "3024x4032"
+    }
+   ],
+   "options": [
+    "Color"
+   ],
+   "variants": [
+    {
+     "sku": "SQ7255085",
+     "options": {
+      "Color": "green, 7\" pot"
+     },
+     "price": 11500,
+     "stock": 1,
+     "image": "c62d9a92-9a62-46ce-b7fe-1ba6d8aa17f5/nerine_export_-4.jpg"
+    },
+    {
+     "sku": "SQ3775051",
+     "options": {
+      "Color": "orange, 5\" pot"
+     },
+     "price": 7500,
+     "stock": 0,
+     "image": "45284a78-9147-4259-9650-958f776f7edb/IMG_3465.JPG"
+    },
+    {
+     "sku": "SQ1212563",
+     "options": {
+      "Color": "purple, 7\" pot"
+     },
+     "price": 11500,
+     "stock": 0,
+     "image": "28c2777f-1956-4ce9-bd65-2fe604a5fff4/A1990D95-B320-485E-A4E5-54438AE56C35.JPG"
+    },
+    {
+     "sku": "SQ4454493",
+     "options": {
+      "Color": "white, 5\" pot"
+     },
+     "price": 7500,
+     "stock": 0,
+     "image": "64388582-4185-430b-afb0-0e1f43d2d8a6/IMG_3471.JPG"
+    }
+   ],
+   "form": "local"
+  },
+  {
+   "id": "689b7dda8d5c035f0decd883",
+   "slug": "0jp1e8lg2kb77tyhq3rjy9his1kima-5bnct-s9w8l-2hxz7-6236m-ngjg7",
+   "title": "the brassavola orchid",
+   "type": "physical",
+   "categories": [
+    "potted-orchids"
+   ],
+   "description": "<ul><li><p>brassavola orchid in a 5” plastic pot.</p></li><li><p>brassavola nodosa, commonly known as lady of the night,</p><p>is an epiphytic orchid with blooms that are fragrant in the evening. </p></li><li><p>all potted orchids come with a care sheet for keeping your plant healthy + happy.</p></li><li><p>please note that images are for reference, orchid color selections depend on availability, and different varieties of orchids from the same genus may have slightly different bloom sizes, shapes, and colors.</p></li><li><p>if you wish to hand select your orchid, we recommend shopping in store. </p></li></ul><ul><li><p><strong>at checkout, select in store pick up or local delivery (shipping) in chicago</strong>. we do our best to accommodate, ordering in advance is recommended.</p></li><li><p>pick up is between 12-6 pm. if this time frame does not work for you, please reach out to <a href=\"mailto:hello@nerinefloral.com\">hello@nerinefloral.com</a> to coordinate a time that does.</p></li><li><p>if you plan on getting your orchid delivered, the nerine team will be in touch to coordinate.</p></li></ul>",
+   "images": [
+    {
+     "src": "52377e03-2317-4118-8f50-4d28ba88bddd/brassavola_001.jpg",
+     "size": "1998x2498"
+    },
+    {
+     "src": "cbaa3d18-be13-4b58-adcb-051d1052844e/nerine_export_-17.JPG",
+     "size": "1039x1299"
+    },
+    {
+     "src": "ac6d7b55-4288-4d9a-b42b-9dbb1c72bdde/nerine_export_.jpg",
+     "size": "3411x4264"
+    },
+    {
+     "src": "437fb070-df1a-43d1-82c0-9ae6193aa3ab/IMG_3603.JPG",
+     "size": "3024x4032"
+    },
+    {
+     "src": "6cd74f67-ed85-4f66-9599-9a94cda1b815/nerine_export_-9.JPG",
+     "size": "1009x1261"
+    }
+   ],
+   "options": [
+    "Color"
+   ],
+   "variants": [
+    {
+     "sku": "SQ1708261",
+     "options": {
+      "Color": "purple + green, 5\" pot"
+     },
+     "price": 7500,
+     "stock": 1,
+     "image": "437fb070-df1a-43d1-82c0-9ae6193aa3ab/IMG_3603.JPG"
+    },
+    {
+     "sku": "SQ0338890",
+     "options": {
+      "Color": "white, 5\" pot"
+     },
+     "price": 7500,
+     "stock": 1,
+     "image": "cbaa3d18-be13-4b58-adcb-051d1052844e/nerine_export_-17.JPG"
+    }
+   ],
+   "form": "local"
+  },
+  {
+   "id": "695c10c30ec4553221ab50cc",
+   "slug": "0jp1e8lg2kb77tyhq3rjy9his1kima-5bnct-s9w8l-kr39y-5mdp8",
+   "title": "The Nerine Tee",
+   "type": "physical",
+   "categories": [
+    "merch"
+   ],
+   "description": "<ul><li><p>join the club with your very own nerine shirt.</p></li><li><p>100% heavyweight cotton, charcoal garment dye, screen printed floral graphic. relaxed fit.</p></li><li><p>the nerine tee is available in sizes s, m, l, xl, and xxl. </p></li></ul>",
+   "images": [
+    {
+     "src": "9ed96eff-0a98-475d-bac8-3e321f65b2de/DSCF0906.jpg",
+     "size": "1440x1800"
+    },
+    {
+     "src": "c3ec4196-09af-459d-a6a8-62512cd8b925/v11.jpg",
+     "size": "2469x3087"
+    },
+    {
+     "src": "3895f97d-649e-407c-8813-410a0bdfff23/DSCF0917.jpg",
+     "size": "1416x1771"
+    },
+    {
+     "src": "a4361c77-5b15-4357-ba3a-69e6441c45f2/DSCF0922-Edit.jpg",
+     "size": "1394x1742"
+    },
+    {
+     "src": "2e569b97-b31a-4ff6-995d-a33089e6651b/v15.jpg",
+     "size": "5138x6423"
+    },
+    {
+     "src": "767a9199-0ace-41b2-86df-dc4206f57029/v12.jpg",
+     "size": "3820x4775"
+    }
+   ],
+   "options": [
+    "Size"
+   ],
+   "variants": [
+    {
+     "sku": "SQ2545348",
+     "options": {
+      "Size": "S"
+     },
+     "price": 3800,
+     "stock": 4
+    },
+    {
+     "sku": "SQ4171753",
+     "options": {
+      "Size": "M"
+     },
+     "price": 3800,
+     "stock": 11
+    },
+    {
+     "sku": "SQ3944521",
+     "options": {
+      "Size": "L"
+     },
+     "price": 3800,
+     "stock": 14
+    },
+    {
+     "sku": "SQ3827504",
+     "options": {
+      "Size": "XL"
+     },
+     "price": 3800,
+     "stock": 12
+    },
+    {
+     "sku": "SQ5577483",
+     "options": {
+      "Size": "XXL"
+     },
+     "price": 3800,
+     "stock": 4
+    }
+   ]
+  },
+  {
+   "id": "687fb4274aad485c535a37bf",
+   "slug": "0jp1e8lg2kb77tyhq3rjy9his1kima-5bnct-s9w8l-kr39y",
+   "title": "The Logo Hat",
+   "type": "physical",
+   "categories": [
+    "merch"
+   ],
+   "description": "<ul><li><p>join the club with your very own nerine cap.</p></li><li><p>100% cotton, brown garment dye, embroidered silver thread. adjustable sliding back closure.</p></li></ul>",
+   "images": [
+    {
+     "src": "caf57076-40e3-4b03-ba83-61ddc891984f/DSCF0945-Edit-hat2.jpg",
+     "size": "1384x1730"
+    },
+    {
+     "src": "d80f2c4d-98f2-401c-8064-a4a113834089/V8.jpg",
+     "size": "2355x2944"
+    },
+    {
+     "src": "ce219dfb-4eb4-497e-a082-165f7aa44c2c/v10.jpg",
+     "size": "4114x5143"
+    },
+    {
+     "src": "8160529f-7d1b-4eea-be64-5722291018ac/v5.jpg",
+     "size": "5164x6455"
+    },
+    {
+     "src": "cdb0230b-d71f-4582-8ba3-6ddf327f30d9/v14.jpg",
+     "size": "5300x6625"
+    }
+   ],
+   "options": [],
+   "variants": [
+    {
+     "sku": "SQ8857571",
+     "options": {},
+     "price": 3200,
+     "stock": 37
+    }
+   ]
+  },
+  {
+   "id": "687fbf054aad485c535d22f5",
+   "slug": "0jp1e8lg2kb77tyhq3rjy9his1kima-5bnct-s9w8l-kr39y-enty8",
+   "title": "The Bumper Sticker",
+   "type": "physical",
+   "categories": [
+    "merch"
+   ],
+   "description": "<ul><li><p>join the club with your very own nerine merch.</p></li><li><p>6” x 2” bumper sticker printed on durable laminated vinyl with a matte finish. designed to withstand wind, water, and harsh weather condition with a 5-year outdoor certified weatherproof rating.</p></li></ul>",
+   "images": [
+    {
+     "src": "0ba1cfd5-8d7b-4d89-900a-e6dd02378183/IMG_3423.jpg",
+     "size": "1034x1292",
+     "focal": [
+      0.49,
+      0.54
+     ]
+    },
+    {
+     "src": "c4a8758b-4e37-4229-9cc8-470673de82d2/36322AR000001-R2-055-26.jpg",
+     "size": "1500x1875"
+    }
+   ],
+   "options": [],
+   "variants": [
+    {
+     "sku": "SQ7263304",
+     "options": {},
+     "price": 500,
+     "stock": 298
+    }
+   ]
+  },
+  {
+   "id": "688fdfdef96420397a3e1b54",
+   "slug": "0jp1e8lg2kb77tyhq3rjy9his1kima-5bnct-s9w8l-kr39y-enty8-necm5",
+   "title": "The Magnetic Bud Vase",
+   "type": "physical",
+   "categories": [
+    "vessels"
+   ],
+   "description": "<ul><li><p>nerine’s fan favorite magnetic bud vase with detachable aluminum base that can be placed directly on a service or underneath a tablecloth for a “floating” effect. perfect for styling single stems.</p></li><li><p>can be used with or without water.</p></li><li><p>bud vase dimensions: 9.5” x 0.4” x .4”</p></li><li><p>base dimensions: 3” x 3”</p></li><li><p>available to purchase in store, for pick up, or shipping.</p></li><li><p><strong>our local delivery minimum is $50, meaning this item is eligible for pick up only unless bundled with other items- please select pick up at checkout.</strong></p></li><li><p>pick up is between 12-6 pm. if this time frame does not work for you, please reach out to <a href=\"mailto:hello@nerinefloral.com\">hello@nerinefloral.com</a> to coordinate a time that does.</p></li></ul>",
+   "images": [
+    {
+     "src": "20d7f270-ee83-4727-b6c6-8686fc123de3/IMG_7306.jpg",
+     "size": "2077x2597"
+    }
+   ],
+   "options": [],
+   "variants": [
+    {
+     "sku": "SQ8354671",
+     "options": {},
+     "price": 3000,
+     "stock": 18
+    }
+   ]
+  },
+  {
+   "id": "6ad271e70661607db895938e",
+   "slug": "gift-card",
+   "title": "the gift card",
+   "type": "gift_card",
+   "categories": [
+    "seasonal-offerings"
+   ],
+   "description": "<p>a nerine gift card can be redeemed for anything in our shop, including but not limited to fresh floral arrangements, hand-tied bouquets, individual stems, books, vases, houseplants, orchids, and wreaths. </p><p>this is a digital gift card with a redeemable code that will be sent directly to your email + can be printed or forwarded to the recipient. feel free to reach out via email to <a href=\"mailto:hello@nerinefloral.com\">hello@nerinefloral.com</a> with any questions concerning gift card redemption.</p><p>gift cards can be used for <strong>in-store purchases, online orders, pickup, or local delivery.</strong></p>",
+   "images": [
+    {
+     "src": "92d46708-c239-4f31-8612-bdb86e10786c/Nerine_gift+card+2.JPEG",
+     "size": "1080x1350"
+    }
+   ],
+   "options": [
+    "Value"
+   ],
+   "variants": [
+    {
+     "sku": "SQ0915021",
+     "options": {
+      "Value": "$50.00"
+     },
+     "price": 5000,
+     "stock": null
+    },
+    {
+     "sku": "SQ8962165",
+     "options": {
+      "Value": "$75.00"
+     },
+     "price": 7500,
+     "stock": null
+    },
+    {
+     "sku": "SQ6661634",
+     "options": {
+      "Value": "$100.00"
+     },
+     "price": 10000,
+     "stock": null
+    },
+    {
+     "sku": "SQ0377724",
+     "options": {
+      "Value": "$150.00"
+     },
+     "price": 15000,
+     "stock": null
+    },
+    {
+     "sku": "SQ6984521",
+     "options": {
+      "Value": "$200.00"
+     },
+     "price": 20000,
+     "stock": null
+    },
+    {
+     "sku": "SQ5689920",
+     "options": {
+      "Value": "$300.00"
+     },
+     "price": 30000,
+     "stock": null
+    },
+    {
+     "sku": "SQ5947267",
+     "options": {
+      "Value": "$400.00"
+     },
+     "price": 40000,
+     "stock": null
+    },
+    {
+     "sku": "SQ8101158",
+     "options": {
+      "Value": "$500.00"
+     },
+     "price": 50000,
+     "stock": null
+    },
+    {
+     "sku": "SQ6094115",
+     "options": {
+      "Value": "$750.00"
+     },
+     "price": 75000,
+     "stock": null
+    },
+    {
+     "sku": "SQ0893524",
+     "options": {
+      "Value": "$1,000.00"
+     },
+     "price": 100000,
+     "stock": null
+    }
+   ],
+   "addButton": "Add to Cart "
+  }
+ ]
+}

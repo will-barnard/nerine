@@ -16,16 +16,19 @@ const api = express.Router();
 api.use(loadUser);
 api.use(express.json({ limit: '1mb' }));
 api.use(require('./routes/auth')); // status/setup/login are public; /users checks admin itself
+// Storefront-facing routes (contact form, checkout seam): no sign-in.
+api.use(require('./routes/public'));
 
 api.use(requireUser);
 api.use(require('./routes/imports'));
 api.use(require('./routes/subscriptions'));
 api.use(require('./routes/schedule'));
+api.use(require('./routes/messages'));
 
 // Deferred modules — the seams are labelled rather than faked.
-// Orders board (print-free job claiming), Stripe checkout, product management
-// and the designer's content suite land here as their own route files.
-api.all(['/orders', '/orders/*', '/products', '/products/*', '/checkout', '/checkout/*'], (_req, res) =>
+// Orders board (print-free job claiming), product management and the
+// designer's content suite land here as their own route files.
+api.all(['/orders', '/orders/*', '/products', '/products/*'], (_req, res) =>
   res.status(501).json({ error: 'Not built yet — this module is planned for a later phase' })
 );
 

@@ -1,0 +1,110 @@
+/*
+ * nerinefloral.com, reproduced from the live Squarespace site.
+ *
+ * Every number here was measured from the live site's computed styles at
+ * 390–1440px wide (Dec 2026), not guessed. Squarespace's type scale is linear
+ * in viewport width above 767px and fixed below it, so each size is written
+ * as the same formula Squarespace resolves to.
+ */
+
+:root {
+  --bg: #f0f0f0;
+  --ink: #000;
+  --muted: rgba(0, 0, 0, 0.55);
+  --rule: #000;
+  --field-border: rgba(0, 0, 0, 0.45);
+
+  /* Ambiant is the shop's licensed face; Inter Tight stands in until/unless
+     its files can be self-hosted. */
+  --font-light: 'Ambiant Light', 'Inter Tight', 'Helvetica Neue', Arial, sans-serif;
+  --font-regular: 'Ambiant Regular', 'Inter Tight', 'Helvetica Neue', Arial, sans-serif;
+  --light-weight: 300;
+
+  /* Site frame */
+  --gutter: 2vw;            /* desktop site gutter */
+  --gutter-mobile: 6vw;
+  --max-width: 1600px;
+  --grid-gap: 11px;
+  --header-h: 34px;
+
+  /* Type (mobile values; desktop formulas below) */
+  --h1: 33.6px;
+  --h2: 24.96px;
+  --h3: 20.64px;
+  --h4: 15.24px;
+  --p: 12px;
+  --p-lg: 14.16px;
+  --p-sm: 10.92px;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --h1: calc(12px + 2.4vw);
+    --h2: calc(12px + 1.44vw);
+    --h3: calc(12px + 0.96vw);
+    --h4: calc(12px + 0.36vw);
+    --p-lg: calc(12px + 0.24vw);
+    --p-sm: clamp(10.2px, calc(11.6px - 0.09vw), 10.9px);
+  }
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--bg); color: var(--ink); }
+body {
+  font: 400 var(--p) / 1.3 var(--font-regular);
+  letter-spacing: 0.01em;
+  text-transform: lowercase; /* the site lowercases everything, product names included */
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; }
+img { display: block; max-width: 100%; }
+button, input, select, textarea { font: inherit; letter-spacing: inherit; color: inherit; text-transform: inherit; }
+
+/* Rich text from content blocks */
+.rte h1, .rte h2, .rte h3, .rte h4 { font-family: var(--font-light); font-weight: var(--light-weight); letter-spacing: -0.02em; margin: 24px 0 0; }
+.rte h1 { font-size: var(--h1); line-height: 1.104; margin-top: 0; }
+.rte h2 { font-size: var(--h2); line-height: 1.1424; }
+.rte h3 { font-size: var(--h3); line-height: 1.1616; }
+.rte h4 { font-size: var(--h4); line-height: 1.1856; }
+.rte p { margin: 12px 0; line-height: 1.3; }
+.rte p.lg { font-size: var(--p-lg); }
+.rte p.sm { font-size: var(--p-sm); }
+.rte > :first-child { margin-top: 0; }
+.rte > :last-child { margin-bottom: 0; }
+.rte a { text-decoration: underline; text-underline-offset: 2px; text-decoration-thickness: 1px; }
+.rte ul, .rte ol { margin: 12px 0; padding-left: 2em; }
+.rte li > p { margin: 6px 0; }
+.rte strong { font-weight: 600; }
+
+/* Headings used outside rich text (shop, product, cart) */
+.t-h1 { font: var(--light-weight) var(--h1) / 1.104 var(--font-light); letter-spacing: -0.02em; margin: 0; }
+.t-h2 { font: var(--light-weight) var(--h2) / 1.1424 var(--font-light); letter-spacing: -0.02em; margin: 0; }
+.t-h4 { font: var(--light-weight) var(--h4) / 1.1856 var(--font-light); letter-spacing: -0.02em; margin: 0; }
+
+/* Squarespace "primary" button */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  background: var(--ink); color: #fff; border: 0; border-radius: 10px;
+  padding: 12px 15.6px; font-size: 12px; cursor: pointer; text-decoration: none;
+}
+.btn:hover { opacity: 0.85; }
+.btn:disabled { opacity: 0.4; cursor: default; }
+.btn.outline { background: transparent; color: var(--ink); border: 1px solid var(--ink); }
+
+/* Form fields, as on the contact form and product pages */
+.field { display: grid; gap: 6px; margin-bottom: 18px; }
+.field > .label { font-size: 12px; }
+.field .req { color: var(--muted); font-size: 10.8px; margin-left: 4px; }
+.field .desc { color: var(--muted); font-size: 10.8px; }
+.input {
+  width: 100%; background: transparent; border: 1px solid var(--field-border); border-radius: 4.8px;
+  padding: 5px 10px; min-height: 28px; font-size: 12px; text-transform: none; outline: none;
+}
+.input:focus { border-color: var(--ink); }
+textarea.input { min-height: 96px; resize: vertical; }
+select.input {
+  appearance: none; -webkit-appearance: none; padding-right: 34px; text-transform: lowercase;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='8' viewBox='0 0 14 8'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='black'/%3E%3C/svg%3E") no-repeat right 10px center;
+}
+
+.visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }

@@ -59,6 +59,20 @@ services:
     depends_on:
       - backend
 
+  # Public site (carbon copy of the Squarespace site for now). Added on
+  # Beachhead as an Additional Endpoint (service: storefront, port: 80) on its
+  # own domain; the admin stays the app's primary service.
+  storefront:
+    build:
+      context: ./storefront
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    expose:
+      - "80"
+    networks: [internal]
+    depends_on:
+      - backend
+
 volumes:
   postgres_data:
     name: nerine-postgres

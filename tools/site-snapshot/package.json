@@ -1,0 +1,13 @@
+{
+  "name": "nerine-site-snapshot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "One-off/occasional tool: snapshot nerinefloral.com (Squarespace) into storefront/public",
+  "type": "module",
+  "scripts": {
+    "snapshot": "node snapshot.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.49.1"
+  }
+}

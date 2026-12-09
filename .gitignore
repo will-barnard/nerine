@@ -5,3 +5,6 @@ dist/
 .DS_Store
 # Customer data: order exports never go in the repo.
 *.csv
+
+# Snapshot tool output that is regenerated, not hand-edited
+storefront/public/media/

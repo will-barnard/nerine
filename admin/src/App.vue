@@ -15,6 +15,7 @@ const nav = [
   { to: '/subscriptions', label: 'subscriptions' },
   { to: '/schedule', label: 'schedule' },
   { to: '/holidays', label: 'holiday planner' },
+  { to: '/messages', label: 'messages' },
 ];
 const later = ['orders', 'products', 'storefront'];
 

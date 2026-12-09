@@ -8,6 +8,7 @@ const routes = [
   { path: '/schedule', name: 'schedule', component: () => import('./views/Schedule.vue') },
   { path: '/holidays', name: 'holidays', component: () => import('./views/Holidays.vue') },
   { path: '/print/:date', name: 'print', component: () => import('./views/PrintDay.vue'), meta: { bare: true } },
+  { path: '/messages', name: 'messages', component: () => import('./views/Messages.vue') },
   { path: '/import', name: 'import', component: () => import('./views/Import.vue') },
   { path: '/settings', name: 'settings', component: () => import('./views/Settings.vue') },
   { path: '/:pathMatch(.*)*', redirect: '/subscriptions' },
