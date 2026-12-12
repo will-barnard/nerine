@@ -11,25 +11,33 @@ app.set('trust proxy', 2); // admin nginx, then Beachhead's nginx-proxy
 app.get('/healthz', (_req, res) => res.json({ ok: true }));
 
 const api = express.Router();
-// JSON is parsed per-router rather than globally so the CSV upload route can
-// take a raw text/csv body.
+// Bodies are parsed deliberately, not globally:
+//  - the Stripe webhook needs the raw bytes for its signature check,
+//  - photo uploads stream straight through to brew-bucket,
+//  - the CSV import takes text/csv.
+// So those routers mount before the JSON parser (the CSV one opts out by
+// content type).
+api.use(require('./routes/stripe-webhook'));
 api.use(loadUser);
+api.use(require('./routes/media')); // GET public, POST staff (raw image body)
+api.use(require('./routes/catalog')); // GET /catalog public; staff routes check sign-in themselves (import takes a 5 MB body)
 api.use(express.json({ limit: '1mb' }));
 api.use(require('./routes/auth')); // status/setup/login are public; /users checks admin itself
-// Storefront-facing routes (contact form, checkout seam): no sign-in.
+// Storefront-facing routes: no sign-in.
 api.use(require('./routes/public'));
+api.use(require('./routes/checkout'));
 
 api.use(requireUser);
 api.use(require('./routes/imports'));
 api.use(require('./routes/subscriptions'));
 api.use(require('./routes/schedule'));
 api.use(require('./routes/messages'));
+api.use(require('./routes/orders'));
 
-// Deferred modules — the seams are labelled rather than faked.
-// Orders board (print-free job claiming), product management and the
-// designer's content suite land here as their own route files.
-api.all(['/orders', '/orders/*', '/products', '/products/*'], (_req, res) =>
-  res.status(501).json({ error: 'Not built yet — this module is planned for a later phase' })
+// Deferred: the designer's content suite (moodboards, proposals) lands here as
+// its own route file.
+api.all(['/designs', '/designs/*'], (_req, res) =>
+  res.status(501).json({ error: 'Not built yet — the design suite is planned for a later phase' })
 );
 
 api.use((_req, res) => res.status(404).json({ error: 'Not found' }));
@@ -48,9 +56,9 @@ const PORT = Number(process.env.PORT || 3001);
 migrate()
   .then(() => {
     const server = app.listen(PORT, () => console.log(`[nerine] api listening on :${PORT}`));
-    // CSV uploads are small today, but don't let Node's default socket
-    // timeout cut a slow upload from a shop laptop.
-    server.requestTimeout = 5 * 60 * 1000;
+    // Photo uploads from a phone on shop wifi can be slow; don't let Node's
+    // default socket timeout cut one in half.
+    server.requestTimeout = 15 * 60 * 1000;
   })
   .catch((err) => {
     console.error('[nerine] failed to start:', err.message);

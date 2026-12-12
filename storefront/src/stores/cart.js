@@ -1,7 +1,7 @@
 import { defineStore } from 'pinia';
 
-// Cart lives in the browser for now. Checkout (Stripe, phase 2) will turn it
-// into a server-side order; until then the checkout button explains that.
+// Cart lives in the browser. Prices here are for display only: checkout sends
+// just sku/qty/fields and the server prices the order from the database.
 
 const KEY = 'nerine.cart.v1';
 
@@ -42,6 +42,10 @@ export const useCart = defineStore('cart', {
       if (!l) return;
       if (qty <= 0) this.lines = this.lines.filter((x) => x.id !== id);
       else l.qty = qty;
+      this.persist();
+    },
+    clear() {
+      this.lines = [];
       this.persist();
     },
     remove(id) {

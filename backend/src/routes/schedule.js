@@ -234,7 +234,20 @@ const SETTING_VALIDATORS = {
   closed_weekdays: (v) => Array.isArray(v) && v.length < 7 && v.every((d) => Number.isInteger(d) && d >= 0 && d <= 6),
   daily_capacity: (v) => Number.isInteger(v) && v >= 0 && v <= 1000,
   subscription_product_names: (v) => Array.isArray(v) && v.length > 0 && v.every((s) => typeof s === 'string' && s.trim()),
+  // Checkout fulfillment (phase 2). Money is integer cents throughout.
+  pickup_locations: (v) => Array.isArray(v) && v.length <= 10 && v.every((l) => isObj(l) && slug(l.id) && str(l.name) && typeof l.enabled === 'boolean'),
+  delivery_zones: (v) => Array.isArray(v) && v.length <= 50 && v.every((z) => isObj(z) && slug(z.id) && str(z.name)
+    && cents(z.fee) && (z.min_order == null || cents(z.min_order))
+    && Array.isArray(z.zips) && z.zips.length > 0 && z.zips.every((zip) => /^\d{5}$/.test(zip))),
+  shipping: (v) => isObj(v) && typeof v.enabled === 'boolean' && cents(v.flat_rate),
+  media_source: (v) => isObj(v) && ['cdn', 'bucket'].includes(v.mode) && (v.imageBase == null || typeof v.imageBase === 'string'),
+  order_lead: (v) => isObj(v) && int(v.lead_days, 0, 30) && int(v.cutoff_hour, 0, 24) && int(v.max_days_ahead, 1, 365),
 };
+function isObj(v) { return v && typeof v === 'object' && !Array.isArray(v); }
+function slug(v) { return typeof v === 'string' && /^[a-z0-9-]{1,40}$/.test(v); }
+function str(v) { return typeof v === 'string' && v.trim().length > 0 && v.length <= 200; }
+function cents(v) { return Number.isInteger(v) && v >= 0 && v <= 10000000; }
+function int(v, min, max) { return Number.isInteger(v) && v >= min && v <= max; }
 
 router.put('/settings', json, async (req, res, next) => {
   try {

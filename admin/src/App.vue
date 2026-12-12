@@ -9,15 +9,17 @@ const router = useRouter();
 const session = useSession();
 const bare = computed(() => route.meta.bare);
 
-// Orders, products and the storefront are later phases. They're listed so
-// staff can see what's coming, but they aren't links yet.
+// Site content editing and the designer suite are later phases. They're
+// listed so staff can see what's coming, but they aren't links yet.
 const nav = [
+  { to: '/orders', label: 'orders' },
+  { to: '/products', label: 'products' },
   { to: '/subscriptions', label: 'subscriptions' },
   { to: '/schedule', label: 'schedule' },
   { to: '/holidays', label: 'holiday planner' },
   { to: '/messages', label: 'messages' },
 ];
-const later = ['orders', 'products', 'storefront'];
+const later = ['site content', 'design suite'];
 
 async function logout() {
   await session.logout();

@@ -136,6 +136,12 @@ async function changePassword() {
       <div><button class="primary" @click="saveSettings">Save</button></div>
     </section>
 
+    <section class="card card-pad block">
+      <h2>online checkout</h2>
+      <p class="muted" style="margin: 0">pickup locations, delivery zones and fees, shipping, and how far ahead people can order.</p>
+      <div><RouterLink class="btn" to="/settings/checkout">checkout settings →</RouterLink></div>
+    </section>
+
     <section v-if="session.isAdmin" class="card card-pad block">
       <h2>Staff accounts</h2>
       <table class="data">

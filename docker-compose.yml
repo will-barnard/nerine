@@ -41,6 +41,10 @@ services:
       SESSION_SECRET: ${SESSION_SECRET}
       SETUP_TOKEN: ${SETUP_TOKEN:-}
       SHOP_TZ: America/Chicago
+      # Commerce secrets are NOT listed here on purpose: set them in the
+      # Beachhead dashboard as env vars targeted to the `backend` service, so
+      # they're injected into this container without being written to the
+      # repo-root .env. See .env.example for the list.
     expose:
       - "3001"
     networks: [internal]

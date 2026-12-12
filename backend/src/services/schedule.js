@@ -213,4 +213,4 @@ function suggestionsFor(date, schedule, today, cal) {
   };
 }
 
-module.exports = { buildSchedule, projectDeliveries, suggestionsFor };
+module.exports = { buildSchedule, projectDeliveries, suggestionsFor, loadPlanState, makeCalendar };

@@ -2,10 +2,12 @@ import { defineStore } from 'pinia';
 
 // Site content, as captured from the Squarespace site by tools/site-snapshot.
 //
-// Phase 1 reads a static snapshot (public/content/site.json) so the copy
-// needs nothing from the backend to render. When content editing moves into
-// petal hq this store switches to `/api/site` — the shape stays the same, so
-// it's the only file that changes.
+// Pages and copy still come from the static snapshot (public/content/site.json)
+// until content editing moves into petal hq. The shop — products, prices,
+// stock, categories — comes from the backend (/api/catalog) once the catalog
+// has been imported there, in the same shape, overlaid on the snapshot. If the
+// API is down or not imported yet, the snapshot's shop still renders, so the
+// site never goes blank; checkout re-prices everything server-side anyway.
 
 const SQSP_PREFIX = /^https?:\/\/images\.squarespace-cdn\.com\/content\/v1\/[^/]+\//;
 
@@ -21,9 +23,14 @@ export const useSite = defineStore('site', {
     async load() {
       if (this.data) return;
       try {
-        const res = await fetch('/content/site.json', { cache: 'no-cache' });
-        if (!res.ok) throw new Error(`content ${res.status}`);
-        this.data = await res.json();
+        const [content, catalog] = await Promise.all([
+          fetch('/content/site.json', { cache: 'no-cache' }).then((r) => {
+            if (!r.ok) throw new Error(`content ${r.status}`);
+            return r.json();
+          }),
+          fetch('/api/catalog').then((r) => (r.ok ? r.json() : null)).catch(() => null),
+        ]);
+        this.data = catalog ? { ...content, ...catalog, live: true } : content;
       } catch (e) {
         this.error = e.message;
       }
@@ -50,10 +57,15 @@ export const useSite = defineStore('site', {
     // Image URL for a content key ("<uuid>/<file>") or a full Squarespace URL.
     // Once the snapshot has downloaded media, images come from /media; until
     // then they're served from Squarespace's CDN so staging still looks right.
+    // Photos uploaded in petal hq ("uploads/…") always come from our storage
+    // via /api/media; 'bucket' mode serves the archived Squarespace photos
+    // from there too, once they've been copied over.
     media(src, width = 1500) {
       if (!src) return '';
       const key = src.replace(SQSP_PREFIX, '');
       if (/^https?:/.test(key)) return key;
+      if (key.startsWith('uploads/')) return `/api/media/${key}`;
+      if (this.data?.media === 'bucket') return `/api/media/sqsp/${key}`;
       if (this.data?.media === 'local') return `/media/${decodeURIComponent(key)}`;
       return `${this.data?.imageBase || ''}${key}?format=${width}w`;
     },

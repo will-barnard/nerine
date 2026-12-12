@@ -46,6 +46,12 @@ export const api = {
       body: file,
       headers: { 'Content-Type': 'text/csv' },
     }),
+  // Photos go up as the raw request body and stream through to brew-bucket.
+  uploadImage: (file) =>
+    request('POST', `/media?filename=${encodeURIComponent(file.name)}`, {
+      body: file,
+      headers: { 'Content-Type': file.type || 'application/octet-stream' },
+    }),
 };
 
 // Downloads go through a plain link so the browser handles the attachment and

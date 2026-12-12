@@ -50,10 +50,4 @@ router.post('/contact', async (req, res, next) => {
   }
 });
 
-// Phase 2: Stripe Checkout. Until then the storefront shows a "checkout is
-// coming soon, email/call to order" message when it gets this 501.
-router.post('/checkout', (_req, res) => {
-  res.status(501).json({ error: 'Online checkout is not built yet (phase 2: Stripe).' });
-});
-
 module.exports = router;

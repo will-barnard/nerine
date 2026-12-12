@@ -124,12 +124,12 @@ async function importOrdersCsv(text, { filename = '', userId = null } = {}) {
          cancelled_at, currency, subtotal, shipping, taxes, amount_refunded, total, discount_code,
          discount_amount, shipping_method, billing_name, billing_phone, shipping_name,
          shipping_address1, shipping_address2, shipping_city, shipping_zip, shipping_province,
-         shipping_country, shipping_phone, private_notes, gift_note, raw, import_id, updated_at)
+         shipping_country, shipping_phone, private_notes, gift_note, raw, import_id, updated_at, job_status)
        SELECT order_id, email, financial_status, fulfillment_status, created_at, paid_at, fulfilled_at,
          cancelled_at, currency, subtotal, shipping, taxes, amount_refunded, total, discount_code,
          discount_amount, shipping_method, billing_name, billing_phone, shipping_name,
          shipping_address1, shipping_address2, shipping_city, shipping_zip, shipping_province,
-         shipping_country, shipping_phone, private_notes, gift_note, raw, import_id, now()
+         shipping_country, shipping_phone, private_notes, gift_note, raw, import_id, now(), 'done'
        FROM jsonb_to_recordset($1::jsonb) AS x(
          order_id text, email text, financial_status text, fulfillment_status text,
          created_at timestamptz, paid_at timestamptz, fulfilled_at timestamptz, cancelled_at timestamptz,

@@ -1,38 +1,13 @@
 <script setup>
-import { ref } from 'vue';
 import { useCart } from '../stores/cart';
 import { useSite, money } from '../stores/site';
 
 // Cart page as on Squarespace ("shopping cart", empty state with a
-// "continue shopping" button). Checkout is phase 2 (Stripe): the button asks
-// the backend, which answers 501 until then, and the message says so plainly.
+// "continue shopping" button). Checkout is our own page (/checkout), which
+// prices the order on the server and hands payment to Stripe.
 
 const cart = useCart();
 const site = useSite();
-const notice = ref('');
-const busy = ref(false);
-
-async function checkout() {
-  notice.value = '';
-  busy.value = true;
-  try {
-    const res = await fetch('/api/checkout', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ lines: cart.lines }),
-    });
-    const data = await res.json().catch(() => ({}));
-    if (res.status === 501 || !res.ok) {
-      notice.value = 'online checkout is coming soon. to place an order now, email hello@nerinefloral.com or call 312.210.0251.';
-      return;
-    }
-    if (data.url) location.href = data.url;
-  } catch {
-    notice.value = "we couldn't reach checkout. please try again in a moment.";
-  } finally {
-    busy.value = false;
-  }
-}
 </script>
 
 <template>
@@ -65,8 +40,7 @@ async function checkout() {
       <div class="summary">
         <div class="row"><span>subtotal</span><span>{{ money(cart.subtotal) }}</span></div>
         <p class="small">delivery, shipping and tax are calculated at checkout.</p>
-        <button class="btn checkout" :disabled="busy" @click="checkout">checkout</button>
-        <p v-if="notice" class="notice">{{ notice }}</p>
+        <RouterLink to="/checkout" class="btn checkout">checkout</RouterLink>
       </div>
     </template>
   </section>
@@ -87,8 +61,7 @@ async function checkout() {
 .summary { margin: 28px 0 0 auto; max-width: 360px; display: grid; gap: 10px; }
 .row { display: flex; justify-content: space-between; font-size: var(--p-lg); }
 .small { color: var(--muted); margin: 0; }
-.checkout { width: 100%; height: 50px; }
-.notice { margin: 4px 0 0; }
+.checkout { width: 100%; height: 50px; display: flex; align-items: center; justify-content: center; text-decoration: none; }
 @media (max-width: 767px) {
   .cart { padding: calc(var(--header-h) + 24px) var(--gutter-mobile) 14vw; }
   .line { grid-template-columns: 56px 1fr auto; }

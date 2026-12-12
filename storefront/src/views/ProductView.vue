@@ -73,6 +73,24 @@ watch(variant, (v) => {
   if (i >= 0) imgIndex.value = i;
 });
 
+// Stock: null = made to order (no limit). Don't let the cart ask for more than
+// exists; checkout would refuse it anyway.
+const maxQty = computed(() => {
+  const v = variant.value;
+  if (!v || v.stock == null) return null;
+  const inCart = cart.lines.filter((l) => l.sku === v.sku).reduce((n, l) => n + l.qty, 0);
+  return Math.max(0, v.stock - inCart);
+});
+const soldOut = computed(() => {
+  const p = product.value;
+  if (!p) return false;
+  if (variant.value) return maxQty.value === 0;
+  return p.variants.length > 0 && p.variants.every((v) => v.stock === 0);
+});
+watch(maxQty, (m) => {
+  if (m !== null && qty.value > Math.max(1, m)) qty.value = Math.max(1, m);
+});
+
 const form = computed(() => (product.value?.form ? site.data.forms?.[product.value.form] : null));
 
 function addToCart() {
@@ -163,14 +181,16 @@ const crumbCategory = computed(() => {
           </select>
         </div>
 
-        <div class="buy">
+        <p v-if="product.purchasable === false" class="note">{{ product.notPurchasableNote || 'this one isn’t available online. get in touch to order.' }}</p>
+        <div v-else class="buy">
           <div class="qty">
             <button aria-label="decrease quantity" @click="qty = Math.max(1, qty - 1)">–</button>
             <span>{{ qty }}</span>
-            <button aria-label="increase quantity" @click="qty++">+</button>
+            <button aria-label="increase quantity" :disabled="maxQty !== null && qty >= maxQty" @click="qty++">+</button>
           </div>
-          <button class="btn add" @click="addToCart">{{ (product.addButton || 'add to cart').toLowerCase() }}</button>
+          <button class="btn add" :disabled="soldOut" @click="addToCart">{{ soldOut ? 'sold out' : (product.addButton || 'add to cart').toLowerCase() }}</button>
         </div>
+        <p v-if="variant && variant.stock > 0 && variant.stock <= 3" class="low">only {{ variant.stock }} left</p>
         <p v-if="error && !formOpen" class="err">{{ error }}</p>
         <p v-if="added" class="added">added to cart · <RouterLink to="/cart">view cart</RouterLink></p>
         <div v-if="product.body" class="rte body" @click="onLinkClick" v-html="product.body" />
@@ -227,6 +247,8 @@ const crumbCategory = computed(() => {
 .add { min-width: 203px; height: 55px; }
 .err { color: #a12a1a; margin: 10px 0 0; }
 .added { margin: 10px 0 0; }
+.note { margin: 24px 0 0; max-width: 460px; }
+.low { margin: 10px 0 0; color: var(--muted); }
 .body { margin-top: 28px; }
 .scrim { position: fixed; inset: 0; z-index: 40; background: rgba(0, 0, 0, 0.3); display: grid; place-items: center; padding: 20px; }
 .modal { position: relative; background: var(--bg); width: min(480px, 100%); max-height: 90vh; overflow-y: auto; padding: 32px 28px; border-radius: 10px; }
